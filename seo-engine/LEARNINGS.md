@@ -11,6 +11,11 @@ and delete it here, so this file stays short.
 - 10 of 11 farm cities had no "Real Estate Agent in <City>" page. Those are the money queries, so site tasks build them one per week.
 
 ## Log
+### 2026-12-02 (automated)
+- Article: socal-rate-watch-november-2026 (monthly rate watch, first week of month). 681 body words, real PMMS data; history page and October recap updated and linked.
+- Site task refresh-oldest: mello-roos-explained-socal-buyers rewritten with only sourced claims (Civil Code 1102.6b, notice rules); the old $3K-$8K, 0.5-1.5% and 20-40 year figures had no source.
+- Hard: rate watches are short (QC passes at about 680 words, so keep them tight); downeyca-style sites and sdarcc.gov time out on fetch, baylegal.com worked.
+- Next: topic queue resumes with selling-a-house-in-downey-timeline; refresh socal-spring-buying-season-may-2026 (next oldest, check for stale claims). December rate watch is due in the first week of January.
 ### 2026-11-25 (automated)
 - Article: cost-of-owning-a-home-in-downey (topic 4, costs). About 1,550 body words, 6 sources; linked from the Downey guide and living-in-downey-ca.
 - Site task refresh-oldest: living-in-downey-ca now matches cities.json ($874K, 38 days); dropped the 1.25% total rate claim because no fetched county page states it.

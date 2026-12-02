@@ -128,7 +128,7 @@
    "title": "Refresh the oldest article",
    "detail": "Every run after the list above is done: refresh the article with the oldest dateModified. Update facts with sources, add a section or FAQ that answers a real question, bump dateModified, run touch.",
    "status": "repeat",
-   "note": "2026-11-25: refreshed living-in-downey-ca (median $874K/38 days to match cities.json, removed unverified 1.25% claim, linked new cost article)."
+   "note": "2026-12-02: refreshed mello-roos-explained-socal-buyers (removed unsourced $3K-$8K, 0.5-1.5%, 20-40 yr and 2% claims; added Civil Code 1102.6b notice rules and sources). Next oldest: socal-spring-buying-season-may-2026."
   }
  ]
 }
