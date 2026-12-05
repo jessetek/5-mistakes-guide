@@ -104,7 +104,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=33">
+<link rel="stylesheet" href="/css/kb.css?v=34">
 <style id="phoneCalm">
 /* Phones (2026-11-27 QC): the hero and 100+ Families scroll like a normal page.
    No scale/rotate while scrolling, no full-screen sections with empty space,
@@ -127,6 +127,13 @@
   html body .nav,html body .nav.scrolled{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(252,249,247,.97)!important}
 }
 .clients-row.mq-off .clients-track{animation-play-state:paused!important}
+/* QC 2026-12-04: the showcase cards' reading text was 8.5 to 11px on phones; 12px floor.
+   Mail mockup (.ios-*) and the 6 Dream Team labels stay small: they are drawings, and 12px wraps in 50px columns. */
+@media (max-width:767px){
+  html body .gr-title,html body .gr-rating span:not(.gr-stars),html body .gr-mini-quote,html body .gr-mini-name,
+  html body .imsg-bubble,html body .imsg-head,html body .offers-head,html body .al-head,html body .hero-card-role{font-size:12px!important}
+  html body .gr-mini-date{font-size:12px!important}
+}
 </style>
 </head>
 <body style="--th:#9ED4EF;--th2:#B8CAF5">

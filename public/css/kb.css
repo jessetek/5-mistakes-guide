@@ -1078,3 +1078,17 @@ html:not(.rv-on) .reveal,html:not(.rv-on) .reveal-s{opacity:1!important;transfor
 .calc-live-badge::before{background:#1f8a46!important}
 /* 6. footer "Built with": it was faded to 75% on top of the footer gray (4.4:1), now the same gray as the rest of the footer line */
 html body .f-jtek{opacity:1!important}
+/* 7. phones: no real text under 12px (QC 2026-12-04 found 150 pages with 8.5 to 11.5px labels).
+   Drawn phone mockups (.gfx-*, .proof-*) keep their miniature type on purpose: it is part of the picture. */
+@media (max-width:767px){
+  html body .hub-spots span,
+  html body .nbhd-school-badge-lbl,
+  html body .post-tldr b, html body .post-sources b,
+  html body .lrc-live, html body .lrc-label span, html body .lrc-cta-sub,
+  html body .cs-stat-label, html body .sellers-stat-label,
+  html body .cl-progress-label, html body .cl-reset-btn,
+  html body .calc-live-badge,
+  html body .video-tag, html body .ig-cta-stat-label,
+  html body .td-line2, html body .step-card-num,
+  html body .calc-range span, html body .lh-eyebrow, html body .nx-range-meta span, html body .vf-label{font-size:12px!important}
+}
