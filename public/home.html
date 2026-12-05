@@ -105,6 +105,29 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/kb.css?v=33">
+<style id="phoneCalm">
+/* Phones (2026-11-27 QC): the hero and 100+ Families scroll like a normal page.
+   No scale/rotate while scrolling, no full-screen sections with empty space,
+   no live blur under the header, slower photo rows with a cheap edge fade. */
+@media(max-width:760px){
+  html body .hero-scroll-stage{height:auto!important}
+  html body .hero-scroll-stage .hero{position:relative!important;transform:none!important;will-change:auto!important}
+  html body .hero-reveal{height:auto!important;min-height:0!important;padding:64px 0 60px!important;transform:none!important;will-change:auto!important}
+  html body .hero-reveal-inner{padding:0 24px}
+  html body .hero-reveal h2{font-size:44px!important;line-height:1.04!important;margin-bottom:14px!important}
+  html body .hero-reveal p{font-size:16px}
+  html body .hero-reveal .clients-marquee-wrap{margin-top:34px;gap:10px}
+  html body .hero-reveal .clients-track{gap:10px}
+  html body .hero-reveal .client-thumb{width:128px;height:160px;border-width:3px;box-shadow:0 4px 14px rgba(3,3,2,.08)!important}
+  html body .hero-reveal .clients-row{-webkit-mask-image:none!important;mask-image:none!important}
+  html body .hero-reveal .clients-row::before,html body .hero-reveal .clients-row::after{display:block!important;width:28px}
+  html body .hero-reveal .clients-row-left .clients-track{animation-duration:80s!important}
+  html body .hero-reveal .clients-row-right .clients-track{animation-duration:92s!important}
+  html body .sky-clouds .sc{filter:none!important}
+  html body .nav,html body .nav.scrolled{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(252,249,247,.97)!important}
+}
+.clients-row.mq-off .clients-track{animation-play-state:paused!important}
+</style>
 </head>
 <body style="--th:#9ED4EF;--th2:#B8CAF5">
 
@@ -194,64 +217,64 @@
   <div class="clients-marquee-wrap">
     <div class="clients-row clients-row-left">
       <div class="clients-track">
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-49c639f3425a.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-49c639f3425a.jpg" width="600" height="612"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-a5e17ae6333f.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-a5e17ae6333f.jpg" width="600" height="597"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-0ca2b5f85002.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-0ca2b5f85002.jpg" width="600" height="524"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-a1aad6cea072.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-a1aad6cea072.jpg" width="600" height="602"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-22a76791b5f8.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-22a76791b5f8.jpg" width="600" height="598"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-9444c5c9643c.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-9444c5c9643c.jpg" width="600" height="794"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-8d97f8a69eab.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-8d97f8a69eab.jpg" width="600" height="633"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-193d075e2b1c.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-193d075e2b1c.jpg" width="600" height="748"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-3f3a0e45244d.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-3f3a0e45244d.jpg" width="600" height="767"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-03360ebf4ed5.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-03360ebf4ed5.jpg" width="600" height="441"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-898c24fb3923.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-898c24fb3923.jpg" width="600" height="576"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-e1bd774edc33.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-e1bd774edc33.jpg" width="600" height="749"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-2c19a3842764.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-2c19a3842764.jpg" width="600" height="397"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-49c639f3425a-400.webp 400w, /img/clients/c-49c639f3425a.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-49c639f3425a.jpg" width="600" height="612"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-a5e17ae6333f-400.webp 400w, /img/clients/c-a5e17ae6333f.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-a5e17ae6333f.jpg" width="600" height="597"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-0ca2b5f85002-400.webp 400w, /img/clients/c-0ca2b5f85002.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-0ca2b5f85002.jpg" width="600" height="524"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-a1aad6cea072-400.webp 400w, /img/clients/c-a1aad6cea072.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-a1aad6cea072.jpg" width="600" height="602"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-22a76791b5f8-400.webp 400w, /img/clients/c-22a76791b5f8.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-22a76791b5f8.jpg" width="600" height="598"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-9444c5c9643c-400.webp 400w, /img/clients/c-9444c5c9643c.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-9444c5c9643c.jpg" width="600" height="794"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-8d97f8a69eab-400.webp 400w, /img/clients/c-8d97f8a69eab.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-8d97f8a69eab.jpg" width="600" height="633"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-193d075e2b1c-400.webp 400w, /img/clients/c-193d075e2b1c.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-193d075e2b1c.jpg" width="600" height="748"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-3f3a0e45244d-400.webp 400w, /img/clients/c-3f3a0e45244d.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-3f3a0e45244d.jpg" width="600" height="767"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-03360ebf4ed5-400.webp 400w, /img/clients/c-03360ebf4ed5.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-03360ebf4ed5.jpg" width="600" height="441"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-898c24fb3923-400.webp 400w, /img/clients/c-898c24fb3923.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-898c24fb3923.jpg" width="600" height="576"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-e1bd774edc33-400.webp 400w, /img/clients/c-e1bd774edc33.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-e1bd774edc33.jpg" width="600" height="749"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-2c19a3842764-400.webp 400w, /img/clients/c-2c19a3842764.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-2c19a3842764.jpg" width="600" height="397"></picture></div>
         <!-- duplicate for loop -->
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-49c639f3425a.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-49c639f3425a.jpg" width="600" height="612"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-a5e17ae6333f.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-a5e17ae6333f.jpg" width="600" height="597"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-0ca2b5f85002.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-0ca2b5f85002.jpg" width="600" height="524"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-a1aad6cea072.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-a1aad6cea072.jpg" width="600" height="602"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-22a76791b5f8.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-22a76791b5f8.jpg" width="600" height="598"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-9444c5c9643c.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-9444c5c9643c.jpg" width="600" height="794"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-8d97f8a69eab.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-8d97f8a69eab.jpg" width="600" height="633"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-193d075e2b1c.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-193d075e2b1c.jpg" width="600" height="748"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-3f3a0e45244d.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-3f3a0e45244d.jpg" width="600" height="767"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-03360ebf4ed5.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-03360ebf4ed5.jpg" width="600" height="441"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-898c24fb3923.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-898c24fb3923.jpg" width="600" height="576"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-e1bd774edc33.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-e1bd774edc33.jpg" width="600" height="749"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-2c19a3842764.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-2c19a3842764.jpg" width="600" height="397"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-49c639f3425a-400.webp 400w, /img/clients/c-49c639f3425a.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-49c639f3425a.jpg" width="600" height="612"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-a5e17ae6333f-400.webp 400w, /img/clients/c-a5e17ae6333f.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-a5e17ae6333f.jpg" width="600" height="597"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-0ca2b5f85002-400.webp 400w, /img/clients/c-0ca2b5f85002.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-0ca2b5f85002.jpg" width="600" height="524"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-a1aad6cea072-400.webp 400w, /img/clients/c-a1aad6cea072.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-a1aad6cea072.jpg" width="600" height="602"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-22a76791b5f8-400.webp 400w, /img/clients/c-22a76791b5f8.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-22a76791b5f8.jpg" width="600" height="598"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-9444c5c9643c-400.webp 400w, /img/clients/c-9444c5c9643c.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-9444c5c9643c.jpg" width="600" height="794"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-8d97f8a69eab-400.webp 400w, /img/clients/c-8d97f8a69eab.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-8d97f8a69eab.jpg" width="600" height="633"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-193d075e2b1c-400.webp 400w, /img/clients/c-193d075e2b1c.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-193d075e2b1c.jpg" width="600" height="748"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-3f3a0e45244d-400.webp 400w, /img/clients/c-3f3a0e45244d.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-3f3a0e45244d.jpg" width="600" height="767"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-03360ebf4ed5-400.webp 400w, /img/clients/c-03360ebf4ed5.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-03360ebf4ed5.jpg" width="600" height="441"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-898c24fb3923-400.webp 400w, /img/clients/c-898c24fb3923.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-898c24fb3923.jpg" width="600" height="576"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-e1bd774edc33-400.webp 400w, /img/clients/c-e1bd774edc33.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-e1bd774edc33.jpg" width="600" height="749"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-2c19a3842764-400.webp 400w, /img/clients/c-2c19a3842764.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-2c19a3842764.jpg" width="600" height="397"></picture></div>
       </div>
     </div>
     <div class="clients-row clients-row-right">
       <div class="clients-track">
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-7ec72f5d5f7c.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-7ec72f5d5f7c.jpg" width="600" height="760"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-855fac0ab0a4.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-855fac0ab0a4.jpg" width="600" height="658"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-1484b29c1848.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-1484b29c1848.jpg" width="600" height="1066"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-44123e931cf0.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-44123e931cf0.jpg" width="600" height="603"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-8b5cafc6742f.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-8b5cafc6742f.jpg" width="600" height="602"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-694e4ff1f028.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-694e4ff1f028.jpg" width="600" height="601"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-a1aad6cea072.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-a1aad6cea072.jpg" width="600" height="602"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-a5e17ae6333f.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-a5e17ae6333f.jpg" width="600" height="597"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-0e825d8dbe5f.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-0e825d8dbe5f.jpg" width="600" height="598"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-7805108a62b3.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-7805108a62b3.jpg" width="600" height="601"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-d5a299833803.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-d5a299833803.jpg" width="600" height="603"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-d21f686b18aa.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-d21f686b18aa.jpg" width="600" height="601"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-0f51da672c21.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-0f51da672c21.jpg" width="600" height="603"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-7ec72f5d5f7c-400.webp 400w, /img/clients/c-7ec72f5d5f7c.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-7ec72f5d5f7c.jpg" width="600" height="760"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-855fac0ab0a4-400.webp 400w, /img/clients/c-855fac0ab0a4.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-855fac0ab0a4.jpg" width="600" height="658"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-1484b29c1848-400.webp 400w, /img/clients/c-1484b29c1848.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-1484b29c1848.jpg" width="600" height="1066"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-44123e931cf0-400.webp 400w, /img/clients/c-44123e931cf0.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-44123e931cf0.jpg" width="600" height="603"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-8b5cafc6742f-400.webp 400w, /img/clients/c-8b5cafc6742f.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-8b5cafc6742f.jpg" width="600" height="602"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-694e4ff1f028-400.webp 400w, /img/clients/c-694e4ff1f028.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-694e4ff1f028.jpg" width="600" height="601"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-a1aad6cea072-400.webp 400w, /img/clients/c-a1aad6cea072.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-a1aad6cea072.jpg" width="600" height="602"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-a5e17ae6333f-400.webp 400w, /img/clients/c-a5e17ae6333f.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-a5e17ae6333f.jpg" width="600" height="597"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-0e825d8dbe5f-400.webp 400w, /img/clients/c-0e825d8dbe5f.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-0e825d8dbe5f.jpg" width="600" height="598"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-7805108a62b3-400.webp 400w, /img/clients/c-7805108a62b3.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-7805108a62b3.jpg" width="600" height="601"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-d5a299833803-400.webp 400w, /img/clients/c-d5a299833803.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-d5a299833803.jpg" width="600" height="603"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-d21f686b18aa-400.webp 400w, /img/clients/c-d21f686b18aa.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-d21f686b18aa.jpg" width="600" height="601"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-0f51da672c21-400.webp 400w, /img/clients/c-0f51da672c21.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-0f51da672c21.jpg" width="600" height="603"></picture></div>
         <!-- duplicate for loop -->
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-7ec72f5d5f7c.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-7ec72f5d5f7c.jpg" width="600" height="760"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-855fac0ab0a4.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-855fac0ab0a4.jpg" width="600" height="658"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-1484b29c1848.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-1484b29c1848.jpg" width="600" height="1066"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-44123e931cf0.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-44123e931cf0.jpg" width="600" height="603"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-8b5cafc6742f.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-8b5cafc6742f.jpg" width="600" height="602"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-694e4ff1f028.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-694e4ff1f028.jpg" width="600" height="601"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-a1aad6cea072.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-a1aad6cea072.jpg" width="600" height="602"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-a5e17ae6333f.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-a5e17ae6333f.jpg" width="600" height="597"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-0e825d8dbe5f.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-0e825d8dbe5f.jpg" width="600" height="598"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-7805108a62b3.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-7805108a62b3.jpg" width="600" height="601"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-d5a299833803.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-d5a299833803.jpg" width="600" height="603"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-d21f686b18aa.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-d21f686b18aa.jpg" width="600" height="601"></picture></div>
-        <div class="client-thumb"><picture><source srcset="/img/clients/c-0f51da672c21.webp" type="image/webp"><img alt="Happy client" loading="lazy" src="/img/clients/c-0f51da672c21.jpg" width="600" height="603"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-7ec72f5d5f7c-400.webp 400w, /img/clients/c-7ec72f5d5f7c.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-7ec72f5d5f7c.jpg" width="600" height="760"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-855fac0ab0a4-400.webp 400w, /img/clients/c-855fac0ab0a4.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-855fac0ab0a4.jpg" width="600" height="658"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-1484b29c1848-400.webp 400w, /img/clients/c-1484b29c1848.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-1484b29c1848.jpg" width="600" height="1066"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-44123e931cf0-400.webp 400w, /img/clients/c-44123e931cf0.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-44123e931cf0.jpg" width="600" height="603"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-8b5cafc6742f-400.webp 400w, /img/clients/c-8b5cafc6742f.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-8b5cafc6742f.jpg" width="600" height="602"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-694e4ff1f028-400.webp 400w, /img/clients/c-694e4ff1f028.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-694e4ff1f028.jpg" width="600" height="601"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-a1aad6cea072-400.webp 400w, /img/clients/c-a1aad6cea072.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-a1aad6cea072.jpg" width="600" height="602"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-a5e17ae6333f-400.webp 400w, /img/clients/c-a5e17ae6333f.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-a5e17ae6333f.jpg" width="600" height="597"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-0e825d8dbe5f-400.webp 400w, /img/clients/c-0e825d8dbe5f.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-0e825d8dbe5f.jpg" width="600" height="598"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-7805108a62b3-400.webp 400w, /img/clients/c-7805108a62b3.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-7805108a62b3.jpg" width="600" height="601"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-d5a299833803-400.webp 400w, /img/clients/c-d5a299833803.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-d5a299833803.jpg" width="600" height="603"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-d21f686b18aa-400.webp 400w, /img/clients/c-d21f686b18aa.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-d21f686b18aa.jpg" width="600" height="601"></picture></div>
+        <div class="client-thumb"><picture><source srcset="/img/clients/c-0f51da672c21-400.webp 400w, /img/clients/c-0f51da672c21.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img alt="Happy client" loading="lazy" decoding="async" src="/img/clients/c-0f51da672c21.jpg" width="600" height="603"></picture></div>
       </div>
     </div>
   </div>
@@ -513,7 +536,7 @@
     <!-- Step 01 — LEFT card -->
     <div class="step-row r-left reveal-s">
       <a href="#contact" class="step-card">
-        <picture><source srcset="/img/clients/c-66494d952a62.webp" type="image/webp"><img class="step-card-img"  alt="Talk to Jesse" loading="lazy" src="/img/clients/c-66494d952a62.jpg" width="1200" height="800"></picture>
+        <picture><source srcset="/img/clients/c-66494d952a62-400.webp 400w, /img/clients/c-66494d952a62.webp 600w" sizes="(max-width:760px) 128px, 140px" type="image/webp"><img class="step-card-img"  alt="Talk to Jesse" loading="lazy" src="/img/clients/c-66494d952a62.jpg" width="1200" height="800"></picture>
         <div class="step-card-overlay"></div>
         <div class="step-card-content">
           <div class="step-card-title">We Talk.</div>
@@ -720,12 +743,16 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
   var hero = stage.querySelector('.hero');
   var reveal = document.getElementById('heroReveal');
   if(!hero || !reveal) return;
-  var ticking = false;
+  var ticking = false, on = false, max = 1;
+  // Phones and reduced motion: the hero scrolls like a normal page (no scale or tilt).
+  var calm = window.matchMedia('(max-width:760px), (prefers-reduced-motion: reduce)');
+
+  function measure(){ max = Math.max(1, stage.offsetHeight - window.innerHeight); }
 
   function update(){
-    var rect = stage.getBoundingClientRect();
-    var max = stage.offsetHeight - window.innerHeight;
-    var progress = Math.max(0, Math.min(1, -rect.top / max));
+    ticking = false;
+    if(!on) return;
+    var progress = Math.max(0, Math.min(1, (window.scrollY - stage.offsetTop) / max));
 
     // Section 1 (hero): scale 1 → 0.8, rotate 0 → -5
     var s1Scale = 1 - progress * 0.2;
@@ -736,19 +763,33 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
     var s2Scale = 0.8 + progress * 0.2;
     var s2Rot = 5 - progress * 5;
     reveal.style.transform = 'scale(' + s2Scale.toFixed(4) + ') rotate(' + s2Rot.toFixed(3) + 'deg)';
-
-    ticking = false;
   }
 
   function onScroll(){
-    if(!ticking){
+    if(on && !ticking){
       window.requestAnimationFrame(update);
       ticking = true;
     }
   }
+  function setMode(){
+    on = !calm.matches;
+    if(!on){ hero.style.transform = ''; reveal.style.transform = ''; }
+    measure(); update();
+  }
   window.addEventListener('scroll', onScroll, {passive:true});
-  window.addEventListener('resize', onScroll);
-  update();
+  window.addEventListener('resize', function(){ measure(); onScroll(); });
+  if(calm.addEventListener) calm.addEventListener('change', setMode);
+  setMode();
+})();
+
+// ---- Photo rows pause when off screen (no work while you read the rest of the page) ----
+(function(){
+  if(!('IntersectionObserver' in window)) return;
+  var rows = document.querySelectorAll('.clients-row');
+  var mo = new IntersectionObserver(function(es){
+    es.forEach(function(e){ e.target.classList.toggle('mq-off', !e.isIntersecting); });
+  }, {rootMargin:'100px 0px'});
+  rows.forEach(function(r){ mo.observe(r); });
 })();
 
 // ---- iOS listing-alert notification feed ----
@@ -1140,8 +1181,9 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
   var cl=[].slice.call(document.querySelectorAll('.sky-clouds .sc'));
   if(stage&&cl.length&&!reduce){
     /* each cloud travels exactly far enough to clear its side of the hero, and is fully out by 55% of the fold */
-    var hero=stage.querySelector('.hero'),dist=[],tick=false;
+    var hero=stage.querySelector('.hero'),dist=[],tick=false,max=1;
     function measure(){
+      max=Math.max(1,stage.offsetHeight-window.innerHeight);
       var ht=hero.style.transform;hero.style.transform='none';
       cl.forEach(function(c){c.style.transform='none'});
       var W=hero.getBoundingClientRect().width;
@@ -1152,7 +1194,6 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
       hero.style.transform=ht;
     }
     function drift(){
-      var max=Math.max(1,stage.offsetHeight-window.innerHeight);
       var p=Math.max(0,Math.min(1,window.scrollY/(max*.55)));
       var e=p*p*(3-2*p);
       cl.forEach(function(c,i){
