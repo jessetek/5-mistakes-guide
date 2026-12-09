@@ -128,7 +128,7 @@
    "title": "Refresh the oldest article",
    "detail": "Every run after the list above is done: refresh the article with the oldest dateModified. Update facts with sources, add a section or FAQ that answers a real question, bump dateModified, run touch.",
    "status": "repeat",
-   "note": "2026-12-02: refreshed mello-roos-explained-socal-buyers (removed unsourced $3K-$8K, 0.5-1.5%, 20-40 yr and 2% claims; added Civil Code 1102.6b notice rules and sources). Next oldest: socal-spring-buying-season-may-2026."
+   "note": "2026-12-09: refreshed socal-spring-buying-season-may-2026 (replaced invented 6.42% rate, inventory percentages and offer-count claims with real Freddie Mac April and May 2026 PMMS data). 2026-12-02: mello-roos-explained-socal-buyers. Next oldest: check dateModified of seller-pricing-strategy-socal, down-payment-assistance-california, buyer-deep-dive-pre-approval-vs-pre-qual, best-socal-cities-to-buy-2026 for unsourced claims."
   }
  ]
 }

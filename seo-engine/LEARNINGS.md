@@ -11,6 +11,11 @@ and delete it here, so this file stays short.
 - 10 of 11 farm cities had no "Real Estate Agent in <City>" page. Those are the money queries, so site tasks build them one per week.
 
 ## Log
+### 2026-12-09 (automated)
+- Article: selling-a-house-in-downey-timeline (topic 5, seller intent). About 1,040 body words, 4 sources (Civ. Code 1102.3, 1103, C.A.R. RPA, Redfin); linked from the Downey guide and cost-of-owning.
+- Site task refresh-oldest: socal-spring-buying-season-may-2026 had an invented 6.42% rate and made-up inventory figures; rewritten with real PMMS April and May 2026 numbers.
+- Hard: C.A.R. forms and ICE reports would not fetch, so I left out escrow length and the ICE closing-time figure. Fixed template kb.css v=33 to v=34 (QC failed on new builds).
+- Next: the other 2026 drafts from April (seller-pricing-strategy, down-payment-assistance, best-socal-cities) likely hold similar unsourced stats. Aim for 1,200 words; this one came in short.
 ### 2026-12-02 (automated)
 - Article: socal-rate-watch-november-2026 (monthly rate watch, first week of month). 681 body words, real PMMS data; history page and October recap updated and linked.
 - Site task refresh-oldest: mello-roos-explained-socal-buyers rewritten with only sourced claims (Civil Code 1102.6b, notice rules); the old $3K-$8K, 0.5-1.5% and 20-40 year figures had no source.
