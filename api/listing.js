@@ -1,5 +1,5 @@
 // Listing page photo gate (jessetek.net/<address-slug>, built by
-// Jessetek/outputs/listing-pages-2026-12-11/tools/build.py).
+// Jessetek/skills/listing-page/build.py).
 // A visitor who wants photos 7+ sends first name, phone and email. We screen it
 // like every other site form, upsert the contact in the Jessetek CRM, tag it with
 // the listing so a workflow can text them and alert Jesse, and leave a note that
@@ -9,6 +9,20 @@ import { saveAttribution } from './_attribution.js';
 
 const GHL = 'https://services.leadconnectorhq.com';
 const LISTING_VIEWED_FIELD = 'PIikk8xKC2SJKe6hn4W8';   // contact.listing_viewed (Jessetek CRM, made 2026-12-11)
+const LISTING_STATUS_FIELD = 'oPLiXt7kFQboLwEx4nvU';   // contact.listing_status
+const LISTING_TEXT_FIELD = 'bIGN4hjlHmKsxFm0NQKt';     // contact.listing_text: the workflow's first text is {{contact.listing_text}}
+
+// The first text by the home's status (Jesse 2026-12-11). The page only sends the status key
+// (data-state, kept current from Zillow by status_check.py); the words live here, so nobody can
+// make Jesse's number send other text by posting to this endpoint.
+const HI = 'Hey this is Jesse save my number!';
+const STATUS = {
+  for_sale:    ['For sale',    `${HI} Do you want to go tour the property?`],
+  coming_soon: ['Coming soon', `${HI} Do you want to go tour the property?`],
+  pending:     ['Pending',     `${HI} That one's in escrow, want me to find you one like it?`],
+  sold:        ['Sold',        `${HI} That one just sold, want me to find you one like it?`],
+  off_market:  ['Off market',  `${HI} That one's off the market, want me to find you one like it?`],
+};
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
@@ -19,6 +33,7 @@ export default async function handler(req, res) {
   const phone = String(b.phone || '').trim().slice(0, 30);
   const slug = String(b.slug || '');
   const address = String(b.address || '').slice(0, 120);
+  const [statusLabel, firstText] = STATUS[String(b.state || '')] || STATUS.for_sale;
 
   // Bots get a 200 so they stop retrying; nothing is created.
   const verdict = screen({ firstName, email, phone }, { honeypot: b.website, elapsed: b.elapsed });
@@ -51,16 +66,20 @@ export default async function handler(req, res) {
     const contactId = (await up.json())?.contact?.id || '';
 
     // Best effort from here on: the contact already exists.
-    // 1) "Listing Viewed" field + note + attribution first, so the workflow's text alert
-    //    to Jesse ({{contact.listing_viewed}}) always has the address.
+    // 1) Fields (address, status, first text) + note + attribution first, so the workflow's
+    //    text to the lead ({{contact.listing_text}}) and alert to Jesse are filled in when it fires.
     await Promise.allSettled([
       fetch(`${GHL}/contacts/${contactId}`, {
         method: 'PUT', headers,
-        body: JSON.stringify({ customFields: [{ id: LISTING_VIEWED_FIELD, field_value: address || `jessetek.net/${slug}` }] }),
+        body: JSON.stringify({ customFields: [
+          { id: LISTING_VIEWED_FIELD, field_value: address || `jessetek.net/${slug}` },
+          { id: LISTING_STATUS_FIELD, field_value: statusLabel },
+          { id: LISTING_TEXT_FIELD, field_value: firstText },
+        ] }),
       }),
       fetch(`${GHL}/contacts/${contactId}/notes`, {
         method: 'POST', headers,
-        body: JSON.stringify({ body: `Unlocked the address and photos for ${address || slug} on jessetek.net/${slug}` }),
+        body: JSON.stringify({ body: `Unlocked the address and photos for ${address || slug} on jessetek.net/${slug} (${statusLabel})` }),
       }),
       saveAttribution(contactId, { ...(b.attribution || {}), page: `/${slug}` }, headers),
     ]);
