@@ -59,7 +59,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=34">
+<link rel="stylesheet" href="/css/kb.css?v=35">
 </head>
 <body style="--th:#FDE99B;--th2:#D1EEF9">
 
@@ -189,7 +189,7 @@
         <div class="step-proof proof-imsg">
           <div class="proof-bubble proof-bubble-me">What's my home actually worth?</div>
           <div class="proof-bubble proof-bubble-them">Pulling comps now, I'll text you the number in 1 hour.</div>
-          <div class="proof-imsg-time">Replied in 2 min ⚡</div>
+          <div class="proof-imsg-time">Replied in 2 min</div>
         </div>
       </a>
       <div class="step-badge-wrap">
@@ -228,9 +228,9 @@
           <div class="gfx-t-day">Listing Preview</div>
           <div class="gfx-t-date">Your Home</div>
           <div class="gfx-t-tours">
-            <div class="gfx-t-slot"><span class="gfx-t-time">📸</span><span class="gfx-t-addr">24 HDR Photos</span></div>
-            <div class="gfx-t-slot"><span class="gfx-t-time">🚁</span><span class="gfx-t-addr">Drone Footage</span></div>
-            <div class="gfx-t-slot"><span class="gfx-t-time">🎬</span><span class="gfx-t-addr">Video Walkthrough</span></div>
+            <div class="gfx-t-slot"><span class="gfx-t-time"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7l1.5-3h4l1.5 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></span><span class="gfx-t-addr">24 HDR Photos</span></div>
+            <div class="gfx-t-slot"><span class="gfx-t-time"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8 8l2 2M16 8l-2 2M8 16l2-2M16 16l-2-2"/><rect x="10" y="10" width="4" height="4" rx="1"/></svg></span><span class="gfx-t-addr">Drone Footage</span></div>
+            <div class="gfx-t-slot"><span class="gfx-t-time"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span><span class="gfx-t-addr">Video Walkthrough</span></div>
           </div>
         </div>
         <div class="step-card-overlay"></div>
@@ -252,7 +252,7 @@
       <a href="#contact" class="step-card step-card--gfx">
         <div class="gfx gfx--wire">
           <div class="gfx-wr-head">Launch Day Reach</div>
-          <div class="gfx-wr-amt">All Channels <span class="gfx-wr-check">📣</span></div>
+          <div class="gfx-wr-amt">All Channels</div>
           <div class="gfx-wr-meta">MLS · Zillow · IG Reels · Email alerts</div>
           <div class="gfx-wr-tag">Day 1 · Live on Market</div>
         </div>
@@ -433,11 +433,11 @@
         <picture><source srcset="/img/clients/c-2c19a3842764.webp" type="image/webp"><img class="step-card-img"  alt="Sold and celebrating" loading="lazy" src="/img/clients/c-2c19a3842764.jpg" width="600" height="397"></picture>
         <div class="step-card-overlay"></div>
         <div class="step-card-content">
-          <div class="step-card-title">Sold. Get Paid. 🎉</div>
+          <div class="step-card-title">Sold. Get Paid.</div>
           <div class="step-card-desc">Wire hits your bank same day as closing. Your home is sold. $40K over asking is now yours. Onto the next chapter.</div>
         </div>
         <div class="step-proof proof-sold">
-          <div class="proof-sold-icon">🔑</div>
+          <div class="proof-sold-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L19 4"/><path d="M15.5 7.5l2.5 2.5"/><path d="M13.5 9.5l2 2"/></svg></div>
           <div class="proof-sold-text-wrap">
             <div class="proof-sold-title">SOLD</div>
             <div class="proof-sold-sub">+$40K over asking</div>
@@ -836,7 +836,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 <script>
 (function(){
-  fetch('/api/rates', { cache: 'force-cache' })
+  fetch('/api/rates', { cache: 'no-cache' })
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(d){
       if(!d || typeof d.current !== 'number') return;

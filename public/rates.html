@@ -181,7 +181,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=34">
+<link rel="stylesheet" href="/css/kb.css?v=35">
 </head>
 <body style="--th:#9ED4EF;--th2:#B8CAF5">
 
@@ -244,29 +244,15 @@
 <!-- ===================== HERO + EMBED FORM ===================== -->
 <section class="rates-hero" id="top">
 
-  <!-- Cursor-following glow -->
-  <div class="rv2-orb" id="rv2Orb" aria-hidden="true"></div>
 
   <!-- Live market ticker tape -->
-  <div class="rv2-tape" aria-hidden="true">
-    <div class="rv2-tape-track" id="tapeTrack">
+  <div class="rv2-tape rv2-still" aria-label="This week's mortgage rates">
+    <div class="rv2-tape-track">
       <div class="rv2-tape-set">
-        <span class="rv2-tick">30-yr Fixed <b class="rv2-t30v">6.42%</b> <b class="dn rv2-t30d">↓ 0.08</b></span>
-        <span class="rv2-tick">15-yr Fixed <b>5.89%</b> <b class="up">↑ 0.03</b></span>
-        <span class="rv2-tick">FHA <b>6.18%</b> <b class="dn">↓ 0.05</b></span>
-        <span class="rv2-tick">VA <b>6.05%</b> <b class="dn">↓ 0.04</b></span>
-        <span class="rv2-tick">Jumbo <b>6.55%</b> <b class="fl">→ flat</b></span>
-        <span class="rv2-tick">5/1 ARM <b>5.98%</b> <b class="up">↑ 0.02</b></span>
-        <span class="rv2-tick">Next update <b>Thursday 11:30am PT</b></span>
-      </div>
-      <div class="rv2-tape-set">
-        <span class="rv2-tick">30-yr Fixed <b class="rv2-t30v">6.42%</b> <b class="dn rv2-t30d">↓ 0.08</b></span>
-        <span class="rv2-tick">15-yr Fixed <b>5.89%</b> <b class="up">↑ 0.03</b></span>
-        <span class="rv2-tick">FHA <b>6.18%</b> <b class="dn">↓ 0.05</b></span>
-        <span class="rv2-tick">VA <b>6.05%</b> <b class="dn">↓ 0.04</b></span>
-        <span class="rv2-tick">Jumbo <b>6.55%</b> <b class="fl">→ flat</b></span>
-        <span class="rv2-tick">5/1 ARM <b>5.98%</b> <b class="up">↑ 0.02</b></span>
-        <span class="rv2-tick">Next update <b>Thursday 11:30am PT</b></span>
+        <span class="rv2-tick">30-yr fixed <b class="rv2-t30v">7.23%</b> <b class="up rv2-t30d">↑ 0.02</b></span>
+        <span class="rv2-tick rv2-t15" hidden>15-yr fixed <b class="rv2-t15v"></b> <b class="rv2-t15d"></b></span>
+        <span class="rv2-tick rv2-src">Freddie Mac weekly average</span>
+        <span class="rv2-tick">Next text <b>Thursday 11:30am PT</b></span>
       </div>
     </div>
   </div>
@@ -365,7 +351,7 @@
             data-form-id="Ps3v5dcxDnF2e1dspdMi"
             title="mortgage rate text sign-up"></iframe>
         </div>
-        <div class="rates-form-trust">🔒 Cancel anytime. Reply STOP to any text. ~4 msgs/mo. No spam.</div>
+        <div class="rates-form-trust">Cancel anytime. Reply STOP to any text. ~4 msgs/mo. No spam.</div>
         <details class="rates-form-tcpa" style="margin-top:10px;font-size:11px;color:var(--text3);line-height:1.55">
           <summary style="cursor:pointer;color:var(--text3);font-size:11px;text-align:center;list-style:none;outline:none">Full SMS terms (TCPA disclosure)</summary>
           <div style="margin-top:8px;text-align:center">
@@ -480,7 +466,7 @@
         <div class="rates-phone-time">THU 11:30 AM</div>
         <div class="rates-phone-typing t1" aria-hidden="true"><span></span><span></span><span></span></div>
         <div class="rates-phone-bubble b1">
-          📊 This week's 30-yr fixed: <strong>6.42%</strong> ↓ 0.08 from last Thursday.
+          This week's 30-yr fixed: <strong>6.42%</strong> ↓ 0.08 from last Thursday.
         </div>
         <div class="rates-phone-typing t2" aria-hidden="true"><span></span><span></span><span></span></div>
         <div class="rates-phone-bubble b2">
@@ -488,7 +474,7 @@
         </div>
         <div class="rates-phone-typing t3" aria-hidden="true"><span></span><span></span><span></span></div>
         <div class="rates-phone-bubble b3">
-          🤙 Jesse
+          Jesse
         </div>
       </div>
     </div>
@@ -825,7 +811,7 @@
     var lastCoords = [];
 
     function loadAndRender(weeks){
-      fetch('/api/rates?weeks=' + weeks, { cache: 'force-cache' })
+      fetch('/api/rates?weeks=' + weeks, { cache: 'no-cache' })
         .then(function(r){ return r.ok ? r.json() : null; })
         .then(function(d){ render(d, weeks); })
         .catch(function(){});
@@ -863,6 +849,19 @@
       window.__liveRate = d.current;
       if(window.__labRefresh) window.__labRefresh();
       document.querySelectorAll('.rv2-t30v').forEach(function(el){ el.textContent = d.current.toFixed(2) + '%'; });
+      // 15-yr and the as-of date come from the same Freddie Mac feed (api/rates.js), never typed in.
+      if (typeof d.rate15 === 'number') {
+        var d15 = d.delta15 || 0;
+        document.querySelectorAll('.rv2-t15v').forEach(function(el){ el.textContent = d.rate15.toFixed(2) + '%'; });
+        document.querySelectorAll('.rv2-t15d').forEach(function(el){
+          el.textContent = (d15 > 0 ? '↑ ' : (d15 < 0 ? '↓ ' : '→ ')) + (d15 === 0 ? 'flat' : Math.abs(d15).toFixed(2));
+          el.className = 'rv2-t15d ' + (d15 > 0 ? 'up' : (d15 < 0 ? 'dn' : 'fl'));
+        });
+        document.querySelectorAll('.rv2-t15').forEach(function(el){ el.hidden = false; });
+      }
+      if (d.asOf) document.querySelectorAll('.rv2-src').forEach(function(el){
+        el.textContent = 'Freddie Mac weekly average, week of ' + new Date(d.asOf + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+      });
       document.querySelectorAll('.rv2-t30d').forEach(function(el){
         var dd = d.delta || 0;
         el.textContent = (dd > 0 ? '↑ ' : (dd < 0 ? '↓ ' : '→ ')) + (dd === 0 ? 'flat' : Math.abs(dd).toFixed(2));

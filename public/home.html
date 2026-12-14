@@ -104,7 +104,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=34">
+<link rel="stylesheet" href="/css/kb.css?v=35">
 <style id="phoneCalm">
 /* Phones (2026-11-27 QC): the hero and 100+ Families scroll like a normal page.
    No scale/rotate while scrolling, no full-screen sections with empty space,
@@ -552,7 +552,7 @@
         <div class="step-proof proof-imsg">
           <div class="proof-bubble proof-bubble-me">Hi Jesse, can we chat?</div>
           <div class="proof-bubble proof-bubble-them">Of course! At 3pm today?</div>
-          <div class="proof-imsg-time">Replied in 2 min ⚡</div>
+          <div class="proof-imsg-time">Replied in 2 min</div>
         </div>
       </a>
       <div class="step-badge-wrap">
@@ -568,7 +568,7 @@
       <a href="#contact" class="step-card has-mockup">
         <div class="checklist-mockup">
           <div class="checklist-header">
-            <div class="checklist-emoji">🏡</div>
+            <div class="checklist-emoji"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/></svg></div>
             <div>
               <div class="checklist-title">Your Game Plan</div>
               <div class="checklist-sub">Customized to you</div>
@@ -615,7 +615,7 @@
           <div class="step-card-desc">Keys in hand. No stress. No regrets.</div>
         </div>
         <div class="step-proof proof-sold proof-left">
-          <div class="proof-sold-icon">🔑</div>
+          <div class="proof-sold-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L19 4"/><path d="M15.5 7.5l2.5 2.5"/><path d="M13.5 9.5l2 2"/></svg></div>
           <div class="proof-sold-text-wrap">
             <div class="proof-sold-title">SOLD</div>
             <div class="proof-sold-sub">28 day escrow</div>
@@ -1122,7 +1122,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 <script>
 (function(){
-  fetch('/api/rates', { cache: 'force-cache' })
+  fetch('/api/rates', { cache: 'no-cache' })
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(d){
       if(!d || typeof d.current !== 'number') return;

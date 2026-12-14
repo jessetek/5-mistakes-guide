@@ -93,11 +93,36 @@ export default async function handler(req, res) {
     const last = ascending[ascending.length - 1];
     const prev = ascending[ascending.length - 2];
 
+    // 15-yr fixed from the same Freddie Mac survey (MORTGAGE15US), for the /rates hero row.
+    // Optional: if this call fails the page simply hides the 15-yr line. The other loan types
+    // (FHA, VA, Jumbo, ARM) are not in this survey, so the site no longer shows them (2026-12-13:
+    // they were hardcoded and went stale).
+    let rate15 = null, delta15 = null;
+    try {
+      const r15 = await fetch(
+        `https://api.stlouisfed.org/fred/series/observations?series_id=MORTGAGE15US&api_key=${apiKey}` +
+        `&file_type=json&sort_order=desc&limit=6`,
+        { headers: { Accept: 'application/json' } }
+      );
+      if (r15.ok) {
+        const o15 = ((await r15.json()).observations || [])
+          .filter((o) => o && o.value && o.value !== '.')
+          .map((o) => parseFloat(o.value))
+          .filter(Number.isFinite);
+        if (o15.length >= 2) {
+          rate15 = o15[0];
+          delta15 = Math.round((o15[0] - o15[1]) * 100) / 100;
+        }
+      }
+    } catch (e) { /* keep rate15 null */ }
+
     return res.status(200).json({
       current: last.value,
       delta: Math.round((last.value - prev.value) * 100) / 100,
       asOf: last.date,
       points: ascending,
+      rate15,
+      delta15,
       source: 'fred',
     });
   } catch (err) {

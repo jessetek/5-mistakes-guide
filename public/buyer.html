@@ -59,7 +59,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=34">
+<link rel="stylesheet" href="/css/kb.css?v=35">
 </head>
 <body style="--th:#FDE99B;--th2:#D1EEF9">
 
@@ -203,7 +203,7 @@
         <div class="step-proof proof-imsg">
           <div class="proof-bubble proof-bubble-me">Should I talk to a lender first?</div>
           <div class="proof-bubble proof-bubble-them">Yes, I'll connect you with mine. No cost, no pressure.</div>
-          <div class="proof-imsg-time">Replied in 2 min ⚡</div>
+          <div class="proof-imsg-time">Replied in 2 min</div>
         </div>
       </a>
       <div class="step-badge-wrap">
@@ -221,12 +221,12 @@
           <div class="gfx-w-label">Your Wishlist</div>
           <div class="gfx-w-title">Must-Haves.</div>
           <div class="gfx-w-tags">
-            <span class="gfx-w-tag">🏠 3BR+</span>
-            <span class="gfx-w-tag">🛁 2BA+</span>
-            <span class="gfx-w-tag">🚗 Garage</span>
-            <span class="gfx-w-tag">💰 &lt;$700K</span>
-            <span class="gfx-w-tag">📍 Downey</span>
-            <span class="gfx-w-tag">🌳 Yard</span>
+            <span class="gfx-w-tag">3BR+</span>
+            <span class="gfx-w-tag">2BA+</span>
+            <span class="gfx-w-tag">Garage</span>
+            <span class="gfx-w-tag">&lt;$700K</span>
+            <span class="gfx-w-tag">Downey</span>
+            <span class="gfx-w-tag">Yard</span>
           </div>
         </div>
         <div class="step-card-overlay"></div>
@@ -294,7 +294,7 @@
           <div class="step-card-desc">Deep breath. This is where it gets real, scary AND exciting. You're officially buying a home. I've got you from here.</div>
         </div>
         <div class="step-proof proof-sold">
-          <div class="proof-sold-icon">💙</div>
+          <div class="proof-sold-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div>
           <div class="proof-sold-text-wrap">
             <div class="proof-sold-title">IN ESCROW</div>
             <div class="proof-sold-sub">Day 1 of 30</div>
@@ -426,11 +426,11 @@
         <picture><source srcset="/img/clients/c-49c639f3425a.webp" type="image/webp"><img class="step-card-img"  alt="Move in day celebration" loading="lazy" src="/img/clients/c-49c639f3425a.jpg" width="600" height="612"></picture>
         <div class="step-card-overlay"></div>
         <div class="step-card-content">
-          <div class="step-card-title">You're Home. 🎉</div>
+          <div class="step-card-title">You're Home.</div>
           <div class="step-card-desc">Keys in hand. Move-in day. Your first home is officially yours. Tag me on Instagram so I can celebrate with you.</div>
         </div>
         <div class="step-proof proof-sold">
-          <div class="proof-sold-icon">🔑</div>
+          <div class="proof-sold-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L19 4"/><path d="M15.5 7.5l2.5 2.5"/><path d="M13.5 9.5l2 2"/></svg></div>
           <div class="proof-sold-text-wrap">
             <div class="proof-sold-title">HOME</div>
             <div class="proof-sold-sub">Welcome home</div>
@@ -823,7 +823,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 <script>
 (function(){
-  fetch('/api/rates', { cache: 'force-cache' })
+  fetch('/api/rates', { cache: 'no-cache' })
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(d){
       if(!d || typeof d.current !== 'number') return;

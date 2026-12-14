@@ -1092,3 +1092,80 @@ html body .f-jtek{opacity:1!important}
   html body .td-line2, html body .step-card-num,
   html body .calc-range span, html body .lh-eyebrow, html body .nx-range-meta span, html body .vf-label{font-size:12px!important}
 }
+
+/* ============ UNSLOP PASS (2026-12-13, runs/unslop-audit-2026-12-13/AUDIT.md) ============
+   Polish mode: keeps the guide look, removes the AI tells left in older components.
+   Quiet chrome, one ink accent, serif figures, no glow, no gradient text, no loops. */
+
+/* Valuation: Zestimate vs CMA. Was pink and green gradient cards with 800 red/green numbers and a glow. */
+html body .val-comp-card,html body .val-comp-card.bad,html body .val-comp-card.good{
+  background:#fff!important;border:1px solid var(--kb-line)!important;box-shadow:var(--shadow)!important}
+html body .val-comp-card .val-comp-label{color:var(--kb-mute)!important;font-weight:500!important;letter-spacing:0!important;text-transform:none!important;font-size:13px!important}
+html body .val-comp-num{font-family:var(--kb-serif)!important;font-weight:400!important;letter-spacing:-.02em!important;color:var(--kb-ink)!important;font-variant-numeric:tabular-nums}
+html body .val-comp-card.bad .val-comp-num{color:var(--kb-mute)!important;text-decoration-color:rgba(3,3,2,.35)!important;text-decoration-thickness:2px!important}
+html body .val-comp-card.good .val-comp-num{color:var(--kb-ink)!important}
+html body .val-comp-stat::before{display:none!important}
+html body .val-comp-stat-big{font-family:var(--kb-serif)!important;font-weight:400!important;letter-spacing:-.02em!important;background:none!important}
+
+/* Gradient text leftovers become solid ink (they hid behind transparent fills). */
+html body .sellers-stat-num,html body .clients-marquee-count,html body .nx-result-amount,
+html body .rv2-lab-out b,html body .rb-headline .neutral,html body .fam-count,html body .fc-num{
+  background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--kb-ink)!important}
+html body .rb-headline .pos{background:none!important;-webkit-text-fill-color:currentColor!important;color:#2f6b3f!important}
+html body .rb-headline .neg{background:none!important;-webkit-text-fill-color:currentColor!important;color:#9a3a32!important}
+html body .sellers-stat-num,html body .clients-marquee-count,html body .nx-result-amount{
+  font-family:var(--kb-serif)!important;font-weight:400!important;letter-spacing:-.02em!important;font-variant-numeric:tabular-nums}
+
+/* Line icons that replaced emoji: one stroke, ink color, sized by their box. */
+.ico{display:block;width:100%;height:100%}
+html body .proof-sold-icon,html body .checklist-emoji{width:24px;height:24px;font-size:0;color:var(--kb-ink)}
+html body .val-benefit-icon,html body .service-icon,html body .sellers-why-icon{width:30px;height:30px;font-size:0;color:var(--kb-ink)}
+html body .val-cma-icon{color:var(--kb-ink);background:var(--kb-tile)!important;border:1px solid var(--kb-line);font-size:0}
+html body .val-cma-icon .ico{width:22px;height:22px}
+html body .gfx-t-time{color:var(--kb-ink2)!important;font-size:0}
+html body .gfx-t-time .ico{width:16px;height:16px}
+.wrap .icon .ico{width:44px;height:44px;margin:0 auto}
+
+/* Comparison table: the cell text stays one block next to its check mark. */
+html body .compare-cell .cc-txt{display:block;min-width:0}
+
+/* Motion: nothing loops unless it is live. Kept on purpose: home headline cursor, the
+   100+ Families photo wall and the reviews scroll (Jesse approved those). */
+html body .btn-scroll .arrow-down,html body .gfx-mls-live-dot,html body .rates-phone-typing span,
+html body .hero-badge-dot,html body #rcPulse,html body .rv2-glow::before,html body .rates-how-dash,
+html body .rv2-cta-count::before,html body .rb-result-tag::before,html body .rv2-hl .hl>span.g{animation:none!important}
+html body .rv2-hl .hl>span.g{transform:none!important}
+html body #rcPulse{display:none}
+html body .rv2-orb{display:none!important}
+
+/* Rates hero: one still row of live Freddie Mac numbers (was a looping tape with 4 typed-in rates). */
+html body .rv2-still{-webkit-mask-image:none!important;mask-image:none!important;background:rgba(255,255,255,.35)!important;border-top:1px solid var(--kb-line)!important}
+html body .rv2-still .rv2-tape-track{animation:none!important;width:auto!important;justify-content:center}
+html body .rv2-still .rv2-tape-set{gap:32px;flex-wrap:wrap;justify-content:center;padding:12px 20px}
+html body .rv2-still .rv2-tick{text-transform:none!important;letter-spacing:0!important;font-size:13px!important;font-weight:400!important;color:var(--kb-ink2)!important}
+html body .rv2-still .rv2-tick b{color:var(--kb-ink)!important;font-weight:500!important}
+html body .rv2-still .rv2-tick .up,html body .rv2-still .rv2-tick .dn,html body .rv2-still .rv2-tick .fl{color:var(--kb-ink2)!important;font-weight:400!important}
+@media (max-width:767px){html body .rv2-still .rv2-tape-set{gap:6px 20px}html body .rv2-still .rv2-tick{font-size:12px!important}}
+
+/* Calculators and step mockups: weights 400 to 600, sentence case labels. */
+html body .nx-value,html body .rb-value,html body .rv2-cell b,html body .nx-donut-center strong{font-weight:500!important;letter-spacing:0!important}
+html body .gfx-w-label,html body .gfx-w-title,html body .gfx-in-label,html body .gfx-in-title,html body .gfx-t-day,
+html body .gfx-wr-head,html body .gfx-ap-head,html body .gfx-in-box,html body .gfx-sg-brand,html body .step-card-num,
+html body .nx-result-label,html body .rb-result-tag,html body .calc-live-badge,html body .rb-section-label,html body .rv2-count-label,html body .rv2-cell i{
+  font-weight:600!important;text-transform:none!important;letter-spacing:0!important}
+
+/* Seller Net donut: what you keep is the one ink color; the costs are quiet steps of the ramp. */
+html body #nxArcNet{stroke:var(--kb-ink)}
+html body #nxArcMortgage{stroke:#9b9893}
+html body #nxArcCommission{stroke:#c4c0b9}
+html body #nxArcOther{stroke:#e2ded7}
+html body .nx-legend-row:nth-child(1) .nx-legend-dot{background:var(--kb-ink)!important}
+html body .nx-legend-row:nth-child(2) .nx-legend-dot{background:#9b9893!important}
+html body .nx-legend-row:nth-child(3) .nx-legend-dot{background:#c4c0b9!important}
+html body .nx-legend-row:nth-child(4) .nx-legend-dot{background:#e2ded7!important}
+html body .nx-row.divider strong{color:var(--kb-ink)!important}
+/* Seller Net donut center: the label wraps inside the ring instead of spilling over it. */
+html body .nx-donut-center{padding:0 24px;text-transform:none!important;letter-spacing:0!important;font-size:11px!important;font-weight:500!important}
+/* Still rate row: full width so it wraps on phones instead of clipping at both edges. */
+html body .rv2-still .rv2-tape-track{width:100%!important}
+html body .rv2-still .rv2-tape-set{flex-shrink:1!important;width:100%;box-sizing:border-box}

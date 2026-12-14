@@ -58,7 +58,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=34">
+<link rel="stylesheet" href="/css/kb.css?v=35">
 </head>
 <body style="--th:#FDE99B;--th2:#D1EEF9">
 
@@ -202,7 +202,7 @@
           <button type="submit" class="vf-submit" id="vfSubmit" style="margin:0;width:auto;padding:14px 24px">Get my home value report →</button>
         </div>
         <div class="vf-trust" style="margin-top:14px">
-          🔒 Your info is safe, never shared. Just used to send you your CMA within 24h.
+          Your info is safe, never shared. Just used to send you your CMA within 24h.
         </div>
       </div>
 
@@ -333,17 +333,17 @@
 <section class="val-benefits">
   <div class="val-benefits-inner">
     <div class="val-benefit reveal-s">
-      <div class="val-benefit-icon">📊</div>
+      <div class="val-benefit-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20v-8"/><path d="M10 20V5"/><path d="M16 20v-11"/><path d="M3 20h18"/></svg></div>
       <h3>Real Comps, Not Algorithms</h3>
       <p>Zillow's Zestimate is off by an average of 7%. I pull actual recent sales of homes like yours, in your exact neighborhood.</p>
     </div>
     <div class="val-benefit reveal-s d1">
-      <div class="val-benefit-icon">⚡</div>
+      <div class="val-benefit-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
       <h3>24-Hour Turnaround</h3>
       <p>I'll send your full CMA report (with comps, market trends, and list price strategy) within 24 hours of your submission.</p>
     </div>
     <div class="val-benefit reveal-s d2">
-      <div class="val-benefit-icon">🤝</div>
+      <div class="val-benefit-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
       <h3>Zero Pressure, Zero Cost</h3>
       <p>Not ready to sell? That's fine. The valuation is yours. No calls unless you ask. No endless marketing emails. Just useful info.</p>
     </div>
@@ -395,21 +395,21 @@
 
       <div class="val-cma-card reveal-s">
         <div class="val-cma-num">01</div>
-        <div class="val-cma-icon">📊</div>
+        <div class="val-cma-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20v-8"/><path d="M10 20V5"/><path d="M16 20v-11"/><path d="M3 20h18"/></svg></div>
         <h3>Real Recent Comps</h3>
         <p>6 to 10 homes like yours, sold in the last 90 days, in your exact neighborhood. Side by side with your home, with adjustments for size, condition, and lot.</p>
       </div>
 
       <div class="val-cma-card reveal-s d1">
         <div class="val-cma-num">02</div>
-        <div class="val-cma-icon">✨</div>
+        <div class="val-cma-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/></svg></div>
         <h3>Your Competitive Edge</h3>
         <p>What makes YOUR home stand out, upgraded kitchen, corner lot, pool, walkable to schools. I pull every advantage and price it in.</p>
       </div>
 
       <div class="val-cma-card reveal-s d2">
         <div class="val-cma-num">03</div>
-        <div class="val-cma-icon">🎯</div>
+        <div class="val-cma-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
         <h3>Strategic List Price</h3>
         <p>The exact number I'd list your home at, designed to attract multiple offers and push the final price above asking. Not a guess. A strategy.</p>
       </div>
@@ -858,7 +858,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 <script>
 (function(){
-  fetch('/api/rates', { cache: 'force-cache' })
+  fetch('/api/rates', { cache: 'no-cache' })
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(d){
       if(!d || typeof d.current !== 'number') return;

@@ -56,7 +56,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=34">
+<link rel="stylesheet" href="/css/kb.css?v=35">
 </head>
 <body style="--th:#D1EEF9;--th2:#9ED4EF">
 
@@ -443,7 +443,7 @@
           <input type="checkbox" class="cl-checkbox">
           <span class="cl-checkmark"></span>
           <div class="cl-text">
-            <div class="cl-title">Sign your closing docs and get your keys 🎉</div>
+            <div class="cl-title">Sign your closing docs and get your keys</div>
             <div class="cl-hint">You did it. Welcome home. Tag Jesse on Instagram so he can celebrate with you.</div>
           </div>
         </label>
@@ -821,7 +821,7 @@ function resetChecklist() {
 </script>
 <script>
 (function(){
-  fetch('/api/rates', { cache: 'force-cache' })
+  fetch('/api/rates', { cache: 'no-cache' })
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(d){
       if(!d || typeof d.current !== 'number') return;
@@ -1046,7 +1046,7 @@ function resetChecklist() {
         {
           "@type": "HowToStep",
           "position": 28,
-          "name": "Sign your closing docs and get your keys 🎉",
+          "name": "Sign your closing docs and get your keys",
           "text": "You did it. Welcome home. Tag Jesse on Instagram so he can celebrate with you."
         }
       ]

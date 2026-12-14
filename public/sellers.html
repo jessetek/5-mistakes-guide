@@ -56,7 +56,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=34">
+<link rel="stylesheet" href="/css/kb.css?v=35">
 </head>
 <body style="--th:#B8CAF5;--th2:#9BD8A9">
 
@@ -196,31 +196,31 @@
     <div class="sellers-why-grid">
 
       <div class="sellers-why-card reveal-s">
-        <div class="sellers-why-icon">📊</div>
+        <div class="sellers-why-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20v-8"/><path d="M10 20V5"/><path d="M16 20v-11"/><path d="M3 20h18"/></svg></div>
         <h3>Real Pricing Strategy</h3>
         <p>I pull 6-10 recent comps, analyze your home's condition and features, and price it to attract multiple offers, not to sit. Overpricing is the #1 reason homes go stale.</p>
       </div>
 
       <div class="sellers-why-card reveal-s">
-        <div class="sellers-why-icon">📸</div>
+        <div class="sellers-why-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7l1.5-3h4l1.5 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div>
         <h3>Pro Photos + Video</h3>
         <p>Magazine-quality photography, drone footage, and a full walkthrough video. Staged homes sell faster and for more, and I know the stagers who get it done right.</p>
       </div>
 
       <div class="sellers-why-card reveal-s">
-        <div class="sellers-why-icon">📣</div>
+        <div class="sellers-why-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4h3l8 4V6L6 10H3z"/><path d="M17.5 9a4 4 0 0 1 0 6"/></svg></div>
         <h3>Real Marketing Reach</h3>
         <p>MLS, Zillow, Realtor.com, plus my Instagram audience. Your home reaches every buyer segment.</p>
       </div>
 
       <div class="sellers-why-card reveal-s">
-        <div class="sellers-why-icon">🤝</div>
+        <div class="sellers-why-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14a6.5 6.5 0 0 1 3.5 6"/></svg></div>
         <h3>Multiple-Offer Negotiation</h3>
         <p>When offers come in, I don't take the first one. I play them against each other, highest and best, waived contingencies, all-cash terms. I've pushed offers to $40K over asking.</p>
       </div>
 
       <div class="sellers-why-card reveal-s">
-        <div class="sellers-why-icon">📱</div>
+        <div class="sellers-why-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg></div>
         <h3>Fast Communication</h3>
         <p>Text me and you get ME, not a junior agent. Updates every step of the way. I'm responsive at 9am and 9pm.</p>
       </div>
@@ -593,7 +593,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 <script>
 (function(){
-  fetch('/api/rates', { cache: 'force-cache' })
+  fetch('/api/rates', { cache: 'no-cache' })
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(d){
       if(!d || typeof d.current !== 'number') return;
