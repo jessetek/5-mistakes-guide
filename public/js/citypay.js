@@ -91,7 +91,7 @@
   function start() {
     var boxes = document.querySelectorAll('[data-citypay]');
     if (!boxes.length) return;
-    fetch('/api/rates').then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    fetch('/api/rates', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
       .then(function (d) { return d && d.source !== 'fallback' ? d : null; })
       .catch(function () { return null; })
       .then(function (live) { boxes.forEach(function (bx) { build(bx, live); }); });

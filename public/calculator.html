@@ -326,7 +326,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
   update();
 
   // Auto-fill rate slider with this week's actual MORTGAGE30US value via /api/rates
-  fetch('/api/rates', { cache: 'force-cache' })
+  fetch('/api/rates', { cache: 'no-cache' })
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(d){
       if(!d || typeof d.current !== 'number') return;
