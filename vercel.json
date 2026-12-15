@@ -42,7 +42,14 @@
     { "source": "/best-bilingual-realtor-santa-ana", "destination": "/neighborhoods/santa-ana", "permanent": true },
     { "source": "/best-bilingual-realtor-whittier", "destination": "/real-estate-agent-whittier", "permanent": true },
     { "source": "/insights/socal-rate-watch-april-2026", "destination": "/insights/socal-mortgage-rate-history", "permanent": true },
-    { "source": "/insights/socal-rate-watch-june-2026", "destination": "/insights/socal-mortgage-rate-history", "permanent": true }
+    { "source": "/insights/socal-rate-watch-june-2026", "destination": "/insights/socal-mortgage-rate-history", "permanent": true },
+    { "source": "/sell-over-asking-anaheim", "destination": "/neighborhoods/anaheim", "permanent": true },
+    { "source": "/sell-over-asking-garden-grove", "destination": "/neighborhoods/garden-grove", "permanent": true },
+    { "source": "/sell-over-asking-santa-ana", "destination": "/neighborhoods/santa-ana", "permanent": true },
+    { "source": "/sell-over-asking-manhattan-beach", "destination": "/neighborhoods/manhattan-beach", "permanent": true },
+    { "source": "/sell-over-asking-pasadena", "destination": "/neighborhoods/pasadena", "permanent": true },
+    { "source": "/first-time-buyer-manhattan-beach", "destination": "/neighborhoods/manhattan-beach", "permanent": true },
+    { "source": "/first-time-buyer-pasadena", "destination": "/neighborhoods/pasadena", "permanent": true }
   ],
   "crons": [
     {

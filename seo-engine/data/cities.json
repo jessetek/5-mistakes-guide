@@ -44,7 +44,7 @@
    "pages": {
     "guide": "/neighborhoods/anaheim",
     "first_time_buyer": "/first-time-buyer-anaheim",
-    "sell_over_asking": "/sell-over-asking-anaheim",
+    "sell_over_asking": null,
     "agent": null
    },
    "median_sale_price": 939347,
@@ -564,7 +564,7 @@
    "pages": {
     "guide": "/neighborhoods/garden-grove",
     "first_time_buyer": "/first-time-buyer-garden-grove",
-    "sell_over_asking": "/sell-over-asking-garden-grove",
+    "sell_over_asking": null,
     "agent": null
    },
    "median_sale_price": 1043024,
@@ -757,7 +757,7 @@
    "median_source_url": "https://www.redfin.com/city/9361/CA/Irvine/housing-market"
   },
   "la-canada-flintridge": {
-   "name": "La Ca\u00f1ada Flintridge",
+   "name": "La Cañada Flintridge",
    "county": "",
    "zips": [
     "91011",
@@ -768,8 +768,8 @@
    "days_on_market": "26",
    "residents": "20K",
    "schools": [
-    "La Ca\u00f1ada High School",
-    "La Ca\u00f1ada Elementary",
+    "La Cañada High School",
+    "La Cañada Elementary",
     "Paradise Canyon Elementary"
    ],
    "neighbors": [
@@ -1017,8 +1017,8 @@
    ],
    "pages": {
     "guide": "/neighborhoods/manhattan-beach",
-    "first_time_buyer": "/first-time-buyer-manhattan-beach",
-    "sell_over_asking": "/sell-over-asking-manhattan-beach",
+    "first_time_buyer": null,
+    "sell_over_asking": null,
     "agent": null
    },
    "median_sale_price": 3784867,
@@ -1229,8 +1229,8 @@
    ],
    "pages": {
     "guide": "/neighborhoods/pasadena",
-    "first_time_buyer": "/first-time-buyer-pasadena",
-    "sell_over_asking": "/sell-over-asking-pasadena",
+    "first_time_buyer": null,
+    "sell_over_asking": null,
     "agent": null
    },
    "median_sale_price": 1201664,
@@ -1370,7 +1370,7 @@
    "pages": {
     "guide": "/neighborhoods/santa-ana",
     "first_time_buyer": "/first-time-buyer-santa-ana",
-    "sell_over_asking": "/sell-over-asking-santa-ana",
+    "sell_over_asking": null,
     "agent": null
    },
    "median_sale_price": 829423,

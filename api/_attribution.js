@@ -20,7 +20,13 @@ function cleanTouch(t) {
   };
 }
 
-const SEARCH = [[/(^|\.)google\./, 'Google search'], [/(^|\.)bing\.com$/, 'Bing search'], [/duckduckgo\.com$/, 'DuckDuckGo'], [/(^|\.)yahoo\./, 'Yahoo search'], [/chatgpt\.com$|openai\.com$/, 'ChatGPT'], [/perplexity\.ai$/, 'Perplexity']];
+// AI tools, checked BEFORE the search engines: gemini.google.com would otherwise read as Google
+// search (2026-12-15, same lists as Jtek/lib/web-attribution.js).
+const AI = [[/(^|\.)(chatgpt|openai)\.com$/, 'ChatGPT'], [/(^|\.)claude\.(ai|com)$/, 'Claude'], [/^(gemini|bard)\.google\.com$/, 'Gemini'], [/^copilot\.(microsoft\.com|cloud\.microsoft)$|^m365\.cloud\.microsoft$/, 'Copilot'], [/(^|\.)perplexity\.ai$/, 'Perplexity']];
+const AI_TAG = [[/^(chatgpt|openai)(\.com)?$/, 'ChatGPT'], [/^claude(\.ai|\.com)?$/, 'Claude'], [/^gemini(\.google\.com)?$/, 'Gemini'], [/^copilot(\.microsoft\.com|\.com)?$/, 'Copilot'], [/^perplexity(\.ai)?$/, 'Perplexity']];
+// "How did you find me?" on the valuation form. Only these answers are saved.
+export const SAID = ['ChatGPT or another AI tool', 'Google', 'Instagram', 'A friend or past client', 'Yard sign or open house', 'Something else'];
+const SEARCH = [[/(^|\.)google\./, 'Google search'], [/(^|\.)bing\.com$/, 'Bing search'], [/duckduckgo\.com$/, 'DuckDuckGo'], [/(^|\.)yahoo\./, 'Yahoo search']];
 const SOCIAL = [[/instagram\.com$/, 'Instagram'], [/facebook\.com$|fb\.com$|fb\.me$/, 'Facebook'], [/tiktok\.com$/, 'TikTok'], [/youtube\.com$|youtu\.be$/, 'YouTube'], [/linkedin\.com$|lnkd\.in$/, 'LinkedIn'], [/^t\.co$|(^|\.)x\.com$|twitter\.com$/, 'X'], [/reddit\.com$/, 'Reddit'], [/threads\.net$/, 'Threads'], [/zillow\.com$/, 'Zillow'], [/realtor\.com$/, 'Realtor.com'], [/yelp\.com$/, 'Yelp']];
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -30,9 +36,11 @@ export function sourceLabel(t) {
   if (t.gclid || (/google/.test(src) && paid)) return 'Google Ads';
   if (t.msclkid || (/bing|microsoft/.test(src) && paid)) return 'Microsoft Ads';
   if (/facebook|^fb$|instagram|^ig$|meta/.test(src) && paid) return 'Meta Ads';
+  if (src && !med) for (const [re, name] of AI_TAG) if (re.test(src)) return name;
   if (src) return med ? `${t.src} / ${t.med}` : cap(t.src);
   if (t.fbclid) return 'Facebook';
   if (t.ref) {
+    for (const [re, name] of AI) if (re.test(t.ref)) return name;
     for (const [re, name] of SEARCH) if (re.test(t.ref)) return name;
     for (const [re, name] of SOCIAL) if (re.test(t.ref)) return name;
     return `Referral: ${t.ref}`;
@@ -50,7 +58,7 @@ export function attributionValues(raw) {
   const first = cleanTouch(raw.first) || cleanTouch(raw.last);
   if (!first) return null;
   return {
-    source: sourceLabel(first),
+    source: sourceLabel(first) + (SAID.includes(raw.said) ? ` (said: ${raw.said})` : ''),
     campaign: [first.cmp, first.cnt, first.term].filter(Boolean).join(' / '),
     landing: first.land ? `jessetek.net${first.land}` : '',
     form: raw.page ? `jessetek.net${clean(raw.page, 200)}` : '',

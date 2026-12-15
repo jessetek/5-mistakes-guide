@@ -51,9 +51,10 @@
    "keyword": "how long to sell a house in downey",
    "intent": "seller",
    "city": "downey",
-   "status": "queued",
+   "status": "published",
    "why": "seller intent, complements /sell-over-asking-downey without copying it",
-   "priority": 5
+   "priority": 5,
+   "published": "2026-12-09"
   },
   {
    "slug": "living-in-whittier-ca",
@@ -91,9 +92,10 @@
    "keyword": "whittier vs la mirada",
    "intent": "compare",
    "city": "whittier",
-   "status": "queued",
+   "status": "published",
    "why": "",
-   "priority": 9
+   "priority": 9,
+   "published": "2026-12-15"
   },
   {
    "slug": "living-in-pico-rivera-ca",
@@ -504,6 +506,28 @@
    "status": "queued",
    "why": "",
    "priority": 50
+  },
+  {
+   "slug": "cost-to-sell-a-house-in-downey",
+   "title": "Cost to Sell a House in Downey, CA: 2026 Numbers",
+   "keyword": "cost to sell a house in downey",
+   "intent": "seller",
+   "city": "downey",
+   "status": "published",
+   "why": "AI search plan 2026-12",
+   "priority": 99,
+   "published": "2026-12-15"
+  },
+  {
+   "slug": "downey-vs-norwalk-where-to-buy",
+   "title": "Downey vs Norwalk: Where Should You Buy in 2026?",
+   "keyword": "downey vs norwalk",
+   "intent": "compare",
+   "city": "downey",
+   "status": "published",
+   "why": "AI search plan 2026-12",
+   "priority": 99,
+   "published": "2026-12-15"
   }
  ]
 }

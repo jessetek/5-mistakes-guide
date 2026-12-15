@@ -40,7 +40,7 @@ def chart(r):
   <div class="hub-inner">
     <div class="sec-head reveal">
       <h2 class="sec-title">Ten Years of<br>{e(r['name'])} Home Values.</h2>
-      <p class="sec-sub">The typical home value, month by month. Move across the chart to read any month.</p>
+      <p class="sec-sub">The typical home value, month by month. Move across the chart to read any month. Source: <a href="https://www.zillow.com/research/data/" target="_blank" rel="noopener">Zillow Home Value Index</a>.</p>
     </div>
     <div class="hub-card hub-chart reveal" data-hub-chart='{e(data)}'>
       <div class="hub-chart-top">
@@ -94,7 +94,7 @@ def money_buys(r):
   <div class="hub-inner">
     <div class="sec-head reveal">
       <h2 class="sec-title">What Your Money Buys<br>in {e(r['name'])}.</h2>
-      <p class="sec-sub">Typical values by home size and type, so you can match the city to your budget before you tour anything.</p>
+      <p class="sec-sub">Typical values by home size and type, from the Zillow Home Value Index, so you can match the city to your budget before you tour anything.</p>
     </div>
     <div class="hub-grid2">{left}{right}</div>
   </div>
@@ -114,7 +114,7 @@ def rent(r):
       <div class="hub-rent-l">
         <h3>Renting in {e(r['name'])}</h3>
         <div class="hub-rent-n">{money(r['rent'])}<small>/mo</small></div>
-        <p class="hub-sub">Typical asking rent, {month(r['rent_date'])}.{ch} Over a year that is {money(r['rent'] * 12)} in rent.</p>
+        <p class="hub-sub">Typical asking rent, {month(r['rent_date'])} (Zillow).{ch} Over a year that is {money(r['rent'] * 12)} in rent.</p>
       </div>
       <div class="hub-rent-r">
         <h3>Owning, at your settings above</h3>

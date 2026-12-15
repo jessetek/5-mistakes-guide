@@ -197,6 +197,20 @@
             <input type="text" name="contact" placeholder="(562) 609-4200" required autocomplete="tel" inputmode="text">
           </label>
         </div>
+        <div class="vf-row">
+          <label class="vf-field">
+            <span class="vf-label">How did you find me? (optional)</span>
+            <select name="found">
+              <option value="">Pick one</option>
+              <option>ChatGPT or another AI tool</option>
+              <option>Google</option>
+              <option>Instagram</option>
+              <option>A friend or past client</option>
+              <option>Yard sign or open house</option>
+              <option>Something else</option>
+            </select>
+          </label>
+        </div>
         <div class="mstep-nav">
           <button type="button" class="mstep-back" data-mstep-back="3">← Back</button>
           <button type="submit" class="vf-submit" id="vfSubmit" style="margin:0;width:auto;padding:14px 24px">Get my home value report →</button>
@@ -830,7 +844,8 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
     }
   ],
   "sameAs": [
-    "https://instagram.com/jessetek"
+    "https://instagram.com/jessetek",
+    "https://www.youtube.com/channel/UCOuyY2yg-q2F3l3jQb9DWXQ"
   ],
   "identifier": "DRE #02133131",
   "openingHours": "Mo-Su 08:00-21:00"
@@ -904,6 +919,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
     new FormData(form).forEach(function(v, k){ data[k] = v; });
     data.elapsed = Date.now() - loadedAt;
     data.attribution = window.siteAttribution ? window.siteAttribution() : null;
+    if (data.found && data.attribution) data.attribution.said = data.found;
 
     if (!data.address || !data.name || !data.contact) {
       err.textContent = 'Address, name, and a phone or email are all required.';
