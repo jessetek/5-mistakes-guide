@@ -33,25 +33,25 @@ export default async function handler(req, res) {
   const apiKey = process.env.FRED_API_KEY;
 
   // Static fallback — used if FRED is down or env var is missing.
-  // Keeps the page functional with sensible illustrative numbers.
+  // Real Freddie Mac weeks. seo-engine/tools/refresh_rates.py rewrites these, do not type them.
   const fallback = {
-    current: 6.42,
-    delta: -0.08,
-    asOf: null,
+    current: 7.23,
+    delta: 0.02,
+    asOf: '2026-12-10',
     points: [
-      { date: '2026-01-30', value: 6.95 },
-      { date: '2026-02-06', value: 6.88 },
-      { date: '2026-02-13', value: 6.79 },
-      { date: '2026-02-20', value: 6.71 },
-      { date: '2026-02-27', value: 6.66 },
-      { date: '2026-03-06', value: 6.58 },
-      { date: '2026-03-13', value: 6.61 },
-      { date: '2026-03-20', value: 6.55 },
-      { date: '2026-03-27', value: 6.50 },
-      { date: '2026-04-03', value: 6.48 },
-      { date: '2026-04-10', value: 6.42 },
-      { date: '2026-04-17', value: 6.50 },
-      { date: '2026-04-24', value: 6.42 }
+      { date: '2026-09-17', value: 6.95 },
+      { date: '2026-09-24', value: 7.03 },
+      { date: '2026-10-01', value: 7.28 },
+      { date: '2026-10-08', value: 7.40 },
+      { date: '2026-10-15', value: 7.40 },
+      { date: '2026-10-22', value: 7.32 },
+      { date: '2026-10-29', value: 7.24 },
+      { date: '2026-11-05', value: 7.18 },
+      { date: '2026-11-12', value: 7.11 },
+      { date: '2026-11-19', value: 7.28 },
+      { date: '2026-11-25', value: 7.21 },
+      { date: '2026-12-03', value: 7.21 },
+      { date: '2026-12-10', value: 7.23 }
     ],
     source: 'fallback',
   };

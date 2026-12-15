@@ -27,6 +27,11 @@ automatically, serving `public/`. The engine lives in `seo-engine/`, which is no
 5. If `seo-engine/data/gsc-latest.json` exists and is under 21 days old, read it. Queries in positions
    5 to 20 with impressions are the best targets. A topic that serves one of them jumps the queue.
    If the file is missing or stale, continue without it.
+6. `python3 seo-engine/tools/refresh_rates.py`. It reads the latest Freddie Mac rate and updates every page
+   that prints one (calculator, rates, sellers, buyer, checklist and more). Never type a rate by hand: in
+   December 2026 nine pages still showed a rate that was months old.
+7. `python3 seo-engine/tools/sync_faq_data.py --write`. It makes the hidden question data match the answers on
+   the page. Run it any time you edit a visible answer.
 
 ## Step 1: Pick the article topic
 - Default: the first `status: "queued"` topic in `seo-engine/topic-queue.json`.
@@ -116,6 +121,9 @@ Commit LEARNINGS.md with the same push (or a second push right after).
   tracking. `vercel.json` may only be changed by `engine.py repoint <city>` after building that city's agent page.
 - One article per run. Never publish more than one new article in a run.
 - Never invent numbers, people, quotes or reviews. If the honest version is weaker, publish the honest version.
+- **Fair housing.** Describe the place and the homes. Never say who lives in a city, who it suits ("families",
+  "young professionals"), or that it is safe or low crime. Never rank schools without a source. QC enforces this.
+- City guide corrections live in `seo-engine/tools/fair_housing_fix.py` and `fix_city_places.py` (closed or wrong places).
 - No em or en dashes. No "bilingual". No address. QC enforces this, so do not bypass it.
 - Do not send messages or email. The report below is the output.
 

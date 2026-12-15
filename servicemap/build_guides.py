@@ -405,7 +405,7 @@ def add_hub(path, slug):
     m = re.search(r'<section class="cp-section" id="payment">.*?</section>\n*', h, flags=re.S)
     if not m: return False
     h = h[:m.end()] + block + h[m.end():]
-    eat = next((x for x in ('<!-- ===================== WHERE TO EAT ===================== -->', '<!-- ===================== CTA ===================== -->', '<section class="cta-section') if x in h), '</body>')
+    eat = next((x for x in ('<!-- ===================== WHERE TO EAT ===================== -->', '<!-- ===================== CTA ===================== -->', '<section class="cta-section', '<section class="city-cta"') if x in h), '</body>')
     if on_map:
         # our map with the school dots replaces the Google embed
         m = GOOGLE_MAP.search(h)

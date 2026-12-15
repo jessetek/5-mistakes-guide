@@ -82,7 +82,7 @@
    "keyword": "closing costs los angeles county",
    "intent": "costs",
    "city": null,
-   "status": "queued",
+   "status": "published",
    "why": "",
    "priority": 8
   },
@@ -113,8 +113,8 @@
    "keyword": "la county transfer tax",
    "intent": "seller",
    "city": null,
-   "status": "queued",
-   "why": "",
+   "status": "skipped",
+   "why": "covered in la-county-closing-costs-2026",
    "priority": 11
   },
   {
@@ -133,7 +133,7 @@
    "keyword": "pico rivera vs montebello",
    "intent": "compare",
    "city": "pico-rivera",
-   "status": "queued",
+   "status": "published",
    "why": "",
    "priority": 13
   },
@@ -143,8 +143,8 @@
    "keyword": "prop 19 california",
    "intent": "seller",
    "city": null,
-   "status": "queued",
-   "why": "",
+   "status": "skipped",
+   "why": "covered in property-tax-when-you-buy-sell-or-inherit",
    "priority": 14
   },
   {
@@ -173,8 +173,8 @@
    "keyword": "first time home buyer programs los angeles county",
    "intent": "buyer",
    "city": null,
-   "status": "queued",
-   "why": "",
+   "status": "skipped",
+   "why": "covered in down-payment-assistance-california",
    "priority": 17
   },
   {
@@ -223,7 +223,7 @@
    "keyword": "bellflower vs lakewood",
    "intent": "compare",
    "city": "bellflower",
-   "status": "queued",
+   "status": "published",
    "why": "",
    "priority": 22
   },
@@ -233,7 +233,7 @@
    "keyword": "california fair plan home insurance",
    "intent": "buyer",
    "city": null,
-   "status": "queued",
+   "status": "published",
    "why": "",
    "priority": 23
   },
@@ -293,7 +293,7 @@
    "keyword": "selling a house with tenants california",
    "intent": "seller",
    "city": null,
-   "status": "queued",
+   "status": "published",
    "why": "",
    "priority": 29
   },
@@ -323,7 +323,7 @@
    "keyword": "selling inherited house california",
    "intent": "seller",
    "city": null,
-   "status": "queued",
+   "status": "published",
    "why": "",
    "priority": 32
   },
@@ -353,7 +353,7 @@
    "keyword": "buy and sell house at the same time",
    "intent": "move-up",
    "city": null,
-   "status": "queued",
+   "status": "published",
    "why": "",
    "priority": 35
   },
@@ -403,8 +403,8 @@
    "keyword": "lakewood vs long beach",
    "intent": "compare",
    "city": "lakewood",
-   "status": "queued",
-   "why": "",
+   "status": "skipped",
+   "why": "same as long-beach-vs-lakewood",
    "priority": 40
   },
   {
@@ -413,7 +413,7 @@
    "keyword": "fha vs conventional loan california",
    "intent": "buyer",
    "city": null,
-   "status": "queued",
+   "status": "skipped",
    "why": "",
    "priority": 41
   },
@@ -453,8 +453,8 @@
    "keyword": "montebello vs pico rivera",
    "intent": "compare",
    "city": "montebello",
-   "status": "queued",
-   "why": "",
+   "status": "skipped",
+   "why": "same as pico-rivera-vs-montebello",
    "priority": 45
   },
   {

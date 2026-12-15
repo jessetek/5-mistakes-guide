@@ -205,7 +205,7 @@ def schools(r):
       <div class="hub-sch">{tiles}</div>
       {hs}{ds}
       {every}
-      <p class="hub-fine">Counted from the California Department of Education school directory by each campus location{", including %d charter %s" % (ch, "school" if ch == 1 else "schools") if ch else ""}. Which school a home is assigned to depends on the address, so confirm with the district before you buy.</p>
+      <p class="hub-fine">Counted from the California Department of Education school directory by each campus location{", including %d charter %s" % (ch, "school" if ch == 1 else "schools") if ch else ""}. Which school a home is assigned to depends on the address, so confirm with the district before you buy. See how each school did on the <a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="https://www.caschooldashboard.org/" target="_blank" rel="noopener">California School Dashboard</a>.</p>
     </div>'''
 
 
@@ -239,12 +239,13 @@ def names(ps, n): return [p['name'] for p in ps[:n]]
 def story_sentences(r):
     s = r['slug']; name = r['name']; w = r['wiki']; pl = r['places']; out = []
     kind = {'city': 'city', 'cdp': 'unincorporated community', 'neighborhood': 'neighborhood'}[r['kind']]
+    a_kind = ('an ' if kind[0] in 'aeiou' else 'a ') + kind
     # where and how big
     if r['pop']:
-        out.append(_pick(s, 'a', [f'{name} is a {kind} of about {r["pop"]["n"]:,} people in {CD.COUNTY_Z[r["county"]]}.',
+        out.append(_pick(s, 'a', [f'{name} is {a_kind} of about {r["pop"]["n"]:,} people in {CD.COUNTY_Z[r["county"]]}.',
                                  f'About {r["pop"]["n"]:,} people call {name} home. It sits in {CD.COUNTY_Z[r["county"]]}.',
-                                 f'{name}, in {CD.COUNTY_Z[r["county"]]}, is a {kind} of roughly {r["pop"]["n"]:,} residents.']))
-    else: out.append(f'{name} is a {kind} in {CD.COUNTY_Z[r["county"]]}.')
+                                 f'{name}, in {CD.COUNTY_Z[r["county"]]}, is {a_kind} of roughly {r["pop"]["n"]:,} residents.']))
+    else: out.append(f'{name} is {a_kind} in {CD.COUNTY_Z[r["county"]]}.')
     # roots
     if w.get('founded') and r['kind'] == 'city':
         age = 2026 - w['founded']
