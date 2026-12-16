@@ -38,7 +38,7 @@ The site's technical foundation is now ranked-ready. These are the manual steps 
    - **Website:** https://jessetek.net/
    - **Hours:** Mon-Sun 8am-8pm (matches your schema.org openingHours)
    - **Description (750 chars max):** Use this:
-     > Jesse Oñate is a bilingual realtor (English/Spanish) helping millennials buy and sell homes across Downey, Whittier, Pico Rivera, and surrounding LA & Orange County cities. With 100+ closings, a 5.0 Google rating, and an unfiltered approach to real estate education — Jesse helps clients understand the SoCal market without pressure or sales pitches. DRE #02133131.
+     > Jesse Oñate is a bilingual realtor (English/Spanish) helping people buy and sell homes across Downey, Whittier, Pico Rivera, and surrounding LA & Orange County cities. With 100+ closings, a 5.0 Google rating, and an unfiltered approach to real estate education — Jesse helps clients understand the SoCal market without pressure or sales pitches. DRE #02133131.
 3. **Photos** (massive ranking factor):
    - Upload **logo** (square version of your headshot)
    - Upload **cover photo** (a good wide shot of you)
