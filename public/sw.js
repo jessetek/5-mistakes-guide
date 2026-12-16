@@ -4,7 +4,7 @@
 // - Network-first for HTML (always get freshest content if online)
 // - No background sync, no push (out of scope for a real-estate site)
 
-const CACHE_VERSION = 'jt-v7-2026-08-26';
+const CACHE_VERSION = 'jt-v8-2026-12-15';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
@@ -15,7 +15,7 @@ const PRECACHE = [
   '/css/main.min.css?v=49',
   '/img/jesse-headshot.webp',
   '/img/og-home.jpg',
-  '/favicon.ico',
+  '/favicon.ico?v=2',
 ];
 
 self.addEventListener('install', (event) => {
