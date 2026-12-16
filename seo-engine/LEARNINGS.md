@@ -11,6 +11,11 @@ and delete it here, so this file stays short.
 - 10 of 11 farm cities had no "Real Estate Agent in <City>" page. Those are the money queries, so site tasks build them one per week.
 
 ## Log
+### 2026-12-16 (automated)
+- Article: living-in-whittier-ca (topic 6, Whittier head target). 1,578 body words, 8 sources; linked from the Whittier guide and downey-vs-whittier-where-to-buy.
+- Site task refresh-oldest: socal-refinance-guide-2026 moved from the Nov 12 rate (7.11%) to Dec 10 (7.23%), break-even table recomputed.
+- Hard: cityofwhittier.org returns 403 and a few Wikipedia subpages 404, so history and schools came from the Whittier article, the 1987 quake page and the Habitat Authority site. refresh_rates and sync_faq touched 2 other pages; a lot of non-engine work landed on main since Dec 9, so check git log first.
+- Next: best-neighborhoods-in-whittier (queued), then refresh the rate watch pages or check best-socal-cities and down-payment-assistance drafts for unsourced stats.
 ### 2026-12-09 (automated)
 - Article: selling-a-house-in-downey-timeline (topic 5, seller intent). About 1,040 body words, 4 sources (Civ. Code 1102.3, 1103, C.A.R. RPA, Redfin); linked from the Downey guide and cost-of-owning.
 - Site task refresh-oldest: socal-spring-buying-season-may-2026 had an invented 6.42% rate and made-up inventory figures; rewritten with real PMMS April and May 2026 numbers.
