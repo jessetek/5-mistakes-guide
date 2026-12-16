@@ -1,12 +1,14 @@
 """One line of real city links in every footer, plus plain links inside the homepage map panel.
 Why: AI crawlers do not run JavaScript, so the map's city list was invisible to them, and the city pages had 3 to 5 links each.
+The links go to the city guides from the homepage map (/neighborhoods/<city>) and end at the map itself. Jesse, 2026-12-16: the
+/real-estate-agent-<city> pages read as SEO filler, so never link them from the footer. They stay live, linked from the guides and /service-areas.
 Safe to run again. New posts get it from seo-engine/templates/post.html."""
 import glob, os, re
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); P = R + '/public/'
 C = ['Downey', 'Whittier', 'Norwalk', 'Long Beach', 'Cerritos', 'Lakewood', 'Bellflower', 'Pico Rivera', 'La Mirada', 'La Habra', 'Montebello']
 sl = lambda c: c.lower().replace(' ', '-')
-for c in C: assert os.path.exists(f'{P}real-estate-agent-{sl(c)}.html'), c
-ROW = '<nav class="f-cities" aria-label="Cities"><span>Real estate agent in</span> ' + ' '.join(f'<a href="/real-estate-agent-{sl(c)}">{c}</a>' for c in C) + ' <a href="/service-areas">All cities</a></nav>'
+for c in C: assert os.path.exists(f'{P}neighborhoods/{sl(c)}.html'), c
+ROW = '<nav class="f-cities" aria-label="Cities"><span>Explore</span> ' + ' '.join(f'<a href="/neighborhoods/{sl(c)}">{c}</a>' for c in C) + ' <a href="/#service-map">See the map</a></nav>'
 n = 0
 for f in glob.glob(P + '**/*.html', recursive=True) + [R + '/seo-engine/templates/post.html']:
     s = open(f).read(); o = s
