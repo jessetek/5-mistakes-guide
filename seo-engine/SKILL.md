@@ -119,7 +119,7 @@ Commit LEARNINGS.md with the same push (or a second push right after).
   `public/real-estate-agent-*.html` pages, `public/service-areas.html` (links only), and `seo-engine/*`.
   **Never** modify `api/`, `public/js/`, `public/css/`, `home.html`, `guide.html`, `move.html`, forms, or
   tracking. `vercel.json` may only be changed by `engine.py repoint <city>` after building that city's agent page.
-- **Never link `/real-estate-agent-<city>` from the footer or `service-areas.html`** (Jesse, 2026-12-16). Link `/neighborhoods/<city>`, the city guides from the map. The agent pages stay online for search.
+- **Never link `/real-estate-agent-<city>` from the footer, `service-areas.html` or `neighborhoods/*.html`** (Jesse, 2026-12-16). Link `/neighborhoods/<city>`, the city guides from the map. The agent pages stay online for search.
 - One article per run. Never publish more than one new article in a run.
 - Never invent numbers, people, quotes or reviews. If the honest version is weaker, publish the honest version.
 - **Fair housing.** Describe the place and the homes. Never say who lives in a city, who it suits ("families",

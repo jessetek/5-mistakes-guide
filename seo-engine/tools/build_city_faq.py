@@ -48,7 +48,7 @@ for slug, v in C.items():
              *[x for x in (byzip(slug), crash(slug)) if x],
              *([fair(slug, n)] if slug in ZIPS else []),
              (f'What is my home in {n} worth?', 'Send me the address. I compare it by hand with homes that sold near you and send you a price range within 24 hours. An online estimate has not seen the inside of your home.')],
-        more=[(u, t) for u, t in ((f'/first-time-buyer-{slug}', f'First-time buyer guide'), (f'/sell-over-asking-{slug}', 'Selling guide'), (f'/real-estate-agent-{slug}', f'Working with me in {n}')) if (PUB / (u[1:] + '.html')).exists()] + ([('/insights/downey-housing-market', 'Downey housing market')] if slug == 'downey' else []) + [('/valuation', 'Get my home value'), ('/calculator', 'Mortgage calculator')],
+        more=[(u, t) for u, t in ((f'/first-time-buyer-{slug}', f'First-time buyer guide'), (f'/sell-over-asking-{slug}', 'Selling guide'), ('/about', 'About Jesse')) if (PUB / (u[1:] + '.html')).exists()] + ([('/insights/downey-housing-market', 'Downey housing market')] if slug == 'downey' else []) + [('/valuation', 'Get my home value'), ('/calculator', 'Mortgage calculator')],
         src=[(f'Redfin: {n}', v['url'])] + ([('Zillow home value index', 'https://www.zillow.com/research/data/')] if crash(slug) else []) + [FM] + ([('California FAIR Plan policies by ZIP code', 'https://www.cfpnet.com/key-statistics-data/')] if slug in ZIPS else []))
     b = block(page).replace('calc-answers:start (seo-engine/tools/build_calc_answers.py)', 'city-faq:start (seo-engine/tools/build_city_faq.py)').replace('calc-answers:end', 'city-faq:end')
     s = re.sub(r'<!-- city-faq:start.*?<!-- city-faq:end -->\n', '', s, flags=re.S)

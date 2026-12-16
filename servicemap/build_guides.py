@@ -203,9 +203,11 @@ def og_size(head, src):
 
 SITE_PAGES = set(f[:-5] for f in os.listdir(PUB) if f.endswith('.html'))
 def more_links(slug, name):
-    """Other pages on the site about this same city (agent page, first-time buyer, selling over asking)."""
+    """Other pages on the site about this same city (first-time buyer, selling over asking), after a link to the map."""
     out = []
-    for pre, label in (('real-estate-agent-', f'Real estate agent in {name}'), ('first-time-buyer-', f'First-time buyer guide for {name}'), ('sell-over-asking-', f'Selling over asking in {name}')):
+    # The map, not /real-estate-agent-<city>: Jesse wants people on the map and the city guides (2026-12-16).
+    if 'real-estate-agent-' + slug in SITE_PAGES: out.append('<a href="/#service-map">See every city on the map</a>')
+    for pre, label in (('first-time-buyer-', f'First-time buyer guide for {name}'), ('sell-over-asking-', f'Selling over asking in {name}')):
         if pre + slug in SITE_PAGES: out.append(f'<a href="/{pre}{slug}">{e(label)}</a>')
     return out
 
