@@ -568,6 +568,16 @@
    "status": "published",
    "why": "Written 2026-12-15, data_articles_19.py",
    "priority": 6
+  },
+  {
+   "slug": "cost-to-sell-a-house-los-angeles-county",
+   "title": "Cost To Sell A House In Los Angeles County",
+   "keyword": "cost to sell a house in los angeles county",
+   "intent": "seller",
+   "city": "",
+   "status": "published",
+   "why": "Written 2026-12-15, data_articles_20.py",
+   "priority": 6
   }
  ]
 }
