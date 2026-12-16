@@ -528,6 +528,46 @@
    "why": "AI search plan 2026-12",
    "priority": 99,
    "published": "2026-12-15"
+  },
+  {
+   "slug": "selling-a-house-with-unpermitted-work-california",
+   "title": "Selling A House With Unpermitted Work California",
+   "keyword": "selling a house with unpermitted work california",
+   "intent": "seller",
+   "city": "",
+   "status": "published",
+   "why": "Written 2026-12-15, data_articles_19.py",
+   "priority": 6
+  },
+  {
+   "slug": "cash-offer-vs-listing-your-house-los-angeles",
+   "title": "Cash Offer Vs Listing Your House Los Angeles",
+   "keyword": "cash offer vs listing house",
+   "intent": "seller",
+   "city": "",
+   "status": "published",
+   "why": "Written 2026-12-15, data_articles_19.py",
+   "priority": 6
+  },
+  {
+   "slug": "selling-a-house-with-solar-panels-california",
+   "title": "Selling A House With Solar Panels California",
+   "keyword": "selling a house with solar panels california",
+   "intent": "seller",
+   "city": "",
+   "status": "published",
+   "why": "Written 2026-12-15, data_articles_19.py",
+   "priority": 6
+  },
+  {
+   "slug": "behind-on-mortgage-payments-california",
+   "title": "Behind On Mortgage Payments California",
+   "keyword": "behind on mortgage payments california",
+   "intent": "seller",
+   "city": "",
+   "status": "published",
+   "why": "Written 2026-12-15, data_articles_19.py",
+   "priority": 6
   }
  ]
 }
