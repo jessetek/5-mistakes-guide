@@ -1194,3 +1194,8 @@ html body .rv2-still .rv2-tape-set{flex-shrink:1!important;width:100%;box-sizing
 
 /* links inside card text: site ink, not browser blue */
 .hub-sub a,.hub-card p a:not([class]){color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* card text on the How I work page */
+.kb-g p{font-size:16px;line-height:1.5;color:rgba(3,3,2,.72);margin:0}
+.kb-g p a,.kb-more a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.kb-more{text-align:center;font-size:16px;margin:28px 0 56px;color:rgba(3,3,2,.72)}
