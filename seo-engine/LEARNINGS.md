@@ -55,3 +55,4 @@ and delete it here, so this file stays short.
 - (Resolved 2026-11-12) Jesse retired the bilingual-realtor-downey article. It 301s to /real-estate-agent-downey. Never recreate a bilingual article or topic.
 - (2026-11-12) Jesse also retired the 15 best-bilingual-realtor-<city> pages. Downey 301s to /real-estate-agent-downey, the rest to /neighborhoods/<city>. After building a city's agent page, run `engine.py repoint <city>`.
 - Next: site task predated-drafts, then the topic downey-vs-whittier-where-to-buy.
+- (2026-12-16) Jesse retired all 11 /real-estate-agent-<city> pages as boring and redundant. They forward to /neighborhoods/<city>; files are in archive/agent-pages-2026-12-16/. This replaces every older note here about agent pages. Never rebuild or link one.

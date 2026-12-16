@@ -1,7 +1,6 @@
 """One line of real city links in every footer, plus plain links inside the homepage map panel.
 Why: AI crawlers do not run JavaScript, so the map's city list was invisible to them, and the city pages had 3 to 5 links each.
-The links go to the city guides from the homepage map (/neighborhoods/<city>) and end at the map itself. Jesse, 2026-12-16: the
-/real-estate-agent-<city> pages read as SEO filler, so never link them from the footer. They stay live, linked from the guides and /service-areas.
+The links go to the city guides from the homepage map (/neighborhoods/<city>) and end at the map itself (Jesse, 2026-12-16).
 Safe to run again. New posts get it from seo-engine/templates/post.html."""
 import glob, os, re
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); P = R + '/public/'

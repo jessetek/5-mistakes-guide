@@ -44,8 +44,7 @@
    "pages": {
     "guide": "/neighborhoods/anaheim",
     "first_time_buyer": "/first-time-buyer-anaheim",
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 939347,
    "median_days_on_market": 42,
@@ -76,8 +75,7 @@
    "pages": {
     "guide": "/neighborhoods/bellflower",
     "first_time_buyer": "/first-time-buyer-bellflower",
-    "sell_over_asking": "/sell-over-asking-bellflower",
-    "agent": "/real-estate-agent-bellflower"
+    "sell_over_asking": "/sell-over-asking-bellflower"
    },
    "median_sale_price": 821928,
    "median_days_on_market": 40,
@@ -111,8 +109,7 @@
    "pages": {
     "guide": "/neighborhoods/beverly-hills",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 4596803,
    "median_days_on_market": 100,
@@ -145,8 +142,7 @@
    "pages": {
     "guide": "/neighborhoods/brea",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1141706,
    "median_days_on_market": 38,
@@ -179,8 +175,7 @@
    "pages": {
     "guide": "/neighborhoods/buena-park",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 909367,
    "median_days_on_market": 43,
@@ -216,8 +211,7 @@
    "pages": {
     "guide": "/neighborhoods/burbank",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1174183,
    "median_days_on_market": 39,
@@ -250,8 +244,7 @@
    "pages": {
     "guide": "/neighborhoods/calabasas",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1558916,
    "median_days_on_market": 59,
@@ -283,8 +276,7 @@
    "pages": {
     "guide": "/neighborhoods/cerritos",
     "first_time_buyer": "/first-time-buyer-cerritos",
-    "sell_over_asking": "/sell-over-asking-cerritos",
-    "agent": "/real-estate-agent-cerritos"
+    "sell_over_asking": "/sell-over-asking-cerritos"
    },
    "median_sale_price": 1064260,
    "median_days_on_market": 31,
@@ -318,8 +310,7 @@
    "pages": {
     "guide": "/neighborhoods/costa-mesa",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1508950,
    "median_days_on_market": 39,
@@ -352,8 +343,7 @@
    "pages": {
     "guide": "/neighborhoods/culver-city",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1229145,
    "median_days_on_market": 51,
@@ -384,8 +374,7 @@
    "pages": {
     "guide": "/neighborhoods/cypress",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 956834,
    "median_days_on_market": 48,
@@ -418,8 +407,7 @@
    "pages": {
     "guide": "/neighborhoods/diamond-bar",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1079249,
    "median_days_on_market": 69,
@@ -454,8 +442,7 @@
    "pages": {
     "guide": "/neighborhoods/downey",
     "first_time_buyer": "/first-time-buyer-downey",
-    "sell_over_asking": "/sell-over-asking-downey",
-    "agent": "/real-estate-agent-downey"
+    "sell_over_asking": "/sell-over-asking-downey"
    },
    "median_sale_price": 874392,
    "median_days_on_market": 38,
@@ -491,8 +478,7 @@
    "pages": {
     "guide": "/neighborhoods/el-monte",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 796946,
    "median_days_on_market": 45,
@@ -527,8 +513,7 @@
    "pages": {
     "guide": "/neighborhoods/fullerton",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1079249,
    "median_days_on_market": 47,
@@ -564,8 +549,7 @@
    "pages": {
     "guide": "/neighborhoods/garden-grove",
     "first_time_buyer": "/first-time-buyer-garden-grove",
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1043024,
    "median_days_on_market": 36,
@@ -604,8 +588,7 @@
    "pages": {
     "guide": "/neighborhoods/glendale",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1249131,
    "median_days_on_market": 45,
@@ -637,8 +620,7 @@
    "pages": {
     "guide": "/neighborhoods/hacienda-heights",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 912865,
    "median_days_on_market": 44,
@@ -670,8 +652,7 @@
    "pages": {
     "guide": "/neighborhoods/hermosa-beach",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 2460788,
    "median_days_on_market": 43,
@@ -706,8 +687,7 @@
    "pages": {
     "guide": "/neighborhoods/huntington-beach",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1416515,
    "median_days_on_market": 46,
@@ -747,8 +727,7 @@
    "pages": {
     "guide": "/neighborhoods/irvine",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1458985,
    "median_days_on_market": 60,
@@ -781,8 +760,7 @@
    "pages": {
     "guide": "/neighborhoods/la-canada-flintridge",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 2398332,
    "median_days_on_market": 26,
@@ -814,8 +792,7 @@
    "pages": {
     "guide": "/neighborhoods/la-habra",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": "/real-estate-agent-la-habra"
+    "sell_over_asking": null
    },
    "median_sale_price": 825075,
    "median_days_on_market": 41,
@@ -847,8 +824,7 @@
    "pages": {
     "guide": "/neighborhoods/la-mirada",
     "first_time_buyer": "/first-time-buyer-la-mirada",
-    "sell_over_asking": "/sell-over-asking-la-mirada",
-    "agent": "/real-estate-agent-la-mirada"
+    "sell_over_asking": "/sell-over-asking-la-mirada"
    },
    "median_sale_price": 921859,
    "median_days_on_market": 40,
@@ -881,8 +857,7 @@
    "pages": {
     "guide": "/neighborhoods/la-puente",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 786953,
    "median_days_on_market": 57,
@@ -915,8 +890,7 @@
    "pages": {
     "guide": "/neighborhoods/lake-forest",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1229145,
    "median_days_on_market": 63,
@@ -950,8 +924,7 @@
    "pages": {
     "guide": "/neighborhoods/lakewood",
     "first_time_buyer": "/first-time-buyer-lakewood",
-    "sell_over_asking": "/sell-over-asking-lakewood",
-    "agent": "/real-estate-agent-lakewood"
+    "sell_over_asking": "/sell-over-asking-lakewood"
    },
    "median_sale_price": 882886,
    "median_days_on_market": 35,
@@ -985,8 +958,7 @@
    "pages": {
     "guide": "/neighborhoods/long-beach",
     "first_time_buyer": "/first-time-buyer-long-beach",
-    "sell_over_asking": "/sell-over-asking-long-beach",
-    "agent": "/real-estate-agent-long-beach"
+    "sell_over_asking": "/sell-over-asking-long-beach"
    },
    "median_sale_price": 889381,
    "median_days_on_market": 51,
@@ -1018,8 +990,7 @@
    "pages": {
     "guide": "/neighborhoods/manhattan-beach",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 3784867,
    "median_days_on_market": 29,
@@ -1053,8 +1024,7 @@
    "pages": {
     "guide": "/neighborhoods/mission-viejo",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1207660,
    "median_days_on_market": 43,
@@ -1086,8 +1056,7 @@
    "pages": {
     "guide": "/neighborhoods/montebello",
     "first_time_buyer": "/first-time-buyer-montebello",
-    "sell_over_asking": "/sell-over-asking-montebello",
-    "agent": "/real-estate-agent-montebello"
+    "sell_over_asking": "/sell-over-asking-montebello"
    },
    "median_sale_price": 851907,
    "median_days_on_market": 58,
@@ -1123,8 +1092,7 @@
    "pages": {
     "guide": "/neighborhoods/newport-beach",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 3897289,
    "median_days_on_market": 63,
@@ -1157,8 +1125,7 @@
    "pages": {
     "guide": "/neighborhoods/norwalk",
     "first_time_buyer": "/first-time-buyer-norwalk",
-    "sell_over_asking": "/sell-over-asking-norwalk",
-    "agent": "/real-estate-agent-norwalk"
+    "sell_over_asking": "/sell-over-asking-norwalk"
    },
    "median_sale_price": 784454,
    "median_days_on_market": 37,
@@ -1194,8 +1161,7 @@
    "pages": {
     "guide": "/neighborhoods/orange",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1069256,
    "median_days_on_market": 38,
@@ -1230,8 +1196,7 @@
    "pages": {
     "guide": "/neighborhoods/pasadena",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1201664,
    "median_days_on_market": 47,
@@ -1265,8 +1230,7 @@
    "pages": {
     "guide": "/neighborhoods/pico-rivera",
     "first_time_buyer": "/first-time-buyer-pico-rivera",
-    "sell_over_asking": "/sell-over-asking-pico-rivera",
-    "agent": "/real-estate-agent-pico-rivera"
+    "sell_over_asking": "/sell-over-asking-pico-rivera"
    },
    "median_sale_price": 738993,
    "median_days_on_market": 45,
@@ -1299,8 +1263,7 @@
    "pages": {
     "guide": "/neighborhoods/redondo-beach",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1498458,
    "median_days_on_market": 44,
@@ -1332,8 +1295,7 @@
    "pages": {
     "guide": "/neighborhoods/rowland-heights",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 973073,
    "median_days_on_market": 60,
@@ -1370,8 +1332,7 @@
    "pages": {
     "guide": "/neighborhoods/santa-ana",
     "first_time_buyer": "/first-time-buyer-santa-ana",
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 829423,
    "median_days_on_market": 53,
@@ -1407,8 +1368,7 @@
    "pages": {
     "guide": "/neighborhoods/santa-monica",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1869699,
    "median_days_on_market": 53,
@@ -1443,8 +1403,7 @@
    "pages": {
     "guide": "/neighborhoods/sherman-oaks",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1401829,
    "median_days_on_market": 59,
@@ -1480,8 +1439,7 @@
    "pages": {
     "guide": "/neighborhoods/torrance",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1199166,
    "median_days_on_market": 36,
@@ -1514,8 +1472,7 @@
    "pages": {
     "guide": "/neighborhoods/tustin",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1139208,
    "median_days_on_market": 59,
@@ -1550,8 +1507,7 @@
    "pages": {
     "guide": "/neighborhoods/west-covina",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 883386,
    "median_days_on_market": 38,
@@ -1584,8 +1540,7 @@
    "pages": {
     "guide": "/neighborhoods/westminster",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1194169,
    "median_days_on_market": 37,
@@ -1619,8 +1574,7 @@
    "pages": {
     "guide": "/neighborhoods/whittier",
     "first_time_buyer": "/first-time-buyer-whittier",
-    "sell_over_asking": "/sell-over-asking-whittier",
-    "agent": "/real-estate-agent-whittier"
+    "sell_over_asking": "/sell-over-asking-whittier"
    },
    "median_sale_price": 894378,
    "median_days_on_market": 44,
@@ -1653,8 +1607,7 @@
    "pages": {
     "guide": "/neighborhoods/yorba-linda",
     "first_time_buyer": null,
-    "sell_over_asking": null,
-    "agent": null
+    "sell_over_asking": null
    },
    "median_sale_price": 1597889,
    "median_days_on_market": 42,

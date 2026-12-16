@@ -43,7 +43,6 @@ def main():
             'guide': f'/neighborhoods/{slug}',
             'first_time_buyer': f'/first-time-buyer-{slug}' if (PUB / f'first-time-buyer-{slug}.html').exists() else None,
             'sell_over_asking': f'/sell-over-asking-{slug}' if (PUB / f'sell-over-asking-{slug}.html').exists() else None,
-            'agent': f'/real-estate-agent-{slug}' if (PUB / f'real-estate-agent-{slug}.html').exists() else None,
         }
         cities[slug] = {
             'name': name, 'county': county, 'zips': zips, 'farm': slug in FARM,
@@ -59,8 +58,7 @@ def main():
             })
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({'_source': 'public/neighborhoods/*.html (site source of truth)', 'farm_order': FARM, 'cities': cities}, indent=1) + '\n')
-    missing_agent = [c for c in FARM if c in cities and not cities[c]['pages']['agent']]
-    print(f'{len(cities)} cities -> {OUT.relative_to(ROOT)}; farm cities with no agent page: {missing_agent}')
+    print(f'{len(cities)} cities -> {OUT.relative_to(ROOT)}')
 
 
 if __name__ == '__main__':

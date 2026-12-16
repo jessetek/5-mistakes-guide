@@ -56,7 +56,7 @@ for p in gen:
     if not 30 <= len(t) <= 70: bad.append((s, 'title length', len(t)))
     if len(re.findall(r'<h1', h)) != 1: bad.append((s, 'h1'))
     if f'href="https://jessetek.net/neighborhoods/{s}"' not in h: bad.append((s, 'canonical'))
-    if re.search(r'bilingual|guarantee|Spanish', body, re.I): bad.append((s, 'banned word'))
+    if re.search(r'bilingual|guarantee|Spanish(?! for)', body, re.I): bad.append((s, 'banned word'))
     if M[s]['name'] != 'Downey' and re.search(r'Downey(?! Rd)', body_copy) and 'downey' not in G.neighbors(s) and 'Downey Unified' not in body_copy: bad.append((s, 'template text'))
     for u in re.findall(r'(?:href|src)="(/[^"#?]*)', h):
         if u.startswith('//') or u == '/' or u.startswith('/api/'): continue

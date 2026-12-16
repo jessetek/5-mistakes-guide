@@ -6,7 +6,7 @@ so Jesse reads as the obvious local choice.
 
 Each run ships three things:
 1. **One new article** for a local search people actually make.
-2. **One site upgrade**: a new city agent page, a fix, internal links, or a refresh of an old page.
+2. **One site upgrade**: a better city guide, a fix, internal links, or a refresh of an old page.
 3. **A Google Business Profile post** that Jesse pastes into GBP himself. The local map pack is the
    biggest lever, and only Jesse can post there.
 
@@ -115,11 +115,11 @@ shows up twice, fix the cause: edit this SKILL.md, the queue or the tools, and s
 Commit LEARNINGS.md with the same push (or a second push right after).
 
 ## Hard rules
-- Only touch: `public/insights/*`, `public/sitemap.xml`, the city guides, the city landing pages, new
-  `public/real-estate-agent-*.html` pages, `public/service-areas.html` (links only), and `seo-engine/*`.
+- Only touch: `public/insights/*`, `public/sitemap.xml`, the city guides, the city landing pages,
+  `public/service-areas.html` (links only), and `seo-engine/*`.
   **Never** modify `api/`, `public/js/`, `public/css/`, `home.html`, `guide.html`, `move.html`, forms, or
-  tracking. `vercel.json` may only be changed by `engine.py repoint <city>` after building that city's agent page.
-- **Never link `/real-estate-agent-<city>` from the footer, `service-areas.html`, `neighborhoods/*.html`, `first-time-buyer-*.html` or `sell-over-asking-*.html`** (Jesse, 2026-12-16). Link `/neighborhoods/<city>`, the city guides from the map. The agent pages stay online for search.
+  tracking. Never edit `vercel.json`.
+- **Never build or link a `/real-estate-agent-<city>` page** (Jesse retired all 11 on 2026-12-16: boring and redundant). The city page is `/neighborhoods/<city>`. Put new city work there.
 - One article per run. Never publish more than one new article in a run.
 - Never invent numbers, people, quotes or reviews. If the honest version is weaker, publish the honest version.
 - **Fair housing.** Describe the place and the homes. Never say who lives in a city, who it suits ("families",

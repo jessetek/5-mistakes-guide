@@ -23,5 +23,4 @@ def put(page, b, before):
 n = put('buyer', block('Guides for buyers', [MONEY, LOAN, WHERE]), '<section class="reviews-strip-embed"')
 HARD = ('Tricky sales', [I('cash-offer-vs-listing-your-house-los-angeles', 'Cash offer or list it'), I('selling-a-house-with-unpermitted-work-california', 'Unpermitted work'), I('selling-a-house-with-solar-panels-california', 'Selling with solar'), I('behind-on-mortgage-payments-california', 'Behind on payments')])
 for p in ('seller', 'sellers'): n += put(p, block('Guides for sellers', [COST, READY, LIFE, HARD]), '<section class="reviews-strip-embed"')
-for c in 'bellflower cerritos downey la-habra la-mirada lakewood long-beach montebello norwalk pico-rivera whittier'.split(): n += put('real-estate-agent-' + c, block('Good to know first', [('If you are selling', COST[1][:3] + READY[1][:1] + READY[1][3:]), ('If you are buying', MONEY[1][:2] + MONEY[1][3:4] + WHERE[1][:2]), LIFE]), '<section class="cta-section')
 print(n, 'pages changed')
