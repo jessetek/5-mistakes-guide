@@ -118,6 +118,7 @@ def build(spec_path):
         cities = json.loads((ENG / 'data' / 'cities.json').read_text())['cities']
         if city in cities:
             schema[0]['about'] = {'@type': 'City', 'name': cities[city]['name'], 'containedInPlace': {'@type': 'State', 'name': 'California'}}
+    schema += spec.get('schema_extra') or []   # e.g. a Dataset block for a page with a data file
     schema_html = '\n'.join('<script type="application/ld+json">\n' + json.dumps(s, ensure_ascii=False, indent=1) + '\n</script>' for s in schema)
 
     rep = {
@@ -358,3 +359,5 @@ if __name__ == '__main__':
     cmd, args = sys.argv[1], sys.argv[2:]
     {'build': lambda: build(args[0]), 'wire': lambda: wire(args[0]), 'touch': lambda: touch(args),
      'qc': lambda: qc(args), 'status': status, 'repoint': lambda: repoint(args[0])}.get(cmd, lambda: die('unknown command ' + cmd))()
+    if cmd in ('build', 'wire'):   # a rebuilt page loses its Keep reading list, and a new page needs links in
+        sys.path.insert(0, str(pathlib.Path(__file__).parent)); import related_articles; related_articles.run()

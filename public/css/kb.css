@@ -487,6 +487,9 @@ html body .f-brand p{color:rgba(255,255,255,.7)!important}
 html body .f-col h4{color:#fff!important;font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding-bottom:10px;border-bottom:.5px solid rgba(255,255,255,.2);margin-bottom:14px}
 html body .f-col a,html body .f-contact-quick a,html body .f-socials a{color:rgba(255,255,255,.8)!important}
 html body .f-col a:hover,html body .f-contact-quick a:hover,html body .f-socials a:hover{color:#fff!important}
+html body .f-cities{max-width:1120px;margin:36px auto 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:rgba(255,255,255,.6)}
+html body .f-cities a{color:rgba(255,255,255,.8);text-decoration:none}
+html body .f-cities a:hover{color:#fff}
 html body .footer-bot{border-top:.5px solid rgba(255,255,255,.2)!important}
 html body .footer-bot p,html body .f-dre,html body .f-eho,html body .f-jtek{color:rgba(255,255,255,.6)!important}
 @media(max-width:700px){html body .footer{margin:16px 12px 12px;padding:40px 22px 24px}}
@@ -1169,3 +1172,25 @@ html body .nx-donut-center{padding:0 24px;text-transform:none!important;letter-s
 /* Still rate row: full width so it wraps on phones instead of clipping at both edges. */
 html body .rv2-still .rv2-tape-track{width:100%!important}
 html body .rv2-still .rv2-tape-set{flex-shrink:1!important;width:100%;box-sizing:border-box}
+@media(max-width:640px){.post-body table.w6{font-size:13px}.post-body table.w6 th,.post-body table.w6 td{padding:10px 4px}.post-body table.w6 th:first-child,.post-body table.w6 td:first-child{padding-left:10px}}
+
+/* Keep reading (insights) and guide lists (buyer, seller, agent pages). 2026-12-15 */
+.post-next{margin:38px 0 0;padding:22px 24px;background:#fff;border:1px solid rgba(3,3,2,.08);border-radius:22px}
+.post-next b{display:block;font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:24px;letter-spacing:-.02em;color:#030302;margin:0 0 6px}
+.post-next ul{list-style:none;margin:0;padding:0}
+.post-next li{margin:0;border-top:1px solid rgba(3,3,2,.08)}
+.post-next li:first-child{border-top:0}
+.post-next li a{display:block;padding:12px 0;font-size:16px;line-height:1.35;text-decoration:none;color:#030302}
+.post-next li a:hover{text-decoration:underline;text-underline-offset:3px}
+.kb-guides{max-width:1024px;margin:0 auto;padding:64px 22px 20px}
+.kb-guides h2{font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:clamp(28px,4.2vw,40px);line-height:1.1;letter-spacing:-.03em;text-align:center;color:#030302;margin:0 0 26px}
+.kb-gs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kb-g{background:#fff;border:1px solid rgba(3,3,2,.08);border-radius:22px;padding:22px 24px}
+.kb-g h3{font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:22px;letter-spacing:-.02em;color:#030302;margin:0 0 6px}
+.kb-g ul{list-style:none;margin:0;padding:0}
+.kb-g li a{display:block;padding:9px 0;font-size:16px;line-height:1.35;color:#030302;text-decoration:none}
+.kb-g li a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.kb-gs{grid-template-columns:1fr}.kb-guides{padding:48px 18px 8px}}
+
+/* links inside card text: site ink, not browser blue */
+.hub-sub a,.hub-card p a:not([class]){color:inherit;text-decoration:underline;text-underline-offset:3px}

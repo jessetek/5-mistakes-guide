@@ -1,0 +1,3278 @@
+{
+"source": "Zillow ZHVI by ZIP, all homes (house = single family), smoothed",
+"month": "2026-10-31",
+"zips": {
+"90650": {
+"city": "Norwalk",
+"county": "Los Angeles County",
+"now": 756311,
+"y1": 745587,
+"y5": 634608,
+"y10": 389804,
+"house": 761634
+},
+"90011": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 598493,
+"y1": 600113,
+"y5": 537094,
+"y10": 287247,
+"house": 598839
+},
+"91331": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 729202,
+"y1": 732966,
+"y5": 615994,
+"y10": 349402,
+"house": 739228
+},
+"90044": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 639883,
+"y1": 643909,
+"y5": 593508,
+"y10": 314545,
+"house": 641257
+},
+"90250": {
+"city": "Hawthorne",
+"county": "Los Angeles County",
+"now": 868309,
+"y1": 857984,
+"y5": 821293,
+"y10": 479004,
+"house": 877233
+},
+"91342": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 788313,
+"y1": 791144,
+"y5": 686945,
+"y10": 399124,
+"house": 811838
+},
+"92683": {
+"city": "Westminster",
+"county": "Orange County",
+"now": 1093951,
+"y1": 1036747,
+"y5": 811606,
+"y10": 543257,
+"house": 1102246
+},
+"90201": {
+"city": "Bell",
+"county": "Los Angeles County",
+"now": 688691,
+"y1": 673221,
+"y5": 568119,
+"y10": 336307,
+"house": 700319
+},
+"90280": {
+"city": "South Gate",
+"county": "Los Angeles County",
+"now": 693729,
+"y1": 680747,
+"y5": 584031,
+"y10": 358932,
+"house": 694945
+},
+"90805": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 710126,
+"y1": 691414,
+"y5": 608230,
+"y10": 349985,
+"house": 715241
+},
+"92804": {
+"city": "Anaheim",
+"county": "Orange County",
+"now": 939014,
+"y1": 902619,
+"y5": 722286,
+"y10": 468162,
+"house": 956309
+},
+"92704": {
+"city": "Santa Ana",
+"county": "Orange County",
+"now": 892107,
+"y1": 859458,
+"y5": 676832,
+"y10": 431329,
+"house": 952754
+},
+"93535": {
+"city": "Lancaster",
+"county": "Los Angeles County",
+"now": 423595,
+"y1": 430122,
+"y5": 388686,
+"y10": 192469,
+"house": 425208
+},
+"93550": {
+"city": "Palmdale",
+"county": "Los Angeles County",
+"now": 444460,
+"y1": 447691,
+"y5": 403826,
+"y10": 212667,
+"house": 447693
+},
+"90706": {
+"city": "Bellflower",
+"county": "Los Angeles County",
+"now": 796066,
+"y1": 782210,
+"y5": 684325,
+"y10": 418076,
+"house": 813462
+},
+"91744": {
+"city": "La Puente",
+"county": "Los Angeles County",
+"now": 730650,
+"y1": 726912,
+"y5": 616156,
+"y10": 377959,
+"house": 732600
+},
+"93536": {
+"city": "Lancaster",
+"county": "Los Angeles County",
+"now": 529350,
+"y1": 528354,
+"y5": 494327,
+"y10": 281754,
+"house": 532213
+},
+"91335": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 781647,
+"y1": 788623,
+"y5": 692759,
+"y10": 397182,
+"house": 804756
+},
+"92805": {
+"city": "Anaheim",
+"county": "Orange County",
+"now": 849925,
+"y1": 825713,
+"y5": 672817,
+"y10": 448423,
+"house": 877460
+},
+"91706": {
+"city": "Baldwin Park",
+"county": "Los Angeles County",
+"now": 708662,
+"y1": 706927,
+"y5": 597474,
+"y10": 362230,
+"house": 721360
+},
+"90631": {
+"city": "La Habra",
+"county": "Orange County",
+"now": 928994,
+"y1": 905821,
+"y5": 750341,
+"y10": 494178,
+"house": 974051
+},
+"90003": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 599123,
+"y1": 598118,
+"y5": 538995,
+"y10": 287653,
+"house": 600366
+},
+"90255": {
+"city": "Huntington Park",
+"county": "Los Angeles County",
+"now": 668274,
+"y1": 664010,
+"y5": 565795,
+"y10": 338410,
+"house": 681289
+},
+"91766": {
+"city": "Pomona",
+"county": "Los Angeles County",
+"now": 677675,
+"y1": 685101,
+"y5": 586533,
+"y10": 361101,
+"house": 702849
+},
+"92618": {
+"city": "Irvine",
+"county": "Orange County",
+"now": 1497558,
+"y1": 1591287,
+"y5": 1057878,
+"y10": 803516,
+"house": 2001792
+},
+"91402": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 692543,
+"y1": 695236,
+"y5": 596934,
+"y10": 331079,
+"house": 740637
+},
+"90026": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1134235,
+"y1": 1138396,
+"y5": 1199434,
+"y10": 718451,
+"house": 1195053
+},
+"92630": {
+"city": "Lake Forest",
+"county": "Orange County",
+"now": 1164896,
+"y1": 1138975,
+"y5": 847644,
+"y10": 580110,
+"house": 1278086
+},
+"90731": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 817223,
+"y1": 817769,
+"y5": 763787,
+"y10": 479808,
+"house": 860378
+},
+"92703": {
+"city": "Santa Ana",
+"county": "Orange County",
+"now": 827138,
+"y1": 797406,
+"y5": 652679,
+"y10": 412929,
+"house": 850180
+},
+"90262": {
+"city": "Lynwood",
+"county": "Los Angeles County",
+"now": 689478,
+"y1": 671785,
+"y5": 575636,
+"y10": 341787,
+"house": 690339
+},
+"90037": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 653159,
+"y1": 665736,
+"y5": 626102,
+"y10": 330995,
+"house": 656996
+},
+"92677": {
+"city": "Laguna Niguel",
+"county": "Orange County",
+"now": 1480891,
+"y1": 1412084,
+"y5": 976035,
+"y10": 666313,
+"house": 1708410
+},
+"92801": {
+"city": "Anaheim",
+"county": "Orange County",
+"now": 857893,
+"y1": 836293,
+"y5": 675069,
+"y10": 439072,
+"house": 880936
+},
+"92627": {
+"city": "Costa Mesa",
+"county": "Orange County",
+"now": 1377558,
+"y1": 1309765,
+"y5": 1009375,
+"y10": 671756,
+"house": 1538259
+},
+"90640": {
+"city": "Montebello",
+"county": "Los Angeles County",
+"now": 817672,
+"y1": 807777,
+"y5": 693866,
+"y10": 444075,
+"house": 837225
+},
+"90001": {
+"city": "Florence-Graham",
+"county": "Los Angeles County",
+"now": 597485,
+"y1": 590617,
+"y5": 519164,
+"y10": 282085,
+"house": 597648
+},
+"90022": {
+"city": "East Los Angeles",
+"county": "Los Angeles County",
+"now": 676552,
+"y1": 670890,
+"y5": 592363,
+"y10": 352833,
+"house": 676881
+},
+"91343": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 863581,
+"y1": 867652,
+"y5": 758396,
+"y10": 427219,
+"house": 892807
+},
+"91702": {
+"city": "Azusa",
+"county": "Los Angeles County",
+"now": 704156,
+"y1": 703242,
+"y5": 597829,
+"y10": 384543,
+"house": 730178
+},
+"90019": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1163385,
+"y1": 1204001,
+"y5": 1247283,
+"y10": 727933,
+"house": 1228356
+},
+"90660": {
+"city": "Pico Rivera",
+"county": "Los Angeles County",
+"now": 746253,
+"y1": 738813,
+"y5": 623057,
+"y10": 382948,
+"house": 749894
+},
+"92647": {
+"city": "Huntington Beach",
+"county": "Orange County",
+"now": 1238824,
+"y1": 1182029,
+"y5": 897512,
+"y10": 619937,
+"house": 1263952
+},
+"90066": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1701089,
+"y1": 1651702,
+"y5": 1560670,
+"y10": 907970,
+"house": 1807844
+},
+"90004": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1379719,
+"y1": 1399241,
+"y5": 1401569,
+"y10": 838460,
+"house": 1754970
+},
+"91770": {
+"city": "Rosemead",
+"county": "Los Angeles County",
+"now": 889822,
+"y1": 886305,
+"y5": 747255,
+"y10": 488829,
+"house": 902571
+},
+"92620": {
+"city": "Irvine",
+"county": "Orange County",
+"now": 1613037,
+"y1": 1663160,
+"y5": 1053132,
+"y10": 771137,
+"house": 1855732
+},
+"92780": {
+"city": "Tustin",
+"county": "Orange County",
+"now": 1099653,
+"y1": 1087005,
+"y5": 794927,
+"y10": 536956,
+"house": 1207941
+},
+"92708": {
+"city": "Fountain Valley",
+"county": "Orange County",
+"now": 1385627,
+"y1": 1307994,
+"y5": 939057,
+"y10": 627944,
+"house": 1404607
+},
+"90042": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 966562,
+"y1": 977760,
+"y5": 884558,
+"y10": 490581,
+"house": 1036297
+},
+"90034": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1413099,
+"y1": 1380828,
+"y5": 1354247,
+"y10": 781102,
+"house": 1608302
+},
+"92707": {
+"city": "Santa Ana",
+"county": "Orange County",
+"now": 836727,
+"y1": 801013,
+"y5": 635476,
+"y10": 406482,
+"house": 875972
+},
+"91732": {
+"city": "El Monte",
+"county": "Los Angeles County",
+"now": 746872,
+"y1": 744357,
+"y5": 645128,
+"y10": 412786,
+"house": 763498
+},
+"90745": {
+"city": "Carson",
+"county": "Los Angeles County",
+"now": 761469,
+"y1": 759390,
+"y5": 661749,
+"y10": 392390,
+"house": 784233
+},
+"90006": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 716013,
+"y1": 747526,
+"y5": 769153,
+"y10": 488310,
+"house": 876652
+},
+"93551": {
+"city": "Palmdale",
+"county": "Los Angeles County",
+"now": 583227,
+"y1": 581945,
+"y5": 542419,
+"y10": 322356,
+"house": 585149
+},
+"92840": {
+"city": "Garden Grove",
+"county": "Orange County",
+"now": 978839,
+"y1": 933603,
+"y5": 738324,
+"y10": 462997,
+"house": 999432
+},
+"92646": {
+"city": "Huntington Beach",
+"county": "Orange County",
+"now": 1388448,
+"y1": 1304150,
+"y5": 953401,
+"y10": 630424,
+"house": 1476327
+},
+"91745": {
+"city": "Hacienda Heights",
+"county": "Los Angeles County",
+"now": 939120,
+"y1": 921683,
+"y5": 751269,
+"y10": 493452,
+"house": 971853
+},
+"91405": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 811761,
+"y1": 809487,
+"y5": 701394,
+"y10": 391502,
+"house": 858019
+},
+"91344": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 973989,
+"y1": 971366,
+"y5": 850118,
+"y10": 514264,
+"house": 984116
+},
+"92626": {
+"city": "Costa Mesa",
+"county": "Orange County",
+"now": 1453268,
+"y1": 1360180,
+"y5": 998771,
+"y10": 660630,
+"house": 1492764
+},
+"91801": {
+"city": "Alhambra",
+"county": "Los Angeles County",
+"now": 879808,
+"y1": 876719,
+"y5": 756112,
+"y10": 509958,
+"house": 1023840
+},
+"92870": {
+"city": "Placentia",
+"county": "Orange County",
+"now": 1099523,
+"y1": 1064225,
+"y5": 831479,
+"y10": 571050,
+"house": 1140138
+},
+"90221": {
+"city": "Compton",
+"county": "Los Angeles County",
+"now": 646688,
+"y1": 631980,
+"y5": 544328,
+"y10": 313340,
+"house": 647278
+},
+"91406": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 833836,
+"y1": 837853,
+"y5": 755868,
+"y10": 432021,
+"house": 853244
+},
+"91304": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 909257,
+"y1": 922820,
+"y5": 838391,
+"y10": 520174,
+"house": 952361
+},
+"92705": {
+"city": "North Tustin",
+"county": "Orange County",
+"now": 1573281,
+"y1": 1513492,
+"y5": 1116827,
+"y10": 726394,
+"house": 1691749
+},
+"90002": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 591978,
+"y1": 592343,
+"y5": 525051,
+"y10": 280326,
+"house": 592185
+},
+"90744": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 674965,
+"y1": 683135,
+"y5": 606539,
+"y10": 356846,
+"house": 680328
+},
+"90047": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 685251,
+"y1": 683366,
+"y5": 627492,
+"y10": 338001,
+"house": 685130
+},
+"92656": {
+"city": "Aliso Viejo",
+"county": "Orange County",
+"now": 965686,
+"y1": 947939,
+"y5": 718893,
+"y10": 507468,
+"house": 1304357
+},
+"90723": {
+"city": "Paramount",
+"county": "Los Angeles County",
+"now": 651048,
+"y1": 639594,
+"y5": 543988,
+"y10": 315646,
+"house": 704457
+},
+"92833": {
+"city": "Fullerton",
+"county": "Orange County",
+"now": 980398,
+"y1": 957761,
+"y5": 786774,
+"y10": 548593,
+"house": 1042984
+},
+"91605": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 838786,
+"y1": 835457,
+"y5": 733726,
+"y10": 397312,
+"house": 855015
+},
+"90813": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 587222,
+"y1": 591549,
+"y5": 560378,
+"y10": 304071,
+"house": 676534
+},
+"92701": {
+"city": "Santa Ana",
+"county": "Orange County",
+"now": 696500,
+"y1": 672097,
+"y5": 523423,
+"y10": 324366,
+"house": 851373
+},
+"90630": {
+"city": "Cypress",
+"county": "Orange County",
+"now": 1069050,
+"y1": 1027565,
+"y5": 811079,
+"y10": 547920,
+"house": 1103072
+},
+"91767": {
+"city": "Pomona",
+"county": "Los Angeles County",
+"now": 694339,
+"y1": 697876,
+"y5": 597281,
+"y10": 351669,
+"house": 703803
+},
+"90046": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1432408,
+"y1": 1435679,
+"y5": 1524425,
+"y10": 930941,
+"house": 1852148
+},
+"90620": {
+"city": "Buena Park",
+"county": "Orange County",
+"now": 940659,
+"y1": 913193,
+"y5": 760435,
+"y10": 497422,
+"house": 942496
+},
+"90063": {
+"city": "East Los Angeles",
+"county": "Los Angeles County",
+"now": 657392,
+"y1": 666452,
+"y5": 607701,
+"y10": 328923,
+"house": 658222
+},
+"90027": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1755373,
+"y1": 1685719,
+"y5": 1658910,
+"y10": 959071,
+"house": 1997479
+},
+"92692": {
+"city": "Mission Viejo",
+"county": "Orange County",
+"now": 1197801,
+"y1": 1176081,
+"y5": 894495,
+"y10": 634341,
+"house": 1303180
+},
+"92886": {
+"city": "Yorba Linda",
+"county": "Orange County",
+"now": 1354101,
+"y1": 1311251,
+"y5": 1008592,
+"y10": 708369,
+"house": 1433200
+},
+"92843": {
+"city": "Garden Grove",
+"county": "Orange County",
+"now": 968786,
+"y1": 920546,
+"y5": 719917,
+"y10": 452723,
+"house": 994888
+},
+"90638": {
+"city": "La Mirada",
+"county": "Los Angeles County",
+"now": 879048,
+"y1": 861302,
+"y5": 739754,
+"y10": 475388,
+"house": 891905
+},
+"90018": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 816168,
+"y1": 844131,
+"y5": 861976,
+"y10": 434464,
+"house": 821144
+},
+"90703": {
+"city": "Cerritos",
+"county": "Los Angeles County",
+"now": 1084628,
+"y1": 1049001,
+"y5": 839532,
+"y10": 575211,
+"house": 1107116
+},
+"92691": {
+"city": "Mission Viejo",
+"county": "Orange County",
+"now": 1198972,
+"y1": 1153377,
+"y5": 853611,
+"y10": 579512,
+"house": 1262637
+},
+"92821": {
+"city": "Brea",
+"county": "Orange County",
+"now": 1095550,
+"y1": 1068388,
+"y5": 860119,
+"y10": 603607,
+"house": 1119091
+},
+"91306": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 810773,
+"y1": 816536,
+"y5": 710594,
+"y10": 410865,
+"house": 826131
+},
+"91352": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 796241,
+"y1": 796959,
+"y5": 711471,
+"y10": 398054,
+"house": 810789
+},
+"90023": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 632848,
+"y1": 643924,
+"y5": 575540,
+"y10": 316934,
+"house": 633466
+},
+"92648": {
+"city": "Huntington Beach",
+"county": "Orange County",
+"now": 1529214,
+"y1": 1458503,
+"y5": 1127502,
+"y10": 772086,
+"house": 1783612
+},
+"90057": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 548383,
+"y1": 575645,
+"y5": 635069,
+"y10": 405936,
+"house": 862933
+},
+"90220": {
+"city": "Compton",
+"county": "Los Angeles County",
+"now": 640786,
+"y1": 624480,
+"y5": 547443,
+"y10": 301165,
+"house": 644781
+},
+"91790": {
+"city": "West Covina",
+"county": "Los Angeles County",
+"now": 822491,
+"y1": 817104,
+"y5": 683670,
+"y10": 428290,
+"house": 825911
+},
+"90025": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1044888,
+"y1": 1079956,
+"y5": 1099874,
+"y10": 775176,
+"house": 1740892
+},
+"91789": {
+"city": "Walnut",
+"county": "Los Angeles County",
+"now": 1119683,
+"y1": 1105900,
+"y5": 897601,
+"y10": 667343,
+"house": 1135614
+},
+"90065": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1085858,
+"y1": 1081954,
+"y5": 986677,
+"y10": 552033,
+"house": 1095102
+},
+"91367": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1082837,
+"y1": 1087572,
+"y5": 920517,
+"y10": 548365,
+"house": 1237652
+},
+"90024": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1315853,
+"y1": 1315155,
+"y5": 1350359,
+"y10": 912183,
+"house": 3188229
+},
+"90033": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 648974,
+"y1": 678727,
+"y5": 629092,
+"y10": 334800,
+"house": 649353
+},
+"90016": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 901458,
+"y1": 917733,
+"y5": 890246,
+"y10": 452039,
+"house": 969436
+},
+"91387": {
+"city": "Santa Clarita",
+"county": "Los Angeles County",
+"now": 798810,
+"y1": 801827,
+"y5": 736143,
+"y10": 470342,
+"house": 852999
+},
+"90247": {
+"city": "Gardena",
+"county": "Los Angeles County",
+"now": 745008,
+"y1": 732696,
+"y5": 665030,
+"y10": 386591,
+"house": 771584
+},
+"90242": {
+"city": "Downey",
+"county": "Los Angeles County",
+"now": 819084,
+"y1": 802442,
+"y5": 684899,
+"y10": 430781,
+"house": 825529
+},
+"90032": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 783879,
+"y1": 791000,
+"y5": 722122,
+"y10": 387741,
+"house": 793859
+},
+"90241": {
+"city": "Downey",
+"county": "Los Angeles County",
+"now": 922558,
+"y1": 896354,
+"y5": 760250,
+"y10": 480228,
+"house": 946232
+},
+"93534": {
+"city": "Lancaster",
+"county": "Los Angeles County",
+"now": 410210,
+"y1": 415470,
+"y5": 379996,
+"y10": 184823,
+"house": 413317
+},
+"90043": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 805918,
+"y1": 828645,
+"y5": 788715,
+"y10": 406675,
+"house": 810201
+},
+"92867": {
+"city": "Orange",
+"county": "Orange County",
+"now": 1228460,
+"y1": 1192738,
+"y5": 938622,
+"y10": 651972,
+"house": 1245855
+},
+"90806": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 780138,
+"y1": 762491,
+"y5": 692490,
+"y10": 397504,
+"house": 789770
+},
+"91311": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 918853,
+"y1": 922713,
+"y5": 824840,
+"y10": 504588,
+"house": 986294
+},
+"90815": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 1044431,
+"y1": 1005398,
+"y5": 863574,
+"y10": 542997,
+"house": 1065814
+},
+"92688": {
+"city": "Rancho Santa Margarita",
+"county": "Orange County",
+"now": 996018,
+"y1": 995986,
+"y5": 775212,
+"y10": 537102,
+"house": 1188678
+},
+"90503": {
+"city": "Torrance",
+"county": "Los Angeles County",
+"now": 1280663,
+"y1": 1256940,
+"y5": 1029454,
+"y10": 673305,
+"house": 1348108
+},
+"93552": {
+"city": "Palmdale",
+"county": "Los Angeles County",
+"now": 489430,
+"y1": 490530,
+"y5": 446539,
+"y10": 246717,
+"house": 489967
+},
+"90278": {
+"city": "Redondo Beach",
+"county": "Los Angeles County",
+"now": 1386886,
+"y1": 1362135,
+"y5": 1200551,
+"y10": 747738,
+"house": 1445183
+},
+"91016": {
+"city": "Monrovia",
+"county": "Los Angeles County",
+"now": 968298,
+"y1": 955477,
+"y5": 855697,
+"y10": 578265,
+"house": 1000204
+},
+"91401": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1079655,
+"y1": 1075700,
+"y5": 992943,
+"y10": 576271,
+"house": 1134171
+},
+"92802": {
+"city": "Anaheim",
+"county": "Orange County",
+"now": 941237,
+"y1": 910846,
+"y5": 726047,
+"y10": 473222,
+"house": 973831
+},
+"91606": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 854302,
+"y1": 863453,
+"y5": 769599,
+"y10": 426314,
+"house": 880989
+},
+"92675": {
+"city": "San Juan Capistrano",
+"county": "Orange County",
+"now": 1331910,
+"y1": 1279330,
+"y5": 955327,
+"y10": 657593,
+"house": 1639752
+},
+"91765": {
+"city": "Diamond Bar",
+"county": "Los Angeles County",
+"now": 1004805,
+"y1": 992709,
+"y5": 828289,
+"y10": 588896,
+"house": 1087659
+},
+"90007": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 851713,
+"y1": 885615,
+"y5": 846349,
+"y10": 441852,
+"house": 868359
+},
+"91733": {
+"city": "South El Monte",
+"county": "Los Angeles County",
+"now": 745490,
+"y1": 743928,
+"y5": 613358,
+"y10": 383152,
+"house": 753302
+},
+"90045": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1474531,
+"y1": 1457291,
+"y5": 1324584,
+"y10": 770707,
+"house": 1519806
+},
+"92806": {
+"city": "Anaheim",
+"county": "Orange County",
+"now": 996122,
+"y1": 946782,
+"y5": 772345,
+"y10": 510686,
+"house": 1004605
+},
+"91350": {
+"city": "Santa Clarita",
+"county": "Los Angeles County",
+"now": 801572,
+"y1": 805444,
+"y5": 734325,
+"y10": 485036,
+"house": 824188
+},
+"90501": {
+"city": "Torrance",
+"county": "Los Angeles County",
+"now": 977400,
+"y1": 978685,
+"y5": 888403,
+"y10": 585177,
+"house": 1025504
+},
+"92807": {
+"city": "Anaheim",
+"county": "Orange County",
+"now": 1134582,
+"y1": 1112162,
+"y5": 877188,
+"y10": 619759,
+"house": 1178608
+},
+"91748": {
+"city": "Rowland Heights",
+"county": "Los Angeles County",
+"now": 940432,
+"y1": 935491,
+"y5": 794638,
+"y10": 570431,
+"house": 955435
+},
+"90275": {
+"city": "Rancho Palos Verdes",
+"county": "Los Angeles County",
+"now": 1776640,
+"y1": 1747976,
+"y5": 1526176,
+"y10": 956673,
+"house": 1844789
+},
+"92679": {
+"city": "Coto de Caza",
+"county": "Orange County",
+"now": 1558558,
+"y1": 1533124,
+"y5": 1134250,
+"y10": 777045,
+"house": 1651004
+},
+"90059": {
+"city": "Willowbrook",
+"county": "Los Angeles County",
+"now": 617736,
+"y1": 609212,
+"y5": 549126,
+"y10": 290861,
+"house": 617216
+},
+"90604": {
+"city": "Whittier",
+"county": "Los Angeles County",
+"now": 822434,
+"y1": 810056,
+"y5": 688822,
+"y10": 428759,
+"house": 827805
+},
+"90802": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 479629,
+"y1": 499893,
+"y5": 472441,
+"y10": 303486,
+"house": 694875
+},
+"90808": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 1035973,
+"y1": 1000934,
+"y5": 861524,
+"y10": 551526,
+"house": 1037430
+},
+"90605": {
+"city": "Whittier",
+"county": "Los Angeles County",
+"now": 789663,
+"y1": 777829,
+"y5": 674418,
+"y10": 427671,
+"house": 791181
+},
+"90810": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 710589,
+"y1": 703435,
+"y5": 604273,
+"y10": 356010,
+"house": 715802
+},
+"90036": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1809647,
+"y1": 1762735,
+"y5": 1793450,
+"y10": 1076496,
+"house": 2007976
+},
+"90804": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 700963,
+"y1": 695502,
+"y5": 646377,
+"y10": 384071,
+"house": 843749
+},
+"91601": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 887164,
+"y1": 899748,
+"y5": 841247,
+"y10": 493054,
+"house": 986585
+},
+"91776": {
+"city": "San Gabriel",
+"county": "Los Angeles County",
+"now": 957416,
+"y1": 951380,
+"y5": 800385,
+"y10": 537092,
+"house": 1006532
+},
+"91355": {
+"city": "Santa Clarita",
+"county": "Los Angeles County",
+"now": 769455,
+"y1": 770182,
+"y5": 698230,
+"y10": 458827,
+"house": 832283
+},
+"91326": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1211509,
+"y1": 1205161,
+"y5": 1042796,
+"y10": 659448,
+"house": 1240564
+},
+"90301": {
+"city": "Inglewood",
+"county": "Los Angeles County",
+"now": 682204,
+"y1": 671344,
+"y5": 612218,
+"y10": 302561,
+"house": 746772
+},
+"91711": {
+"city": "Claremont",
+"county": "Los Angeles County",
+"now": 1012928,
+"y1": 995291,
+"y5": 843321,
+"y10": 574360,
+"house": 1035335
+},
+"92672": {
+"city": "San Clemente",
+"county": "Orange County",
+"now": 1776720,
+"y1": 1631612,
+"y5": 1198363,
+"y10": 741280,
+"house": 1935507
+},
+"90020": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 658299,
+"y1": 693682,
+"y5": 747485,
+"y10": 518922,
+"house": 3814369
+},
+"90049": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 2999009,
+"y1": 2836897,
+"y5": 2559044,
+"y10": 1391720,
+"house": 3980051
+},
+"90505": {
+"city": "Torrance",
+"county": "Los Angeles County",
+"now": 1411002,
+"y1": 1365365,
+"y5": 1157239,
+"y10": 747468,
+"house": 1472308
+},
+"91321": {
+"city": "Santa Clarita",
+"county": "Los Angeles County",
+"now": 679914,
+"y1": 690063,
+"y5": 629857,
+"y10": 389245,
+"house": 827716
+},
+"92869": {
+"city": "Orange",
+"county": "Orange County",
+"now": 1195496,
+"y1": 1151116,
+"y5": 867019,
+"y10": 586512,
+"house": 1309696
+},
+"92649": {
+"city": "Huntington Beach",
+"county": "Orange County",
+"now": 1361986,
+"y1": 1293243,
+"y5": 996494,
+"y10": 692913,
+"house": 1579329
+},
+"92831": {
+"city": "Fullerton",
+"county": "Orange County",
+"now": 1052333,
+"y1": 1010220,
+"y5": 809695,
+"y10": 553895,
+"house": 1119164
+},
+"92841": {
+"city": "Garden Grove",
+"county": "Orange County",
+"now": 1026026,
+"y1": 984263,
+"y5": 783687,
+"y10": 491225,
+"house": 1035600
+},
+"90012": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 576648,
+"y1": 595531,
+"y5": 643973,
+"y10": 458751,
+"house": 924141
+},
+"90008": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1038460,
+"y1": 1074650,
+"y5": 1036574,
+"y10": 515013,
+"house": 1093408
+},
+"90031": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 776475,
+"y1": 778083,
+"y5": 721199,
+"y10": 395346,
+"house": 806366
+},
+"92706": {
+"city": "Santa Ana",
+"county": "Orange County",
+"now": 1025439,
+"y1": 983771,
+"y5": 798127,
+"y10": 530936,
+"house": 1045778
+},
+"91325": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1023021,
+"y1": 1013801,
+"y5": 869815,
+"y10": 518470,
+"house": 1096111
+},
+"90621": {
+"city": "Buena Park",
+"county": "Orange County",
+"now": 887702,
+"y1": 871943,
+"y5": 723403,
+"y10": 501868,
+"house": 913557
+},
+"90277": {
+"city": "Redondo Beach",
+"county": "Los Angeles County",
+"now": 1632488,
+"y1": 1598498,
+"y5": 1406061,
+"y10": 892422,
+"house": 1896236
+},
+"92660": {
+"city": "Newport Beach",
+"county": "Orange County",
+"now": 3315846,
+"y1": 3034606,
+"y5": 2111273,
+"y10": 1346452,
+"house": 3733319
+},
+"91104": {
+"city": "Pasadena",
+"county": "Los Angeles County",
+"now": 1203238,
+"y1": 1207813,
+"y5": 1024096,
+"y10": 623748,
+"house": 1219361
+},
+"91001": {
+"city": "Altadena",
+"county": "Los Angeles County",
+"now": 1122176,
+"y1": 1162416,
+"y5": 1095154,
+"y10": 661139,
+"house": 1127907
+},
+"91780": {
+"city": "Temple City",
+"county": "Los Angeles County",
+"now": 1064736,
+"y1": 1069152,
+"y5": 922344,
+"y10": 651654,
+"house": 1094275
+},
+"91340": {
+"city": "San Fernando",
+"county": "Los Angeles County",
+"now": 727763,
+"y1": 731634,
+"y5": 618083,
+"y10": 355266,
+"house": 733398
+},
+"91722": {
+"city": "Covina",
+"county": "Los Angeles County",
+"now": 747981,
+"y1": 745380,
+"y5": 646134,
+"y10": 404816,
+"house": 754043
+},
+"90266": {
+"city": "Manhattan Beach",
+"county": "Los Angeles County",
+"now": 3400290,
+"y1": 3114316,
+"y5": 2752575,
+"y10": 1710973,
+"house": 3461617
+},
+"91351": {
+"city": "Santa Clarita",
+"county": "Los Angeles County",
+"now": 703728,
+"y1": 711419,
+"y5": 622545,
+"y10": 389835,
+"house": 732057
+},
+"91006": {
+"city": "Arcadia",
+"county": "Los Angeles County",
+"now": 1347887,
+"y1": 1332393,
+"y5": 1109865,
+"y10": 846000,
+"house": 1441406
+},
+"91205": {
+"city": "Glendale",
+"county": "Los Angeles County",
+"now": 862604,
+"y1": 851338,
+"y5": 754591,
+"y10": 459633,
+"house": 1024912
+},
+"90062": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 680176,
+"y1": 703416,
+"y5": 680593,
+"y10": 341693,
+"house": 680621
+},
+"90504": {
+"city": "Torrance",
+"county": "Los Angeles County",
+"now": 996994,
+"y1": 973599,
+"y5": 835524,
+"y10": 529237,
+"house": 1004532
+},
+"90260": {
+"city": "Lawndale",
+"county": "Los Angeles County",
+"now": 815566,
+"y1": 804650,
+"y5": 730841,
+"y10": 434675,
+"house": 837871
+},
+"91768": {
+"city": "Pomona",
+"county": "Los Angeles County",
+"now": 667195,
+"y1": 670664,
+"y5": 573407,
+"y10": 343247,
+"house": 669347
+},
+"90028": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 849003,
+"y1": 887820,
+"y5": 1017384,
+"y10": 741421,
+"house": 1103320
+},
+"91773": {
+"city": "San Dimas",
+"county": "Los Angeles County",
+"now": 895559,
+"y1": 898933,
+"y5": 755033,
+"y10": 502810,
+"house": 911288
+},
+"92602": {
+"city": "Irvine",
+"county": "Orange County",
+"now": 1925726,
+"y1": 1946703,
+"y5": 1217798,
+"y10": 874943,
+"house": 2290933
+},
+"91607": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1215388,
+"y1": 1165872,
+"y5": 1064837,
+"y10": 599958,
+"house": 1356919
+},
+"91007": {
+"city": "Arcadia",
+"county": "Los Angeles County",
+"now": 1380106,
+"y1": 1363754,
+"y5": 1171244,
+"y10": 915904,
+"house": 1624891
+},
+"91750": {
+"city": "La Verne",
+"county": "Los Angeles County",
+"now": 935699,
+"y1": 926312,
+"y5": 783519,
+"y10": 523704,
+"house": 954312
+},
+"90807": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 955204,
+"y1": 936297,
+"y5": 852631,
+"y10": 521750,
+"house": 1014371
+},
+"91423": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1417483,
+"y1": 1378008,
+"y5": 1203514,
+"y10": 692680,
+"house": 1673766
+},
+"91754": {
+"city": "Monterey Park",
+"county": "Los Angeles County",
+"now": 913197,
+"y1": 903162,
+"y5": 765551,
+"y10": 511571,
+"house": 963429
+},
+"91107": {
+"city": "Pasadena",
+"county": "Los Angeles County",
+"now": 1300869,
+"y1": 1274930,
+"y5": 1090535,
+"y10": 707716,
+"house": 1358124
+},
+"90222": {
+"city": "Compton",
+"county": "Los Angeles County",
+"now": 627889,
+"y1": 611053,
+"y5": 522798,
+"y10": 290745,
+"house": 628002
+},
+"90712": {
+"city": "Lakewood",
+"county": "Los Angeles County",
+"now": 862636,
+"y1": 848271,
+"y5": 742691,
+"y10": 476691,
+"house": 863295
+},
+"90601": {
+"city": "Whittier",
+"county": "Los Angeles County",
+"now": 853828,
+"y1": 841890,
+"y5": 723630,
+"y10": 454884,
+"house": 882903
+},
+"90005": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 858410,
+"y1": 911702,
+"y5": 1010979,
+"y10": 704311,
+"house": 1809882
+},
+"90230": {
+"city": "Culver City",
+"county": "Los Angeles County",
+"now": 1062469,
+"y1": 1054344,
+"y5": 1016547,
+"y10": 590926,
+"house": 1425449
+},
+"91505": {
+"city": "Burbank",
+"county": "Los Angeles County",
+"now": 1101947,
+"y1": 1099981,
+"y5": 999993,
+"y10": 599210,
+"house": 1125345
+},
+"91791": {
+"city": "West Covina",
+"county": "Los Angeles County",
+"now": 908771,
+"y1": 898896,
+"y5": 760801,
+"y10": 502346,
+"house": 935644
+},
+"91324": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 919798,
+"y1": 925707,
+"y5": 825366,
+"y10": 501668,
+"house": 946919
+},
+"90803": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 1329740,
+"y1": 1287265,
+"y5": 1112463,
+"y10": 735895,
+"house": 1582749
+},
+"91604": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1675752,
+"y1": 1627637,
+"y5": 1471662,
+"y10": 844575,
+"house": 1983043
+},
+"91356": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1316505,
+"y1": 1298168,
+"y5": 1104573,
+"y10": 632860,
+"house": 1703599
+},
+"91206": {
+"city": "Glendale",
+"county": "Los Angeles County",
+"now": 1111999,
+"y1": 1109650,
+"y5": 945259,
+"y10": 579074,
+"house": 1480580
+},
+"90606": {
+"city": "Whittier",
+"county": "Los Angeles County",
+"now": 770244,
+"y1": 756227,
+"y5": 648533,
+"y10": 405240,
+"house": 771100
+},
+"92612": {
+"city": "Irvine",
+"county": "Orange County",
+"now": 1145736,
+"y1": 1168250,
+"y5": 802008,
+"y10": 618701,
+"house": 1372120
+},
+"90029": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 959046,
+"y1": 967570,
+"y5": 1134621,
+"y10": 637645,
+"house": 1001069
+},
+"91792": {
+"city": "West Covina",
+"county": "Los Angeles County",
+"now": 793240,
+"y1": 796925,
+"y5": 662626,
+"y10": 419655,
+"house": 814703
+},
+"91303": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 728397,
+"y1": 736088,
+"y5": 638254,
+"y10": 374538,
+"house": 791466
+},
+"92673": {
+"city": "San Clemente",
+"county": "Orange County",
+"now": 1736080,
+"y1": 1664107,
+"y5": 1216167,
+"y10": 802036,
+"house": 1840402
+},
+"91214": {
+"city": "La Crescenta-Montrose",
+"county": "Los Angeles County",
+"now": 1220745,
+"y1": 1216926,
+"y5": 1073429,
+"y10": 663844,
+"house": 1247245
+},
+"91724": {
+"city": "Covina",
+"county": "Los Angeles County",
+"now": 864225,
+"y1": 859385,
+"y5": 748157,
+"y10": 480339,
+"house": 888375
+},
+"92653": {
+"city": "Laguna Hills",
+"county": "Orange County",
+"now": 1271936,
+"y1": 1212315,
+"y5": 912773,
+"y10": 630250,
+"house": 1476947
+},
+"90061": {
+"city": "Willowbrook",
+"county": "Los Angeles County",
+"now": 639775,
+"y1": 625165,
+"y5": 566260,
+"y10": 302040,
+"house": 641376
+},
+"91354": {
+"city": "Santa Clarita",
+"county": "Los Angeles County",
+"now": 823478,
+"y1": 834077,
+"y5": 769440,
+"y10": 528578,
+"house": 846168
+},
+"91731": {
+"city": "El Monte",
+"county": "Los Angeles County",
+"now": 755172,
+"y1": 750176,
+"y5": 646781,
+"y10": 412609,
+"house": 765750
+},
+"91316": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 930898,
+"y1": 938493,
+"y5": 850225,
+"y10": 518784,
+"house": 1281734
+},
+"90035": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1595247,
+"y1": 1546257,
+"y5": 1578359,
+"y10": 927492,
+"house": 2012983
+},
+"90064": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1848514,
+"y1": 1794618,
+"y5": 1748637,
+"y10": 1067121,
+"house": 2038856
+},
+"90039": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1325090,
+"y1": 1311178,
+"y5": 1241032,
+"y10": 737523,
+"house": 1373140
+},
+"90713": {
+"city": "Lakewood",
+"county": "Los Angeles County",
+"now": 898689,
+"y1": 874583,
+"y5": 760639,
+"y10": 486917,
+"house": 898770
+},
+"90017": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 575800,
+"y1": 600033,
+"y5": 703769,
+"y10": 651239,
+"house": 874840
+},
+"90680": {
+"city": "Stanton",
+"county": "Orange County",
+"now": 778841,
+"y1": 764337,
+"y5": 615537,
+"y10": 398150,
+"house": 860210
+},
+"90302": {
+"city": "Inglewood",
+"county": "Los Angeles County",
+"now": 671436,
+"y1": 676561,
+"y5": 661477,
+"y10": 321929,
+"house": 810798
+},
+"90041": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1267193,
+"y1": 1249188,
+"y5": 1127592,
+"y10": 646934,
+"house": 1276792
+},
+"91746": {
+"city": "La Puente",
+"county": "Los Angeles County",
+"now": 753879,
+"y1": 747379,
+"y5": 642121,
+"y10": 387373,
+"house": 756021
+},
+"90015": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 598182,
+"y1": 631420,
+"y5": 721460,
+"y10": 664063,
+"house": 807655
+},
+"90405": {
+"city": "Santa Monica",
+"county": "Los Angeles County",
+"now": 1928136,
+"y1": 1842586,
+"y5": 1793911,
+"y10": 1080186,
+"house": 2384882
+},
+"91010": {
+"city": "Duarte",
+"county": "Los Angeles County",
+"now": 764513,
+"y1": 761635,
+"y5": 669470,
+"y10": 436028,
+"house": 784796
+},
+"92604": {
+"city": "Irvine",
+"county": "Orange County",
+"now": 1330278,
+"y1": 1336351,
+"y5": 879561,
+"y10": 626954,
+"house": 1466645
+},
+"91803": {
+"city": "Alhambra",
+"county": "Los Angeles County",
+"now": 936971,
+"y1": 931429,
+"y5": 789838,
+"y10": 504727,
+"house": 951533
+},
+"90710": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 823980,
+"y1": 835785,
+"y5": 742770,
+"y10": 465419,
+"house": 880482
+},
+"92614": {
+"city": "Irvine",
+"county": "Orange County",
+"now": 1170860,
+"y1": 1186854,
+"y5": 834641,
+"y10": 601338,
+"house": 1523561
+},
+"90038": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 996061,
+"y1": 1044027,
+"y5": 1200495,
+"y10": 783685,
+"house": 1097864
+},
+"91741": {
+"city": "Glendora",
+"county": "Los Angeles County",
+"now": 996547,
+"y1": 988866,
+"y5": 846655,
+"y10": 575293,
+"house": 1017764
+},
+"91364": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1263871,
+"y1": 1281412,
+"y5": 1120114,
+"y10": 682146,
+"house": 1274272
+},
+"91042": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 879158,
+"y1": 888314,
+"y5": 790799,
+"y10": 463394,
+"house": 902266
+},
+"92835": {
+"city": "Fullerton",
+"county": "Orange County",
+"now": 1293679,
+"y1": 1249643,
+"y5": 971330,
+"y10": 674417,
+"house": 1363405
+},
+"91755": {
+"city": "Monterey Park",
+"county": "Los Angeles County",
+"now": 897144,
+"y1": 886654,
+"y5": 748589,
+"y10": 492128,
+"house": 947060
+},
+"90291": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1927510,
+"y1": 1883718,
+"y5": 1998994,
+"y10": 1379307,
+"house": 2025539
+},
+"91302": {
+"city": "Calabasas",
+"county": "Los Angeles County",
+"now": 1919088,
+"y1": 1900751,
+"y5": 1629747,
+"y10": 1001402,
+"house": 2093323
+},
+"92868": {
+"city": "Orange",
+"county": "Orange County",
+"now": 895679,
+"y1": 868633,
+"y5": 695868,
+"y10": 445547,
+"house": 939807
+},
+"91030": {
+"city": "South Pasadena",
+"county": "Los Angeles County",
+"now": 1684641,
+"y1": 1621264,
+"y5": 1341747,
+"y10": 823714,
+"house": 1836527
+},
+"92832": {
+"city": "Fullerton",
+"county": "Orange County",
+"now": 889259,
+"y1": 864541,
+"y5": 723786,
+"y10": 485723,
+"house": 911473
+},
+"91740": {
+"city": "Glendora",
+"county": "Los Angeles County",
+"now": 799835,
+"y1": 799549,
+"y5": 699127,
+"y10": 457216,
+"house": 811025
+},
+"92606": {
+"city": "Irvine",
+"county": "Orange County",
+"now": 1409072,
+"y1": 1408532,
+"y5": 872129,
+"y10": 628394,
+"house": 1551965
+},
+"92782": {
+"city": "Tustin",
+"county": "Orange County",
+"now": 1285594,
+"y1": 1292616,
+"y5": 923111,
+"y10": 680269,
+"house": 1716524
+},
+"90304": {
+"city": "Inglewood",
+"county": "Los Angeles County",
+"now": 750350,
+"y1": 730087,
+"y5": 691805,
+"y10": 362843,
+"house": 751811
+},
+"90249": {
+"city": "Gardena",
+"county": "Los Angeles County",
+"now": 795931,
+"y1": 783489,
+"y5": 703210,
+"y10": 412182,
+"house": 802291
+},
+"92629": {
+"city": "Dana Point",
+"county": "Orange County",
+"now": 1794052,
+"y1": 1671867,
+"y5": 1229284,
+"y10": 785608,
+"house": 2060540
+},
+"90274": {
+"city": "Rolling Hills Estates",
+"county": "Los Angeles County",
+"now": 2519429,
+"y1": 2433858,
+"y5": 2123788,
+"y10": 1387786,
+"house": 2617428
+},
+"91307": {
+"city": "Bell Canyon",
+"county": "Los Angeles County",
+"now": 978357,
+"y1": 987136,
+"y5": 907909,
+"y10": 572085,
+"house": 986969
+},
+"90602": {
+"city": "Whittier",
+"county": "Los Angeles County",
+"now": 838458,
+"y1": 825063,
+"y5": 716540,
+"y10": 459703,
+"house": 850482
+},
+"91504": {
+"city": "Burbank",
+"county": "Los Angeles County",
+"now": 1206625,
+"y1": 1199712,
+"y5": 1059439,
+"y10": 613532,
+"house": 1310284
+},
+"90740": {
+"city": "Seal Beach",
+"county": "Orange County",
+"now": 785642,
+"y1": 758285,
+"y5": 621404,
+"y10": 403953,
+"house": 1607606
+},
+"91103": {
+"city": "Pasadena",
+"county": "Los Angeles County",
+"now": 1068589,
+"y1": 1050536,
+"y5": 908649,
+"y10": 573312,
+"house": 1135842
+},
+"91403": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1437798,
+"y1": 1415880,
+"y5": 1241053,
+"y10": 697570,
+"house": 1786062
+},
+"92694": {
+"city": "Ladera Ranch",
+"county": "Orange County",
+"now": 1251916,
+"y1": 1232580,
+"y5": 953686,
+"y10": 673072,
+"house": 1453357
+},
+"90746": {
+"city": "Carson",
+"county": "Los Angeles County",
+"now": 827904,
+"y1": 812733,
+"y5": 707913,
+"y10": 428415,
+"house": 833025
+},
+"90270": {
+"city": "Maywood",
+"county": "Los Angeles County",
+"now": 644185,
+"y1": 634741,
+"y5": 545801,
+"y10": 334040,
+"house": 644697
+},
+"90240": {
+"city": "Downey",
+"county": "Los Angeles County",
+"now": 930124,
+"y1": 911910,
+"y5": 796998,
+"y10": 517618,
+"house": 940400
+},
+"91411": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 953321,
+"y1": 961832,
+"y5": 855386,
+"y10": 487992,
+"house": 1041203
+},
+"91775": {
+"city": "San Gabriel",
+"county": "Los Angeles County",
+"now": 1258316,
+"y1": 1222414,
+"y5": 1008652,
+"y10": 701851,
+"house": 1277608
+},
+"92651": {
+"city": "Laguna Beach",
+"county": "Orange County",
+"now": 3130254,
+"y1": 2930354,
+"y5": 2371881,
+"y10": 1524808,
+"house": 3299156
+},
+"91390": {
+"city": "Santa Clarita",
+"county": "Los Angeles County",
+"now": 901039,
+"y1": 904879,
+"y5": 793128,
+"y10": 523791,
+"house": 914913
+},
+"91301": {
+"city": "Agoura Hills",
+"county": "Los Angeles County",
+"now": 1214998,
+"y1": 1199090,
+"y5": 1026765,
+"y10": 667173,
+"house": 1301966
+},
+"91106": {
+"city": "Pasadena",
+"county": "Los Angeles County",
+"now": 906033,
+"y1": 922795,
+"y5": 836330,
+"y10": 588071,
+"house": 1470532
+},
+"90303": {
+"city": "Inglewood",
+"county": "Los Angeles County",
+"now": 778314,
+"y1": 759619,
+"y5": 711157,
+"y10": 370701,
+"house": 779922
+},
+"92844": {
+"city": "Garden Grove",
+"county": "Orange County",
+"now": 938453,
+"y1": 889320,
+"y5": 683870,
+"y10": 430714,
+"house": 1001815
+},
+"91384": {
+"city": "Castaic",
+"county": "Los Angeles County",
+"now": 787807,
+"y1": 791313,
+"y5": 722016,
+"y10": 473769,
+"house": 792296
+},
+"90292": {
+"city": "Marina del Rey",
+"county": "Los Angeles County",
+"now": 1211415,
+"y1": 1235928,
+"y5": 1284607,
+"y10": 916657,
+"house": 1451610
+},
+"90403": {
+"city": "Santa Monica",
+"county": "Los Angeles County",
+"now": 1442928,
+"y1": 1453991,
+"y5": 1512980,
+"y10": 1079817,
+"house": 2509703
+},
+"90404": {
+"city": "Santa Monica",
+"county": "Los Angeles County",
+"now": 1029892,
+"y1": 1058406,
+"y5": 1072396,
+"y10": 727341,
+"house": 1341895
+},
+"92617": {
+"city": "Irvine",
+"county": "Orange County",
+"now": 812933,
+"y1": 808256,
+"y5": 632471,
+"y10": null,
+"house": 812960
+},
+"91201": {
+"city": "Glendale",
+"county": "Los Angeles County",
+"now": 1275334,
+"y1": 1250295,
+"y5": 1077176,
+"y10": 630589,
+"house": 1337477
+},
+"90272": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 2909605,
+"y1": 3080806,
+"y5": 3044482,
+"y10": 1718847,
+"house": 3245724
+},
+"90720": {
+"city": "Los Alamitos",
+"county": "Orange County",
+"now": 1573089,
+"y1": 1487388,
+"y5": 1202275,
+"y10": 791103,
+"house": 1618158
+},
+"91040": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 907727,
+"y1": 894473,
+"y5": 800718,
+"y10": 468949,
+"house": 918391
+},
+"91101": {
+"city": "Pasadena",
+"county": "Los Angeles County",
+"now": 756942,
+"y1": 774593,
+"y5": 712487,
+"y10": 513331,
+"house": 919349
+},
+"90717": {
+"city": "Lomita",
+"county": "Los Angeles County",
+"now": 903254,
+"y1": 897365,
+"y5": 822617,
+"y10": 520830,
+"house": 946281
+},
+"90068": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1619280,
+"y1": 1610452,
+"y5": 1582285,
+"y10": 921169,
+"house": 1775909
+},
+"91011": {
+"city": "La Canada Flintridge",
+"county": "Los Angeles County",
+"now": 2452424,
+"y1": 2345040,
+"y5": 1945415,
+"y10": 1247668,
+"house": 2460825
+},
+"92663": {
+"city": "Newport Beach",
+"county": "Orange County",
+"now": 2801494,
+"y1": 2540865,
+"y5": 1829505,
+"y10": 1131201,
+"house": 3869633
+},
+"90048": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1742521,
+"y1": 1698443,
+"y5": 1752808,
+"y10": 990163,
+"house": 2094640
+},
+"90069": {
+"city": "West Hollywood",
+"county": "Los Angeles County",
+"now": 1206374,
+"y1": 1228787,
+"y5": 1243288,
+"y10": 881376,
+"house": 2634582
+},
+"90732": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 868262,
+"y1": 867406,
+"y5": 791517,
+"y10": 516826,
+"house": 992345
+},
+"92887": {
+"city": "Yorba Linda",
+"county": "Orange County",
+"now": 1491392,
+"y1": 1440200,
+"y5": 1116021,
+"y10": 763960,
+"house": 1579561
+},
+"91202": {
+"city": "Glendale",
+"county": "Los Angeles County",
+"now": 1206855,
+"y1": 1186148,
+"y5": 997994,
+"y10": 599069,
+"house": 1459400
+},
+"90603": {
+"city": "Whittier",
+"county": "Los Angeles County",
+"now": 881036,
+"y1": 871925,
+"y5": 760508,
+"y10": 503550,
+"house": 888849
+},
+"92865": {
+"city": "Orange",
+"county": "Orange County",
+"now": 1053880,
+"y1": 1012414,
+"y5": 770995,
+"y10": 510490,
+"house": 1107549
+},
+"91602": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1035081,
+"y1": 1046793,
+"y5": 973649,
+"y10": 612536,
+"house": 1506272
+},
+"90670": {
+"city": "Santa Fe Springs",
+"county": "Los Angeles County",
+"now": 775940,
+"y1": 767901,
+"y5": 638229,
+"y10": 399469,
+"house": 777924
+},
+"90715": {
+"city": "Lakewood",
+"county": "Los Angeles County",
+"now": 818771,
+"y1": 797760,
+"y5": 676155,
+"y10": 407019,
+"house": 834378
+},
+"91203": {
+"city": "Glendale",
+"county": "Los Angeles County",
+"now": 771909,
+"y1": 770175,
+"y5": 707658,
+"y10": 445376,
+"house": 968177
+},
+"90502": {
+"city": "Torrance",
+"county": "Los Angeles County",
+"now": 723637,
+"y1": 726080,
+"y5": 643541,
+"y10": 383324,
+"house": 809361
+},
+"90814": {
+"city": "Long Beach",
+"county": "Los Angeles County",
+"now": 993404,
+"y1": 980473,
+"y5": 888407,
+"y10": 552522,
+"house": 1262091
+},
+"90254": {
+"city": "Hermosa Beach",
+"county": "Los Angeles County",
+"now": 2263462,
+"y1": 2166099,
+"y5": 1949048,
+"y10": 1215351,
+"house": 2445047
+},
+"92808": {
+"city": "Anaheim",
+"county": "Orange County",
+"now": 1198157,
+"y1": 1173649,
+"y5": 904983,
+"y10": 638369,
+"house": 1334506
+},
+"90210": {
+"city": "Beverly Hills",
+"county": "Los Angeles County",
+"now": 5375747,
+"y1": 4909160,
+"y5": 5063188,
+"y10": 2335308,
+"house": 6249572
+},
+"91345": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 810461,
+"y1": 810276,
+"y5": 707415,
+"y10": 403011,
+"house": 815691
+},
+"91501": {
+"city": "Burbank",
+"county": "Los Angeles County",
+"now": 1217374,
+"y1": 1204833,
+"y5": 1010401,
+"y10": 612290,
+"house": 1485026
+},
+"90265": {
+"city": "Malibu",
+"county": "Los Angeles County",
+"now": 3196164,
+"y1": 3126220,
+"y5": 3032194,
+"y10": 1441315,
+"house": 3800394
+},
+"92603": {
+"city": "Irvine",
+"county": "Orange County",
+"now": 2306812,
+"y1": 2232299,
+"y5": 1362909,
+"y10": 985147,
+"house": 3021511
+},
+"91381": {
+"city": "Stevenson Ranch",
+"county": "Los Angeles County",
+"now": 941884,
+"y1": 953265,
+"y5": 826310,
+"y10": 551337,
+"house": 1013709
+},
+"91506": {
+"city": "Burbank",
+"county": "Los Angeles County",
+"now": 1177934,
+"y1": 1183125,
+"y5": 1065764,
+"y10": 629243,
+"house": 1192225
+},
+"90232": {
+"city": "Culver City",
+"county": "Los Angeles County",
+"now": 1768666,
+"y1": 1682428,
+"y5": 1635745,
+"y10": 917313,
+"house": 1842633
+},
+"92637": {
+"city": "Laguna Woods",
+"county": "Orange County",
+"now": 457956,
+"y1": 444842,
+"y5": 405401,
+"y10": 256623,
+"house": 538784
+},
+"91204": {
+"city": "Glendale",
+"county": "Los Angeles County",
+"now": 772393,
+"y1": 774913,
+"y5": 683646,
+"y10": 425595,
+"house": 979863
+},
+"90245": {
+"city": "El Segundo",
+"county": "Los Angeles County",
+"now": 1745847,
+"y1": 1688215,
+"y5": 1526876,
+"y10": 878968,
+"house": 1880233
+},
+"91723": {
+"city": "Covina",
+"county": "Los Angeles County",
+"now": 792003,
+"y1": 787661,
+"y5": 668755,
+"y10": 415534,
+"house": 808364
+},
+"92866": {
+"city": "Orange",
+"county": "Orange County",
+"now": 1112150,
+"y1": 1086357,
+"y5": 853129,
+"y10": 575279,
+"house": 1151442
+},
+"92845": {
+"city": "Garden Grove",
+"county": "Orange County",
+"now": 1111011,
+"y1": 1061987,
+"y5": 832513,
+"y10": 543403,
+"house": 1117271
+},
+"90701": {
+"city": "Artesia",
+"county": "Los Angeles County",
+"now": 858707,
+"y1": 835513,
+"y5": 686813,
+"y10": 432421,
+"house": 868429
+},
+"91208": {
+"city": "Glendale",
+"county": "Los Angeles County",
+"now": 1506362,
+"y1": 1471837,
+"y5": 1259574,
+"y10": 782968,
+"house": 1557933
+},
+"91502": {
+"city": "Burbank",
+"county": "Los Angeles County",
+"now": 793499,
+"y1": 807582,
+"y5": 724267,
+"y10": 451417,
+"house": 988632
+},
+"91436": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 2170155,
+"y1": 2179861,
+"y5": 1918437,
+"y10": 1045102,
+"house": 2232346
+},
+"90623": {
+"city": "La Palma",
+"county": "Orange County",
+"now": 1192257,
+"y1": 1139493,
+"y5": 870568,
+"y10": 578656,
+"house": 1198401
+},
+"91105": {
+"city": "Pasadena",
+"county": "Los Angeles County",
+"now": 1787220,
+"y1": 1736437,
+"y5": 1484168,
+"y10": 969292,
+"house": 2107327
+},
+"90248": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 800239,
+"y1": 790349,
+"y5": 706404,
+"y10": 422397,
+"house": 806270
+},
+"90716": {
+"city": "Hawaiian Gardens",
+"county": "Los Angeles County",
+"now": 648867,
+"y1": 632500,
+"y5": 533874,
+"y10": 307745,
+"house": 699644
+},
+"90013": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 517083,
+"y1": 550755,
+"y5": 609732,
+"y10": 501204,
+"house": 1036191
+},
+"90305": {
+"city": "Inglewood",
+"county": "Los Angeles County",
+"now": 802639,
+"y1": 809586,
+"y5": 761560,
+"y10": 390263,
+"house": 827134
+},
+"90010": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 921812,
+"y1": 964493,
+"y5": 993208,
+"y10": 743618
+},
+"91108": {
+"city": "San Marino",
+"county": "Los Angeles County",
+"now": 2800662,
+"y1": 2654302,
+"y5": 2358068,
+"y10": 1839859,
+"house": 2802227
+},
+"90293": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 911855,
+"y1": 926063,
+"y5": 960007,
+"y10": 686034,
+"house": 1937500
+},
+"91207": {
+"city": "Glendale",
+"county": "Los Angeles County",
+"now": 1695095,
+"y1": 1654709,
+"y5": 1331585,
+"y10": 803624,
+"house": 1836340
+},
+"90755": {
+"city": "Signal Hill",
+"county": "Los Angeles County",
+"now": 699917,
+"y1": 698750,
+"y5": 658196,
+"y10": 433674,
+"house": 968566
+},
+"92625": {
+"city": "Newport Beach",
+"county": "Orange County",
+"now": 4447655,
+"y1": 4047606,
+"y5": 3020093,
+"y10": 1949567,
+"house": 5562437
+},
+"90402": {
+"city": "Santa Monica",
+"county": "Los Angeles County",
+"now": 4954635,
+"y1": 4402303,
+"y5": 4120303,
+"y10": 2143934,
+"house": 5712742
+},
+"90212": {
+"city": "Beverly Hills",
+"county": "Los Angeles County",
+"now": 2438394,
+"y1": 2344595,
+"y5": 2703163,
+"y10": 1702443,
+"house": 3650884
+},
+"91024": {
+"city": "Sierra Madre",
+"county": "Los Angeles County",
+"now": 1383173,
+"y1": 1381076,
+"y5": 1208666,
+"y10": 797740,
+"house": 1425701
+},
+"90040": {
+"city": "Commerce",
+"county": "Los Angeles County",
+"now": 694875,
+"y1": 683640,
+"y5": 591910,
+"y10": 358057,
+"house": 695665
+},
+"92610": {
+"city": "Lake Forest",
+"county": "Orange County",
+"now": 1210455,
+"y1": 1235415,
+"y5": 920250,
+"y10": 644089,
+"house": 1339997
+},
+"92657": {
+"city": "Newport Beach",
+"county": "Orange County",
+"now": 5540427,
+"y1": 5159669,
+"y5": 3320409,
+"y10": 2260649,
+"house": 6811901
+},
+"93543": {
+"city": "Littlerock",
+"county": "Los Angeles County",
+"now": 456511,
+"y1": 452548,
+"y5": 400849,
+"y10": 209314,
+"house": 456709
+},
+"90094": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1314575,
+"y1": 1315250,
+"y5": 1166177,
+"y10": 895695,
+"house": 2364807
+},
+"90077": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 3105016,
+"y1": 2973547,
+"y5": 2792570,
+"y10": 1551849,
+"house": 3214192
+},
+"90401": {
+"city": "Santa Monica",
+"county": "Los Angeles County",
+"now": 1280638,
+"y1": 1338213,
+"y5": 1545626,
+"y10": 1106848,
+"house": 2778607
+},
+"90056": {
+"city": "Ladera Heights",
+"county": "Los Angeles County",
+"now": 1630507,
+"y1": 1588884,
+"y5": 1368063,
+"y10": 721637,
+"house": 1710170
+},
+"93591": {
+"city": "Palmdale",
+"county": "Los Angeles County",
+"now": 383351,
+"y1": 379617,
+"y5": 336354,
+"y10": 152755,
+"house": 383330
+},
+"90211": {
+"city": "Beverly Hills",
+"county": "Los Angeles County",
+"now": 2263142,
+"y1": 2109262,
+"y5": 2089043,
+"y10": 1170244,
+"house": 2678939
+},
+"90014": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 507355,
+"y1": 533366,
+"y5": 624863,
+"y10": 451932
+},
+"93510": {
+"city": "Acton",
+"county": "Los Angeles County",
+"now": 829803,
+"y1": 831357,
+"y5": 720924,
+"y10": 438740,
+"house": 830002
+},
+"91020": {
+"city": "La Crescenta-Montrose",
+"county": "Los Angeles County",
+"now": 986343,
+"y1": 1003421,
+"y5": 935112,
+"y10": 602344,
+"house": 1068272
+},
+"90290": {
+"city": "Topanga",
+"county": "Los Angeles County",
+"now": 1381357,
+"y1": 1438130,
+"y5": 1371185,
+"y10": 759420,
+"house": 1432092
+},
+"92624": {
+"city": "Dana Point",
+"county": "Orange County",
+"now": 1714635,
+"y1": 1614695,
+"y5": 1245805,
+"y10": 761980,
+"house": 1775931
+},
+"92861": {
+"city": "Villa Park",
+"county": "Orange County",
+"now": 2333483,
+"y1": 2209864,
+"y5": 1609048,
+"y10": 1051446,
+"house": 2334175
+},
+"92655": {
+"city": "Westminster",
+"county": "Orange County",
+"now": 1087179,
+"y1": 986418,
+"y5": 801492,
+"y10": 502624,
+"house": 1124070
+},
+"92823": {
+"city": "Brea",
+"county": "Orange County",
+"now": 1276686,
+"y1": 1240874,
+"y5": 978530,
+"y10": 724030,
+"house": 1389301
+},
+"90058": {
+"city": "Vernon",
+"county": "Los Angeles County",
+"now": 582038,
+"y1": 576942,
+"y5": 500521,
+"y10": 269992,
+"house": 582039
+},
+"92676": {
+"city": "Silverado",
+"county": "Orange County",
+"now": 1053305,
+"y1": 1018250,
+"y5": 886737,
+"y10": 584591,
+"house": 1052471
+},
+"93532": {
+"city": "Lake Hughes",
+"county": "Los Angeles County",
+"now": 415697,
+"y1": 415891,
+"y5": 386005,
+"y10": 209503,
+"house": 415479
+},
+"90021": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 843313,
+"y1": 862113,
+"y5": 887735,
+"y10": 677785
+},
+"90067": {
+"city": "Los Angeles",
+"county": "Los Angeles County",
+"now": 1573194,
+"y1": 1531374,
+"y5": 1473692,
+"y10": 1064384,
+"house": 1837634
+},
+"90704": {
+"city": "Avalon",
+"county": "Los Angeles County",
+"now": 923885,
+"y1": 882833,
+"y5": 787231,
+"y10": 568963,
+"house": 1014648
+},
+"92661": {
+"city": "Newport Beach",
+"county": "Orange County",
+"now": 4751495,
+"y1": 4173915,
+"y5": 3094314,
+"y10": 1843989,
+"house": 5200897
+},
+"93553": {
+"city": "Pearblossom",
+"county": "Los Angeles County",
+"now": 416448,
+"y1": 408338,
+"y5": 383395,
+"y10": 205710,
+"house": 416337
+},
+"93544": {
+"city": "Llano",
+"county": "Los Angeles County",
+"now": 400661,
+"y1": 411029,
+"y5": 385216,
+"y10": 202521,
+"house": 400557
+},
+"92662": {
+"city": "Newport Beach",
+"county": "Orange County",
+"now": 4784481,
+"y1": 4232155,
+"y5": 3435388,
+"y10": 2395627,
+"house": 4808145
+},
+"91008": {
+"city": "Bradbury",
+"county": "Los Angeles County",
+"now": 1878403,
+"y1": 1816038,
+"y5": 1682634,
+"y10": 1180711,
+"house": 1878581
+},
+"91210": {
+"city": "Glendale",
+"county": "Los Angeles County",
+"now": 1145939,
+"y1": 1135076,
+"y5": 1044527,
+"y10": 755359
+},
+"90742": {
+"city": "Huntington Beach",
+"county": "Orange County",
+"now": 2241729,
+"y1": 2127054,
+"y5": 1886237,
+"y10": 1279046,
+"house": 2495602
+},
+"90743": {
+"city": "Seal Beach",
+"county": "Orange County",
+"now": 2680591,
+"y1": 2377427,
+"y5": null,
+"y10": null,
+"house": 2700296
+}
+},
+"downey_months": {
+"2024-10": 869866,
+"2024-11": 872600,
+"2024-12": 875109,
+"2025-01": 874256,
+"2025-02": 870684,
+"2025-03": 864072,
+"2025-04": 859821,
+"2025-05": 856444,
+"2025-06": 854274,
+"2025-07": 853134,
+"2025-08": 853568,
+"2025-09": 855543,
+"2025-10": 858701,
+"2025-11": 862536,
+"2025-12": 867689,
+"2026-01": 871741,
+"2026-02": 874208,
+"2026-03": 874778,
+"2026-04": 873432,
+"2026-05": 872086,
+"2026-06": 870831,
+"2026-07": 871263,
+"2026-08": 872996,
+"2026-09": 875346,
+"2026-10": 878142
+}
+}

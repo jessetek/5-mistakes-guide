@@ -54,7 +54,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=35">
+<link rel="stylesheet" href="/css/kb.css?v=36">
 </head>
 <body style="--th:#E6B5F8;--th2:#ECC8FA">
 
@@ -205,7 +205,7 @@
         <p class="hub-sub">Tap a row to load that price into the payment tool below.</p>
         <div class="hub-beds"><button type="button" class="hub-bed" data-hub-price="687924" aria-label="2 bedroom, $687,924. Use this price in the payment tool."><span class="hub-bed-n">2 bed</span><span class="hub-bar"><i style="width:72%"></i></span><span class="hub-bed-v">$688K</span></button><button type="button" class="hub-bed" data-hub-price="774964" aria-label="3 bedroom, $774,964. Use this price in the payment tool."><span class="hub-bed-n">3 bed</span><span class="hub-bar"><i style="width:81%"></i></span><span class="hub-bed-v">$775K</span></button><button type="button" class="hub-bed" data-hub-price="822048" aria-label="4 bedroom, $822,048. Use this price in the payment tool."><span class="hub-bed-n">4 bed</span><span class="hub-bar"><i style="width:86%"></i></span><span class="hub-bed-v">$822K</span></button><button type="button" class="hub-bed" data-hub-price="955734" aria-label="5 bedroom, $955,734. Use this price in the payment tool."><span class="hub-bed-n">5+ bed</span><span class="hub-bar"><i style="width:100%"></i></span><span class="hub-bed-v">$956K</span></button></div>
       </div><div class="hub-card reveal"><h3>Houses and condos</h3><div class="hub-duo"><div><span>Single-family house</span><b>$778K</b></div><div><span>Condo or townhome</span><b>$761K</b></div></div>
-        <p class="hub-sub">A house costs about $16,863 more than a condo here.</p><h3 class="hub-h3b">The range</h3>
+        <p class="hub-sub">A house costs about $16,863 more than a condo here. <a href="/insights/condo-vs-house-prices-los-angeles-orange-county">Condo and house prices in every city</a></p><h3 class="hub-h3b">The range</h3>
         <div class="hub-rangebar"><i style="left:49%"></i></div>
         <div class="hub-rangelab"><span><b>$705K</b>lower-priced third</span><span><b>$777K</b>typical</span><span><b>$853K</b>upper third</span></div></div></div>
   </div>
@@ -330,6 +330,10 @@
         <summary>How much is a 3-bedroom home in Santa Fe Springs?</summary>
         <p>Typical values in Santa Fe Springs by bedroom count: 2 bedroom about $687,924, 3 bedroom about $774,964, 4 bedroom about $822,048, 5+ bedroom about $955,734. Source: Zillow Home Value Index, September 2026.</p>
       </details>
+      <details class="faq-item" data-crash>
+        <summary>How much did Santa Fe Springs home prices drop in the last crash?</summary>
+        <p>The typical Santa Fe Springs home fell 43%, from $474,000 in January 2007 to $271,000 in May 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in March 2018. That is when most cities around here got there too. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
+      </details>
       <details class="faq-item">
         <summary>How many public schools are in Santa Fe Springs?</summary>
         <p>6 public schools sit inside the Santa Fe Springs boundary: 4 elementary, 1 middle and 1 high. They belong to Little Lake City Elementary. School assignment depends on the home address, so confirm with the district.</p>
@@ -442,6 +446,7 @@
     <div class="f-col">
       <h4>Resources</h4>
       <a href="/about">About Jesse</a>
+      <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>
       <a href="/insights/">Insights</a>
       <a href="/service-areas">Service Areas</a>
@@ -450,6 +455,7 @@
       <a href="/zoom">Book a Call</a>
     </div>
   </div>
+  <nav class="f-cities" aria-label="Cities"><span>Real estate agent in</span> <a href="/real-estate-agent-downey">Downey</a> <a href="/real-estate-agent-whittier">Whittier</a> <a href="/real-estate-agent-norwalk">Norwalk</a> <a href="/real-estate-agent-long-beach">Long Beach</a> <a href="/real-estate-agent-cerritos">Cerritos</a> <a href="/real-estate-agent-lakewood">Lakewood</a> <a href="/real-estate-agent-bellflower">Bellflower</a> <a href="/real-estate-agent-pico-rivera">Pico Rivera</a> <a href="/real-estate-agent-la-mirada">La Mirada</a> <a href="/real-estate-agent-la-habra">La Habra</a> <a href="/real-estate-agent-montebello">Montebello</a> <a href="/service-areas">All cities</a></nav>
   <div class="footer-bot">
     <p>© 2026 Jesse Oñate. All rights reserved. <span class="f-dre">DRE #02133131</span> <span class="f-eho" title="Equal Housing Opportunity">⚖ Equal Housing Opportunity</span> <span class="f-jtek">Built with <a href="https://jtek.app" target="_blank" rel="noopener" aria-label="Jtek"><picture><source srcset="/img/jtek-logo.webp" type="image/webp"><img src="/img/jtek-logo.png" alt="Jtek" width="13" height="13" loading="lazy"></picture></a></span></p>
   </div>
@@ -546,6 +552,14 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Enter your address on the home valuation form at jessetek.net/valuation. You get an automated estimate right away and a Comparative Market Analysis from Jesse within 24 hours, with no obligation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much did Santa Fe Springs home prices drop in the last crash?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The typical Santa Fe Springs home fell 43%, from $474,000 in January 2007 to $271,000 in May 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in March 2018. That is when most cities around here got there too. See every city side by side."
       }
     }
   ]

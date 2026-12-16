@@ -4,7 +4,7 @@ Why: a calculator is blank to Google and AI tools, because the numbers only exis
 This puts the common answers on the page as real text, with sources and FAQPage schema.
 Run from landing-page: python3 seo-engine/tools/build_calc_answers.py   (safe to run again, it replaces its own block)
 When the rate moves: change RATE and RATE_DAY, run it, done. Every payment below is computed, never typed."""
-import html, json, pathlib, re
+import html, json, os, pathlib, re
 PUB = pathlib.Path(__file__).resolve().parents[2] / 'public'
 RATE, RATE_DAY = 7.23, 'December 10, 2026'
 def pay(loan, rate=RATE): m = rate / 1200; return round(loan * m / (1 - (1 + m) ** -360))
@@ -15,12 +15,15 @@ CLV = ('Clever: California commission survey, August 2026', 'https://listwithcle
 ESC = ('Neighborhood Escrow: published fees', 'https://www.neighborhoodescrow.com/fees/')
 TIT = ('Grey Square: title insurance cost', 'https://www.greysq.com/blog/title-insurance-california-los-angeles')
 IRS = ('IRS Topic 701: sale of your home', 'https://www.irs.gov/taxtopics/tc701')
-ZIL = ('Zillow Home Value Index and Rent Index, September 2026', 'https://www.zillow.com/research/data/')
+ZIL = ('Zillow Home Value Index and Rent Index, October 2026', 'https://www.zillow.com/research/data/')
 AUD = ('LA County Auditor-Controller: property tax', 'https://auditor.lacounty.gov/faqs/')
 A = lambda u, t: f'<a href="{u}">{t}</a>'
 
 P = [600000, 750000, 900000, 1000000]
-CONDO = [('Downey', 543000, 2257), ('Norwalk', 556000, 2662), ('Whittier', 592000, 2402), ('La Mirada', 586000, 3191)]
+
+_Z = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'zillow-rent-condo.json')))['cities']      # October 2026
+CONDO = [(c, round(_Z[c]['condo']['now'] / 1000) * 1000, round(_Z[c]['rent']['now'])) for c in ('Downey', 'Norwalk', 'Whittier', 'La Mirada', 'La Habra', 'Long Beach', 'Montebello', 'Lakewood')]
+_V = {c: (v, r) for c, v, r in CONDO}
 PAGES = {
  'calculator': dict(
   h='What the payment looks like at today’s rate',
@@ -46,15 +49,15 @@ PAGES = {
   more=[('/insights/cost-to-sell-a-house-in-downey', 'Cost to sell in Downey, line by line'), ('/valuation', 'Get your home value'), ('/seller', 'How I sell homes'), ('/insights/buy-and-sell-at-the-same-time-socal', 'Sell and buy at the same time')], src=[CLV, ESC, TIT, LAV, IRS]),
  'rent-vs-buy': dict(
   h='Is it cheaper to rent or buy right now?',
-  lead=f'Month to month, renting is cheaper in most of my area right now. A typical Downey condo costs about {usd(pay(543000*.8))} a month in principal and interest with 20% down, and the typical rent is {usd(2257)}. Buying starts to win when you stay long enough for the loan balance to fall and the value to grow.',
+  lead=f'Month to month, renting is cheaper in most of my area right now. A typical Downey condo costs about {usd(pay(_V['Downey'][0]*.8))} a month in principal and interest with 20% down, and the typical rent is {usd(_V['Downey'][1])}. Buying starts to win when you stay long enough for the loan balance to fall and the value to grow.',
   table=(['City', 'Typical condo', 'Loan payment', 'Typical rent'], [[c, usd(v), usd(pay(v * .8)), usd(r)] for c, v, r in CONDO]),
   note=f'Payment is principal and interest with 20% down at {RATE}% (Freddie Mac, {RATE_DAY}). Tax, insurance and HOA dues are extra. Rent is for all rentals in the city, so it is a guide and not a perfect match.',
   faq=[
    ('How long should I stay for buying to make sense?', 'There is no single number. Set your own price, rent and years in the calculator above and it shows which side comes out ahead. As a rule I ask first-time buyers to plan on at least five to seven years, because buying and selling both cost money.'),
-   ('Which city near Downey is closest between renting and buying?', f'La Mirada, of the four I checked. The loan payment on a typical condo is about {usd(pay(586000*.8))} and the typical rent is {usd(3191)}. Taxes, insurance and HOA dues still go on top of the loan.'),
+   ('Which city near Downey is closest between renting and buying?', f'La Habra and Montebello. In La Habra the loan payment on a typical condo is about {usd(pay(_V["La Habra"][0]*.8))} and the typical rent is {usd(_V["La Habra"][1])}. Lakewood looks even closer, but many of its rentals are whole houses. Taxes, insurance and HOA dues still go on top of the loan.'),
    ('Should I wait for rates to drop?', 'Nobody knows where rates go next. If the payment works today and you plan to stay, you can refinance later if rates fall. If the payment does not work today, keep renting and save. I will tell you the same thing on a call.'),
    ('What does renting let me keep?', 'Your down payment and your freedom to move. The calculator counts what that money could earn if you invested it instead, which most rent vs buy tools leave out.')],
-  more=[('/first-time-buyer-downey', 'First home in Downey'), ('/first-time-buyer-norwalk', 'First home in Norwalk'), ('/calculator', 'Mortgage calculator')], src=[FM, ZIL]),
+  more=[('/insights/rent-vs-buy-by-city-los-angeles-orange-county', 'Rent next to own in 115 cities'), ('/insights/condo-vs-house-prices-los-angeles-orange-county', 'Condo and house prices by city'), ('/first-time-buyer-downey', 'First home in Downey'), ('/first-time-buyer-norwalk', 'First home in Norwalk'), ('/calculator', 'Mortgage calculator')], src=[FM, ZIL]),
 }
 CFPB = ('CFPB: what happens when a lender checks your credit', 'https://www.consumerfinance.gov/ask-cfpb/what-exactly-happens-when-a-mortgage-lender-checks-my-credit-en-2005/')
 NARB = ('NAR: guide to written buyer agreements', 'https://www.nar.realtor/the-facts/consumer-guide-to-written-buyer-agreements')

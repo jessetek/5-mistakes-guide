@@ -6,6 +6,7 @@ Numbers: seo-engine/data/redfin-city-stats.json. The rate comes from build_calc_
 refresh_rates.py updates every week (it runs this file too). Safe to run again at any time."""
 import json, re, statistics as st
 from build_calc_answers import PUB, RATE, RATE_DAY, pay, usd, block, FM
+from city_crash import answer as crash, zips as byzip
 D = json.load(open(PUB.parent / 'seo-engine/data/redfin-city-stats.json')); C = D['cities']; PERIOD = D['period']
 MID = round(st.median(v['median_days_on_market'] for v in C.values()))
 FHA_TOP = 1249125 / .965   # the highest price an FHA loan with 3.5% down can reach in LA and Orange County, 2026
@@ -44,10 +45,11 @@ for slug, v in C.items():
              (f'How do {n} home prices compare with other cities?', cmpq),
              (f'How long does it take to sell a home in {n}?', f'About {d} days to find a buyer, going by the median. {pace}. Then plan on 30 to 45 days of escrow if the buyer has a loan.'),
              (f'How much money do I need to buy in {n}?', cash),
+             *[x for x in (byzip(slug), crash(slug)) if x],
              *([fair(slug, n)] if slug in ZIPS else []),
              (f'What is my home in {n} worth?', 'Send me the address. I compare it by hand with homes that sold near you and send you a price range within 24 hours. An online estimate has not seen the inside of your home.')],
-        more=[(u, t) for u, t in ((f'/first-time-buyer-{slug}', f'First-time buyer guide'), (f'/sell-over-asking-{slug}', 'Selling guide'), (f'/real-estate-agent-{slug}', f'Working with me in {n}')) if (PUB / (u[1:] + '.html')).exists()] + [('/valuation', 'Get my home value'), ('/calculator', 'Mortgage calculator')],
-        src=[(f'Redfin: {n}', v['url'])] + [FM] + ([('California FAIR Plan policies by ZIP code', 'https://www.cfpnet.com/key-statistics-data/')] if slug in ZIPS else []))
+        more=[(u, t) for u, t in ((f'/first-time-buyer-{slug}', f'First-time buyer guide'), (f'/sell-over-asking-{slug}', 'Selling guide'), (f'/real-estate-agent-{slug}', f'Working with me in {n}')) if (PUB / (u[1:] + '.html')).exists()] + ([('/insights/downey-housing-market', 'Downey housing market')] if slug == 'downey' else []) + [('/valuation', 'Get my home value'), ('/calculator', 'Mortgage calculator')],
+        src=[(f'Redfin: {n}', v['url'])] + ([('Zillow home value index', 'https://www.zillow.com/research/data/')] if crash(slug) else []) + [FM] + ([('California FAIR Plan policies by ZIP code', 'https://www.cfpnet.com/key-statistics-data/')] if slug in ZIPS else []))
     b = block(page).replace('calc-answers:start (seo-engine/tools/build_calc_answers.py)', 'city-faq:start (seo-engine/tools/build_city_faq.py)').replace('calc-answers:end', 'city-faq:end')
     s = re.sub(r'<!-- city-faq:start.*?<!-- city-faq:end -->\n', '', s, flags=re.S)
     # the old hidden-only questions
