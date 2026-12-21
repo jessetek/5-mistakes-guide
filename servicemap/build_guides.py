@@ -287,7 +287,15 @@ def page(slug, i):
     if not r['value']: desc = f'Buying or selling a home in {name}, CA? See its official boundary, public schools and nearby cities, then get a real valuation from Jesse Oñate.'
     if len(desc) > 165: desc = f'{name}, CA home values by bedroom, a 10-year price chart, rent vs own, schools on the map and a live payment tool.'
     if len(desc) < 112: desc = desc[:-1] + ', your SoCal Realtor.'
-    title = f'{name} Real Estate Guide | Jesse Oñate Realtor'
+    # 2026-12-21 QC loop: people search "<city> ca housing market" (San Clemente sat at
+    # position 4.6 with 0 clicks under "Real Estate Guide"). Lead with the words they type,
+    # keep 60 characters or less, no name suffix (Google shows the site name on its own).
+    # Guides with no home values keep "Real Estate Guide": "Housing Market" would promise numbers.
+    if r['value']:
+        title = f'{name}, CA Housing Market: Real Estate Guide'
+        if len(title) > 60: title = f'{name}, CA Housing Market and Homes'
+    else:
+        title = f'{name}, CA Real Estate Guide'
 
     stats = []
     if r['value']:
