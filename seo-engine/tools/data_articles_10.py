@@ -67,7 +67,7 @@ body2 = f"""
 <p>The typical home in Downey is worth about {th(now)}. That's up {sg((now / yr - 1) * 100).strip('+')} from a year ago, or about {th(now - yr)}. The median home that sold went for {m(d['median_sale_price'])} and took {d['median_days_on_market']} days to find a buyer, in the {PER}.</p>
 <p>Those are two different numbers. The first is Zillow's estimate for a middle of the market home. The second is what real buyers paid, from Redfin. They're close right now, so you can trust the ballpark. Together they tell you most of what you need to know about the Downey housing market.</p>
 <h2>What have Downey home prices done month by month?</h2>
-<p>They dipped a little in the spring and have climbed every month since July. {name(ks[-1])} is the highest month on record in Zillow's file, which goes back to 2000.</p>
+<p>They dipped a little <a href="/insights/socal-spring-buying-season-may-2026">in the spring</a> and have climbed every month since July. {name(ks[-1])} is the highest month on record in Zillow's file, which goes back to 2000.</p>
 {T([['Month', 'Typical home', 'Change from the month before']] + [[name(x), m(M[x]), ('+' if M[x] >= M[ks[ks.index(x) - 1]] else '-') + m(abs(M[x] - M[ks[ks.index(x) - 1]]))] for x in reversed(last)])}
 <h2>Which part of Downey costs more?</h2>
 <p>Downey has three ZIP codes, and the gap between them is real money.</p>
