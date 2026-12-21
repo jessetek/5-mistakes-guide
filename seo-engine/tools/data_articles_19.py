@@ -91,7 +91,7 @@ out('cash-offer-vs-listing-your-house-los-angeles', title='Cash Offer vs Listing
 
 # 3. Solar
 out('selling-a-house-with-solar-panels-california', title='Selling a House With Solar Panels in California (2026)', h1='Selling a house with solar: <i>owned, leased or financed?</i>',
- description='Owned panels can help your price. Leased ones have to move to the buyer or be paid off. What each kind does to the sale, and the papers to ask for before you list.',
+ description='Owned panels can help your price. Leased ones have to move to the buyer or be paid off. What each kind does to the sale, and the papers to get before you list.',
  category='Selling', keyword='selling a house with solar panels california', lede='It depends on who owns the panels. Find that out before you list, because a lease can hold up a sale.',
  tldr=['Panels you own outright go with the house and can help your price.',
   'Leased panels add nothing to the appraised value. The buyer has to take over the contract, or you pay it off.',

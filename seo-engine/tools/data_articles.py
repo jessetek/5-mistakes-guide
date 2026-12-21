@@ -254,7 +254,7 @@ jump=lambda c:A[c]['b4']-A[c]['b3']
 row=lambda c,why:[link(c),k(A[c]['all']),why]
 out(dict(slug='best-socal-cities-to-buy-2026',published='2026-05-01',
  title='Best SoCal Cities to Buy a Home in 2026, by What You Need',h1='The best SoCal city to buy in <i>depends on what you need.</i>',
- description=f'The best LA and Orange County cities to buy in 2026, picked by need: lowest price, cheap fourth bedroom, near the beach, room to negotiate. Real prices for each.',
+ description=f'The best LA and Orange County cities to buy in 2026, picked by need: lowest price, cheap fourth bedroom, near the beach, room to negotiate. Real prices.',
  category='Buyer Education',keyword='best socal cities to buy',
  lede='Pick the thing that matters most to you. Each list below starts with a real price and a reason.',
  tldr=[f'Lowest price for a three bedroom: Compton ({k(A["Compton"]["b3"])}), Pomona ({k(A["Pomona"]["b3"])}) and Paramount ({k(A["Paramount"]["b3"])}).',
