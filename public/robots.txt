@@ -3,7 +3,7 @@ Allow: /
 Disallow: /api/
 Disallow: /img/og-generator.html
 
-# AI crawlers welcome — opted in 2026-06-11 for AI Overview / Perplexity / Copilot
+# AI crawlers welcome. Opted in 2026-06-11 for AI Overview / Perplexity / Copilot
 # visibility (a growing real-estate research surface). Reviewed periodically.
 
 Sitemap: https://jessetek.net/sitemap.xml

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>SoCal Real Estate Insights — Jesse Oñate</title>
+    <title>SoCal Real Estate Insights | Jesse Oñate</title>
     <link>https://jessetek.net/insights/</link>
     <description>Monthly market updates, buyer and seller deep-dives, and unfiltered takes on Southern California real estate from Downey-area realtor Jesse Oñate.</description>
     <language>en-us</language>
@@ -11,7 +11,7 @@
     <webMaster>jesse@jessetek.net (Jesse Oñate)</webMaster>
     <image>
       <url>https://jessetek.net/img/jesse-headshot.jpeg</url>
-      <title>SoCal Real Estate Insights — Jesse Oñate</title>
+      <title>SoCal Real Estate Insights | Jesse Oñate</title>
       <link>https://jessetek.net/insights/</link>
     </image>
 
@@ -136,7 +136,7 @@
     </item>
 
     <item>
-      <title>Which LA Cities Inspect Before You Sell a House?</title>
+      <title>Pre-Sale Inspections: LA County Cities That Want One</title>
       <link>https://jessetek.net/insights/city-inspection-before-selling-a-house-los-angeles-county</link>
       <guid isPermaLink="true">https://jessetek.net/insights/city-inspection-before-selling-a-house-los-angeles-county</guid>
       <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
@@ -306,13 +306,13 @@
     </item>
 
     <item>
-      <title>Property Tax When You Buy, Sell or Inherit a Home in LA County</title>
+      <title>LA County Property Tax When You Buy, Sell or Inherit a Home</title>
       <link>https://jessetek.net/insights/property-tax-when-you-buy-sell-or-inherit-los-angeles-county</link>
       <guid isPermaLink="true">https://jessetek.net/insights/property-tax-when-you-buy-sell-or-inherit-los-angeles-county</guid>
       <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Homeowner Education</category>
-      <description>How LA County property tax works when you buy, sell or inherit a home: the second bill new owners miss, moving your low tax base after 55, and the Prop 19 rules for family homes.</description>
+      <description>How LA County property tax works when you buy, sell or inherit a home: the extra bill new owners get, and how Prop 19 lets some people keep a low tax.</description>
     </item>
 
     <item>
@@ -322,7 +322,7 @@
       <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Buyer Education</category>
-      <description>Pico Rivera vs Montebello from a local realtor: a three bedroom costs about $53,000 more in Montebello. Compare prices, payments, schools, trains and how fast homes sell.</description>
+      <description>Pico Rivera vs Montebello from a local realtor: a three bedroom is about $53,000 more in Montebello. See prices, payments, schools and trains.</description>
     </item>
 
     <item>
@@ -456,93 +456,93 @@
     </item>
 
     <item>
-      <title>Best SoCal Cities to Buy a Home in 2026 — Real Realtor Picks</title>
+      <title>Best SoCal Cities to Buy a Home in 2026, by What You Need</title>
       <link>https://jessetek.net/insights/best-socal-cities-to-buy-2026</link>
       <guid isPermaLink="true">https://jessetek.net/insights/best-socal-cities-to-buy-2026</guid>
       <pubDate>Thu, 01 May 2026 18:00:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Buyer Education</category>
-      <description>42 SoCal cities ranked across 5 buyer profiles — value, schools, coastal lifestyle, master-planned, luxury. Honest take from a local realtor with current 2026 numbers.</description>
+      <description>The best LA and Orange County cities to buy in 2026, picked by need: lowest price, cheap fourth bedroom, near the beach, room to negotiate. Real prices for each.</description>
     </item>
 
     <item>
-      <title>Should I Refinance in 2026? A Plain-English Guide</title>
+      <title>Should You Refinance Your SoCal Home in 2026?</title>
       <link>https://jessetek.net/insights/socal-refinance-guide-2026</link>
       <guid isPermaLink="true">https://jessetek.net/insights/socal-refinance-guide-2026</guid>
       <pubDate>Thu, 15 Oct 2026 18:30:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Homeowner Education</category>
-      <description>Real-talk refi guide for SoCal homeowners who closed at 7%+ in 2023-2024. Break-even math, closing cost reality, and when waiting beats refinancing.</description>
+      <description>A realtor&#x27;s plain-English refinance guide for SoCal homeowners: how to find your break-even point, a worked example at today&#x27;s rates and when to skip it.</description>
     </item>
 
     <item>
-      <title>SoCal Mortgage Rate Watch — October 2026</title>
+      <title>SoCal Mortgage Rate Watch: October 2026 Recap</title>
       <link>https://jessetek.net/insights/socal-rate-watch-october-2026</link>
       <guid isPermaLink="true">https://jessetek.net/insights/socal-rate-watch-october-2026</guid>
       <pubDate>Thu, 01 Oct 2026 18:30:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Market Update</category>
-      <description>Post-Fed-cut October update. Year-low rates, fall closing window, and refi math for 2024 closers in Downey, Whittier, and the surrounding SoCal cities.</description>
+      <description>Freddie Mac&#x27;s weekly 30-year and 15-year rates for October 2026: a 7.40% peak, then two weeks of easing. What it means for your payment and your next move.</description>
     </item>
 
     <item>
-      <title>Down Payment Assistance in California — Programs SoCal Buyers Are Actually Using</title>
+      <title>First-Time Buyer and Down Payment Programs: LA and OC</title>
       <link>https://jessetek.net/insights/down-payment-assistance-california</link>
       <guid isPermaLink="true">https://jessetek.net/insights/down-payment-assistance-california</guid>
       <pubDate>Thu, 10 Sep 2026 18:30:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Buyer Education</category>
-      <description>CalHFA MyHome, ADDI, Forgivable Equity Builder, GSFA, and CDA — what's available, who qualifies, and how stacking can save SoCal first-time buyers $30K+ on a Pico Rivera or Whittier home.</description>
+      <description>Every first-time home buyer program I could confirm in LA and Orange County in December 2026: which are open, income limits, and help up to $161,000.</description>
     </item>
 
     <item>
-      <title>SoCal Mortgage Rate Watch — September 2026</title>
+      <title>SoCal Mortgage Rate Watch: September 2026 Recap</title>
       <link>https://jessetek.net/insights/socal-rate-watch-september-2026</link>
       <guid isPermaLink="true">https://jessetek.net/insights/socal-rate-watch-september-2026</guid>
       <pubDate>Thu, 03 Sep 2026 18:30:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Market Update</category>
-      <description>September 2026 SoCal mortgage rate update: Fed signaling, fall buying season setup, and how Downey-area buyers and sellers should play the next 90 days.</description>
+      <description>Freddie Mac&#x27;s weekly 30-year and 15-year rates for September 2026, what the climb from 6.71% to 7.03% did to a payment, and what buyers should do now.</description>
     </item>
 
     <item>
-      <title>How to Price Your SoCal Home — The First 14 Days Decide Everything</title>
+      <title>How to Price Your House to Sell in LA and Orange County</title>
       <link>https://jessetek.net/insights/seller-pricing-strategy-socal</link>
       <guid isPermaLink="true">https://jessetek.net/insights/seller-pricing-strategy-socal</guid>
       <pubDate>Thu, 06 Aug 2026 18:30:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Seller Education</category>
-      <description>The first 14 days of a SoCal listing decide its outcome. How to price your home to maximize buyer interest, avoid price drops, and net more at closing.</description>
+      <description>How to price a house to sell in LA and Orange County: what the first two weeks do to your sale price, how to read comps, and when to cut the price.</description>
     </item>
 
     <item>
-      <title>Pre-Approval vs Pre-Qualification — Why It Matters in SoCal</title>
+      <title>Pre-Approval vs Pre-Qualification for a Mortgage in SoCal</title>
       <link>https://jessetek.net/insights/buyer-deep-dive-pre-approval-vs-pre-qual</link>
       <guid isPermaLink="true">https://jessetek.net/insights/buyer-deep-dive-pre-approval-vs-pre-qual</guid>
       <pubDate>Thu, 09 Jul 2026 18:30:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Buyer Education</category>
-      <description>In SoCal's market, sellers don't take buyers seriously without a verified pre-approval. The real difference between pre-qual and pre-approval — and why it costs you offers.</description>
+      <description>Pre-approval vs pre-qualification: what each letter proves, which one sellers in LA and Orange County want to see, the papers you need and how long it lasts.</description>
     </item>
 
     <item>
-      <title>Mello-Roos Explained — What SoCal Homebuyers Need to Know</title>
+      <title>Mello-Roos Explained for SoCal Homebuyers</title>
       <link>https://jessetek.net/insights/mello-roos-explained-socal-buyers</link>
       <guid isPermaLink="true">https://jessetek.net/insights/mello-roos-explained-socal-buyers</guid>
       <pubDate>Wed, 30 Apr 2026 23:00:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Buyer Education</category>
-      <description>Mello-Roos can add $3,000-$8,000 a year to your SoCal property tax bill. A plain-English breakdown of what it is, where it hides, and how to spot it before you offer.</description>
+      <description>Mello-Roos is a special tax on top of your base property tax, and most mortgage calculators never show it. How to find it and read it before you offer.</description>
     </item>
 
     <item>
-      <title>SoCal Spring Buying Season — Why May 2026 Is Different</title>
+      <title>Why the May 2026 SoCal Spring Market Is Different</title>
       <link>https://jessetek.net/insights/socal-spring-buying-season-may-2026</link>
       <guid isPermaLink="true">https://jessetek.net/insights/socal-spring-buying-season-may-2026</guid>
       <pubDate>Wed, 30 Apr 2026 22:00:00 GMT</pubDate>
       <dc:creator>Jesse Oñate</dc:creator>
       <category>Market Update</category>
-      <description>Spring 2026 SoCal real estate is breaking the usual playbook. Lower rates, tight inventory, fewer showings — here's how Downey-area buyers and sellers should actually play it.</description>
+      <description>Spring 2026 in SoCal: what mortgage rates and local days on market really did, and how Downey-area buyers and sellers should play it.</description>
     </item>
 
   </channel>
