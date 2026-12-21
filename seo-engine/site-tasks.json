@@ -124,6 +124,12 @@
    "note": "Built by hand with the sitewide improvements; redirect repointed."
   },
   {
+   "id": "city-stats-november",
+   "title": "Move the city market stats to the 3 months ending November 2026",
+   "detail": "The seller and buyer city pages (and sellers.html, valuation.html, seller-checklist.html) quote Redfin medians and days on market for the three months ending October 2026. Update each number to the three months ending November 2026 from Redfin (city housing market pages or the Redfin Data Center city tracker). Edit seo-engine/data/city_copy.py and city_copy_extra.py, never the generated HTML, then run python3 seo-engine/tools/build_city_pages.py all, fix the hand-built pages by hand, and bump their sitemap lastmod. If a number cannot be read from a real source, keep the October number and its October wording. Never estimate. Added by the 2026-12-20 site QC.",
+   "status": "open"
+  },
+  {
    "id": "refresh-oldest",
    "title": "Refresh the oldest article",
    "detail": "Every run after the list above is done: refresh the article with the oldest dateModified. Update facts with sources, add a section or FAQ that answers a real question, bump dateModified, run touch.",
