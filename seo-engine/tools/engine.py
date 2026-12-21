@@ -103,7 +103,7 @@ def build(spec_path):
          'image': og, 'datePublished': pub_date, 'dateModified': mod_date, 'wordCount': words, 'keywords': spec['keyword'],
          'author': {'@type': 'Person', '@id': f'{SITE}/about#jesse', 'name': 'Jesse Onate', 'jobTitle': 'Realtor',
                     'identifier': 'DRE #02133131', 'url': f'{SITE}/about'},
-         'publisher': {'@type': 'Organization', 'name': 'Jesse Oñate Real Estate', 'logo': {'@type': 'ImageObject', 'url': f'{SITE}/img/jesse-headshot.jpeg'}},
+         'publisher': {'@type': 'Organization', 'name': 'Jesse Onate Real Estate', 'logo': {'@type': 'ImageObject', 'url': f'{SITE}/img/jesse-headshot.jpeg'}},
          'mainEntityOfPage': {'@type': 'WebPage', '@id': url}},
         {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': f'{SITE}/'},
@@ -121,6 +121,8 @@ def build(spec_path):
     schema_html = '\n'.join('<script type="application/ld+json">\n' + json.dumps(s, ensure_ascii=False, indent=1) + '\n</script>' for s in schema)
 
     rep = {
+        # Brand suffix only when the whole <title> fits in 60 characters; Google cuts longer ones (QC 2026-12-20).
+        'DOC_TITLE': esc(spec['title'] + (' | Jesse Oñate' if len(spec['title']) <= 46 else '')),
         'TITLE': esc(spec['title']), 'DESCRIPTION': esc(spec['description']), 'SLUG': slug,
         'OG_TITLE': esc(spec.get('og_title') or spec['title']), 'OG_IMAGE': og,
         'PUBLISHED_ISO': f'{pub_date}T09:00:00-08:00', 'MODIFIED_ISO': f'{mod_date}T09:00:00-08:00',

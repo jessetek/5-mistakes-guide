@@ -8,8 +8,9 @@ import html, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')); P = R + '/public/'
 sys.path.insert(0, R + '/seo-engine/data')
 from city_copy import BUY, SELL, SRC
+from city_copy_extra import PREP, HOMES   # city-only sections, 2026-12-20
 RF = json.load(open(R + '/seo-engine/data/redfin-city-stats.json')); RATE, RATE_WK = .0723, 'December 10, 2026'
-UPDATED, ISO = 'December 15, 2026', '2026-12-15'
+UPDATED, ISO = 'December 20, 2026', '2026-12-20'
 SHORT = {'Condo or townhome': 'Condo', '2 bedroom home': '2 bed', '3 bedroom home': '3 bed', 'Single-family house': 'House'}
 CITIES = list(SELL); OC = [c for c in BUY if c not in SELL]; esc = lambda s: html.escape(s, quote=False)
 NAME = lambda c: c.replace('-', ' ').title()
@@ -39,6 +40,16 @@ CASE = {
  'maria': ('/case-studies/maria-whittier-42k-over-zillow', 'Maria, Whittier', 'Zillow said $735,000 and three agents agreed. The four closest sales said otherwise. We listed at $799,000, got 7 offers, and closed at $841,000 in 8 days. One sale is not a promise. It does show what happens when the price comes from the right street.'),
  'aaron': ('/case-studies/aaron-la-mirada-bidding-war', 'Aaron, La Mirada', 'He had lost four homes in six months. The fifth had a slab leak that scared off five earlier offers. Aaron priced the repair in, offered $18,000 under the list price with an FHA loan at 3.5% down, and closed in 28 days.'),
  'carlos': ('/case-studies/carlos-pico-rivera-itin-loan', 'Carlos, Pico Rivera', 'Three lenders told him no because he files taxes with an ITIN. The right lender said yes. He put 15% down on a $635,000 home and closed in 28 days.')}
+CASE_CITY = {'garcia': 'downey', 'maria': 'whittier', 'aaron': 'la-mirada', 'carlos': 'pico-rivera'}
+CASE_SHORT = {'garcia': 'The Garcias sold in Downey for $32,000 over asking in 14 days.', 'maria': 'Maria sold in Whittier for $841,000, well past the Zillow estimate.',
+              'aaron': 'Aaron won a La Mirada home on his fifth try, with an FHA loan.', 'carlos': 'Carlos bought in Pico Rivera with an ITIN loan.'}
+def case_html(key, c, title):
+    cu, cn, ct = CASE[key]
+    if CASE_CITY[key] == c: return f'<h2>{title}</h2>\n<p><strong>{cn}.</strong> {ct} {a(cu, "Read how it went")}.</p>'
+    return f'<p class="post-case">Nearby: {CASE_SHORT[key]} {a(cu, "Read the story")}.</p>'
+def section(h, items): return f'<h2>{esc(h)}</h2>\n' + ''.join(f'<p><strong>{esc(x)}</strong> {esc(y)}</p>' for x, y in items)
+ASSESSOR = ('https://portal.assessor.lacounty.gov/', 'LA County Assessor: 2026 roll, houses, condos, year built, lots and ADUs')
+AUDITOR = ('https://auditor.lacounty.gov/faqs/', 'LA County Auditor-Controller: tax rates by area, 2026-27')
 def row(*c, tag='td'): return '<tr>' + ''.join(f'<{tag}>{x}</{tag}>' for x in c) + '</tr>'
 def a(u, t): return f'<a href="{u}">{t}</a>'
 def sell(c):
@@ -50,7 +61,7 @@ def sell(c):
     if s.get('cut'): r.append(row('Had a price cut', s['cut']))
     if s.get('ratio'): r.append(row('Sale price vs asking, average', s['ratio']))
     r += [row('Typical house', k(house)), row('Typical condo or townhome', k(condo))]
-    cu, cn, ct = CASE[d['case']]; faq = list(d['faq'])
+    faq = list(d['faq'])
     if s.get('over'):
         faq.insert(0, (f'How many {n} homes sell over asking?', f"{s['over']} in {s['when']}, " + (f"with {s['under']} under asking (Zillow)." if s.get('under') else f"while {s['cut']} had a price cut (Redfin).") + ' The rest sold at the asking price or close to it. The share moves with the season, so check the last 30 days before you list.'))
     faq.append((f'How much does it cost to sell a house in {n}?', f"About {money(round(lo, -2))} to {money(round(hi, -2))} on a {k(m)} sale if you pay both agents at the California average. That covers commission, your side of escrow, the owner's title policy and the county transfer tax. Repairs and your mortgage payoff are separate."))
@@ -62,15 +73,13 @@ def sell(c):
 {''.join(f'<p><strong>{esc(x)}</strong> {esc(y)}</p>' for x, y in d['areas'])}
 <h2>What trips up {n} sellers</h2>
 <ul>{''.join(f'<li><strong>{esc(x)}</strong> {esc(y)}</li>' for x, y in d['trip'])}</ul>
+{section(*PREP[c])}
 <h2>What selling costs on a {k(m)} home</h2>
 <table>{row('Cost', 'Amount', tag='th')}{row('Both agents, 5.08%', money(com))}{row('Escrow, your side', money(es))}{row('Title policy', f'{money(tlo)} to {money(thi)}')}{row('County transfer tax', money(tx))}{row('<strong>Total</strong>', f'<strong>{money(lo)} to {money(hi)}</strong>')}</table>
-<p>Commission is negotiable, and paying the buyer's agent is your choice. {n} has no city transfer tax of its own. Put in your price and payoff with my {a('/seller-net', 'net proceeds calculator')} to see what you keep.</p>
-<h2>How I would sell yours</h2>
-<ol><li><strong>Price it from the closest sales.</strong> I build the {a('/valuation', 'home value report')} by hand, newest and nearest first.</li><li><strong>Fix what buyers see.</strong> Paint, floors, lights, yard. Nothing that will not come back to you.</li><li><strong>One weekend, one deadline.</strong> Everyone sees it, then every offer is due together.</li><li><strong>Compare what you keep.</strong> Price, credits, loan type and how likely it is to close.</li></ol>
-<h2>A real sale nearby</h2>
-<p><strong>{cn}.</strong> {ct} {a(cu, 'Read how it went')}.</p>'''
+<p>{n} adds no city transfer tax. Your own numbers: the {a('/seller-net', 'net proceeds calculator')}.</p>
+{case_html(d['case'], c, 'A real ' + n + ' sale')}'''
     more = d['more'] + [('/about', 'About Jesse'), ('/insights/property-tax-when-you-buy-sell-or-inherit-los-angeles-county', 'Property tax when you sell')]
-    src = ([(s['url'], s['src'])] if s.get('url') else []) + ([(url, f'Redfin: {n} housing market, {RF["period"]}')] if s.get('url') != url else []) + [(f'https://www.zillow.com/research/data/', 'Zillow Research: home value index, September 2026'), CLEVER, LAV, ESC, TIT]
+    src = ([(s['url'], s['src'])] if s.get('url') else []) + ([(url, f'Redfin: {n} housing market, {RF["period"]}')] if s.get('url') != url else []) + [(f'https://www.zillow.com/research/data/', 'Zillow Research: home value index, September 2026'), ASSESSOR, AUDITOR, CLEVER, LAV, ESC, TIT]
     over = s.get('over')
     title = f'Sell Your {n} Home Over Asking: Real 2026 Numbers'
     desc = (f"{over} of {n} homes sold over asking in {s['when'].replace('the three months ending ', 'late ').replace('late November', 'fall')}. " if over else f'Do {n} homes sell over asking? The honest 2026 answer. ') + f'See the median price, days on market, what selling costs and what to fix first.'
@@ -80,25 +89,22 @@ def buy(c):
     def pay(p): L = p * .965; i = RATE / 12; return L * i / (1 - (1 + i) ** -360)
     lines = sorted([('Condo or townhome', condo), ('2 bedroom home', beds.get(2)), ('3 bedroom home', beds.get(3)), ('Single-family house', house)], key=lambda x: x[1])
     t = row('Home', 'Value', '3.5% down', 'Monthly', tag='th') + ''.join(row(SHORT[x], k(v) if v < 1e6 else f'${v/1e6:.2f}M', money(v * .035), money(round(pay(v) + v * .012 / 12, -1))) for x, v in lines)
-    cu, cn, ct = CASE['carlos' if c in ('pico-rivera', 'montebello', 'santa-ana') else 'aaron']; low = lines[0]
+    ck = 'carlos' if c in ('pico-rivera', 'montebello', 'santa-ana') else 'aaron'; low = lines[0]
     faq = list(d['faq']) + [(f'How much money do I need to buy my first home in {n}?', f"At 3.5% down, about {money(round(low[1] * .035, -2))} on a typical {low[0].lower()} at {k(low[1])}. Closing costs come on top, so ask your lender for a written estimate early. A state loan can cover some or all of the down payment if you qualify.")]
     body = f'''<h2>What a first home costs in {n}</h2>
 <table>{t}</table>
-<p>Values are the Zillow index for September 2026. Condo includes townhomes. The monthly number is a 30 year loan at 7.23%, the Freddie Mac average for the week of {RATE_WK}, plus property tax at about 1.2% a year. Homeowners insurance, mortgage insurance and HOA dues are extra. The typical asking rent here is {money(rent)} a month. Try your own numbers in the {a('/calculator', 'mortgage calculator')}.</p>
+<p>Zillow values, September 2026. Monthly is a 30 year loan at {RATE*100:.2f}% (Freddie Mac, week of {RATE_WK}) plus about 1.2% property tax; insurance and HOA are extra. Typical rent in {n}: {money(rent)} a month. Your own numbers: the {a('/calculator', 'mortgage calculator')}.</p>
 <h2>Where to start looking in {n}</h2>
 {''.join(f'<p><strong>{esc(x)}</strong> {esc(y)}</p>' for x, y in d['where'])}
+{section(*HOMES[c])}
 <h2>Down payment help that works in {n}</h2>
 <p><strong>From the city or county.</strong> {esc(d['city_help'])}</p>
-<ul><li><strong>CalHFA MyHome.</strong> A state loan for 3% to 3.5% of the price with no monthly payment. You pay it back when you sell, refinance or pay off the home. Income limits apply.</li><li><strong>GSFA Platinum.</strong> Up to 5.5% of the loan amount toward your down payment or closing costs. Repeat buyers can use it too. The second loan usually has its own monthly payment.</li><li><strong>Mortgage Credit Certificate.</strong> {'An Orange County tax credit on part of your mortgage interest each year, while funds last. Income and price caps apply.' if c in OC else 'A tax credit on part of your mortgage interest each year. LA County has offered one, but its page was offline when I checked in December 2026. Ask a lender if it has funds before you count on it.'}</li><li><strong>Closed for now: Dream For All.</strong> The 2026 sign-up ended March 16. No 2027 round was announced when I checked.</li></ul>
-<p>Programs open and close all year. Pick a lender who does these loans every month, and ask which ones are funded this week.</p>
+<p><strong>From the state.</strong> CalHFA MyHome and GSFA Platinum work in {n} too{', and Orange County has a Mortgage Credit Certificate' if c in OC else ''}. Programs open and close all year, so the {a('/insights/down-payment-assistance-california', 'full list with what is funded now')} is the place to check.</p>
 <h2>One thing to know before you shop here</h2>
 <p>{esc(d['tip'])}</p>
-<h2>Your first four steps</h2>
-<ol><li><strong>Get the real number.</strong> A full approval, not a guess. Here is {a('/pre-approval', 'how it works and what papers you need')}.</li><li><strong>Set your monthly limit.</strong> Yours, not the bank's. They are rarely the same.</li><li><strong>See three homes in two areas.</strong> You will know more after one Saturday than after a month of scrolling.</li><li><strong>Write one clean offer.</strong> I call the listing agent first to learn what the seller needs.</li></ol>
-<h2>A real first purchase</h2>
-<p><strong>{cn}.</strong> {ct} {a(cu, 'Read how it went')}.</p>'''
+{case_html(ck, c, 'A real first purchase in ' + n)}'''
     more = [(f'/neighborhoods/{c}', f'{n} city guide: prices, schools and parks'), ] + ([('/#service-map', 'See every city on the map')] if c not in OC else [(f'/first-time-buyer-{o}', f'First-time buyer help in {NAME(o)}') for o in OC if o != c]) + VS.get(c, []) + [('/insights/income-needed-to-buy-a-house-los-angeles-orange-county', f'Income needed to buy in {n}'), ('/insights/down-payment-assistance-california', 'All down payment programs, open and closed'), ('/rates', 'This week\'s mortgage rates')]
-    src = [(d['city_url'], d['city_src']), ('https://www.calhfa.ca.gov/homebuyer/programs/myhome.htm', 'CalHFA: MyHome assistance'), ('https://calhfa.ca.gov/dream/', 'CalHFA: Dream For All'), ('https://www.gsfahome.org/programs/dpa/platinum.shtml', 'Golden State Finance Authority: Platinum program'), *([('https://www.ocgov.com/residents/mortgage-credit-certificate-program', 'County of Orange: Mortgage Credit Certificate')] if c in OC else []), FRED, ('https://www.zillow.com/research/data/', 'Zillow Research: home value and rent index, September 2026'), (url, f'Redfin: {n} housing market')]
+    src = ([ASSESSOR, AUDITOR] if c not in OC else []) + [(d['city_url'], d['city_src']), ('https://www.calhfa.ca.gov/homebuyer/programs/myhome.htm', 'CalHFA: MyHome assistance'), ('https://calhfa.ca.gov/dream/', 'CalHFA: Dream For All'), ('https://www.gsfahome.org/programs/dpa/platinum.shtml', 'Golden State Finance Authority: Platinum program'), *([('https://www.ocgov.com/residents/mortgage-credit-certificate-program', 'County of Orange: Mortgage Credit Certificate')] if c in OC else []), FRED, ('https://www.zillow.com/research/data/', 'Zillow Research: home value and rent index, September 2026'), (url, f'Redfin: {n} housing market')]
     return dict(h1=f'Buying your first home in {n}.', sub=f'What it costs, where to start looking, and which help is open today.', title=f'First-Time Home Buyer in {n}, CA: 2026 Guide', desc=f'First home in {n}, CA? See what a condo, 2 bedroom and house cost, the monthly payment at 3.5% down, and which down payment programs are open now.', answer=d['answer'], body=body, faq=faq, more=more, src=src, b1=('/zoom', 'Book my 15-min call'), b2=('/insights/income-needed-to-buy-a-house-los-angeles-orange-county', 'What income do I need? →'), crumb=f'First-time buyer in {n}')
 def write(kind, c):
     d = (sell if kind == 'sell' else buy)(c); slug = ('sell-over-asking-' if kind == 'sell' else 'first-time-buyer-') + c; f = P + slug + '.html'; n = NAME(c); h = open(f).read(); U = 'https://jessetek.net/' + slug

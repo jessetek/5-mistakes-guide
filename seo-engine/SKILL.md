@@ -71,7 +71,7 @@ Rules for the article:
 - `cta`: match the intent. Buyers go to `/zoom` ("Book my 15-min call"), sellers to `/valuation`
   ("Get my home value"), and people who are curious to `/move` ("Take the Move Up Quiz").
 - `h1` may italicize the key phrase with `<i>`, like the rest of the site. Keep it under 60 characters.
-- `title` 45 to 65 characters, with the keyword and the city. `description` 140 to 160 characters, written for a human.
+- `title` 40 to 60 characters, with the keyword and the city. The engine adds " | Jesse Oñate" only when the result still fits in 60 (Google cuts longer titles). `description` 140 to 160 characters, written for a human.
 - Follow POSITIONING.md: Jesse's first-person voice, local detail, an honest recommendation, no bilingual, no dashes.
 
 ## Step 4: Build, wire, QC
