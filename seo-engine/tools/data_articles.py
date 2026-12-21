@@ -111,7 +111,7 @@ out(dict(slug='income-needed-to-buy-a-house-los-angeles-orange-county',
   dict(q='What house can I afford on $150,000 a year?',a=f'About {th(price(150000,.36))} to {th(price(150000,.45))} with 20% down at {RATE}%, if you have no car loan or other debt.'),
   dict(q='Do lenders use income before or after taxes?',a='Before taxes. That is why a payment that fits the lender\'s rule can still feel heavy. Check it against what lands in your bank account.')],
  cta=dict(h='Want me to run yours?',p='Tell me your income, your debts and the city. I will tell you honestly if it is time to shop or time to save.',href='/zoom',label='Book my 15-min call'),
- sources=[ZS,FM,dict(label='Fannie Mae Selling Guide: debt to income ratios',url='https://selling-guide.fanniemae.com/sel/b3-6-02/debt-income-ratios'),dict(label='HUD Handbook 4000.1: FHA ratios',url='https://www.hud.gov/sites/dfiles/OCHCO/documents/40001-hsgh-update16-5.pdf'),dict(label='HUD Mortgagee Letter 2023-05: FHA mortgage insurance',url='https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf')]))
+ sources=[ZS,FM,dict(label='Fannie Mae Selling Guide: debt to income ratios',url='https://selling-guide.fanniemae.com/sel/b3-6-02/debt-income-ratios'),dict(label='HUD Handbook 4000.1: FHA ratios',url='https://www.hud.gov/hudclips/handbooks/housing'),dict(label='HUD Mortgagee Letter 2023-05: FHA mortgage insurance',url='https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf')]))
 
 # 3 and 4. City against city -----------------------------------------------------------
 pi=lambda p:p*.8*F
