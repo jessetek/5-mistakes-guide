@@ -29,6 +29,10 @@
    "a": "Downey follows LA County: a 1% base rate under Proposition 13 plus voter approved debt that varies by address and changes each year. Some tracts carry special assessments, so always check the disclosures for a specific home."
   },
   {
+   "q": "What is the sales tax rate in Downey?",
+   "a": "11% as of October 1, 2026, according to the California Department of Tax and Fee Administration. That total stacks the statewide rate with LA County and city district taxes. Whittier, Norwalk and Bellflower are also 11%, and Pico Rivera is 11.25%. In California, groceries for home and prescription medicine are not taxed."
+  },
+  {
    "q": "What is the nicest area of Downey?",
    "a": "Northeast Downey in the 90240 ZIP has the largest lots and many of the most remodeled homes. Central Downey near the Old River School area has some of the prettiest tree lined streets. The best area for you depends on budget and which school you want."
   },
@@ -44,6 +48,10 @@
   "label": "Book my 15-min call"
  },
  "sources": [
+  {
+   "label": "California Department of Tax and Fee Administration: city and county sales tax rates (effective October 1, 2026)",
+   "url": "https://www.cdtfa.ca.gov/taxes-and-fees/rates.aspx"
+  },
   {
    "label": "LA County Auditor-Controller: property tax FAQs (1% plus voter approved debt)",
    "url": "https://auditor.lacounty.gov/faqs/"
