@@ -19,7 +19,7 @@ body = f"""
 <h2>How do you figure out a buyout?</h2>
 <p>You need two numbers: what it would sell for today, and what you owe. Here's a typical <a href="/neighborhoods/downey">Downey</a> home, with a loan I made up:</p>
 {T([['', 'Amount'], ['What it would sell for', d(V)], ['What’s left on the loan', d(L)], ['Equity', d(eq)], ['Half of the equity', d(half)], ['New loan to keep the house', d(new)]])}
-<p>The person who stays needs a new loan that pays off the old one and pays the other person. That's where it gets hard. If the old loan was at 3%, the payment was about {d(round(pay(L, 3), -1))} a month before taxes and insurance. The new one, at today's average of 7.23%, is about {d(round(pay(new, 7.23), -1))}. And now it has to work on one income.</p>
+<p>The person who stays needs a new loan that pays off the old one and pays the other person. That's where it gets hard. If the old loan was at 3%, the payment was about {d(round(pay(L, 3), -1))} a month before taxes and insurance. The new one, at 7.23% (the average the week of December 10, 2026), is about {d(round(pay(new, 7.23), -1))}. And now it has to work on one income.</p>
 <p>So before you fight for the house, have a lender run your income alone. I've got a page on <a href="/insights/income-needed-to-buy-a-house-los-angeles-orange-county">the income it takes in each city</a> that gives you a quick idea.</p>
 <h2>What would you each get if you sell?</h2>
 <p>Take the same house. It sells for {d(V)}, you pay off {d(L)}, and it costs about 5.7% to sell, or {d(cost)}. That leaves {d(net)}, so about {d(net / 2)} each. You can put your own numbers in my <a href="/seller-net">net sheet</a>.</p>

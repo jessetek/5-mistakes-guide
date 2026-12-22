@@ -81,7 +81,9 @@ def build(spec_path):
     out = PUB / 'insights' / f'{slug}.html'
     words = len(strip_tags(spec['body_html']).split())
     read_min = max(4, round(words / 230))
-    pub_date = spec.get('published') or TODAY.isoformat()
+    # A rebuild keeps the first publish date. Without this every refresh reset datePublished to today (found 2026-12-22).
+    old = re.search(r'"datePublished": "(\d{4}-\d\d-\d\d)', out.read_text(encoding='utf-8')) if out.exists() else None
+    pub_date = spec.get('published') or (old and old.group(1)) or TODAY.isoformat()
     mod_date = TODAY.isoformat()
     month = dt.date.fromisoformat(pub_date).strftime('%B %Y')
     mod_human = dt.date.fromisoformat(mod_date).strftime('%B %-d, %Y')
