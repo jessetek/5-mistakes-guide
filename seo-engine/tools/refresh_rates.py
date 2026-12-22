@@ -22,7 +22,8 @@ def sub(f,pairs):
     if s!=o: p.write_text(s); print('updated',f)
 for f in ('sellers','buyer','seller','home','valuation','checklist'): sub(f+'.html',[(r'(id="lrcNum">)[\d.]+%',rf'\g<1>{rate:.2f}%')])
 sub('rates.html',[(r'(id="rcNum">)[\d.]+%',rf'\g<1>{rate:.2f}%'),(r'(id="rcDelta">)[^<]*',rf'\g<1>{arrow} {abs(d):.2f} vs last week'),(r'(id="rcTipV">)[\d.]+%',rf'\g<1>{rate:.2f}%'),
-  (r'(id="labR1">)[\d.]+%',rf'\g<1>{rate:.2f}%'),(r'(window\.__liveRate \|\| )[\d.]+',rf'\g<1>{rate:.2f}')])
+  (r'(id="labR1">)[\d.]+%',rf'\g<1>{rate:.2f}%'),(r'(window\.__liveRate \|\| )[\d.]+',rf'\g<1>{rate:.2f}'),
+  (r'(class="rv2-t30v">)[\d.]+%',rf'\g<1>{rate:.2f}%'),(r'class="\w+ rv2-t30d">[^<]*',f'class="{"up" if d>0 else "dn" if d<0 else "fl"} rv2-t30d">{arrow} {abs(d):.2f}')])
 sub('calculator.html',[(r'(id="cRateVal">)[\d.]+%',rf'\g<1>{snap:.2f}%'),(r'(id="cRate"[^>]*value=")[\d.]+',rf'\g<1>{snap:.2f}'),(r'(id="cMonthly">)\$[\d,]+',rf'\g<1>${round(pmt(520000,snap)):,}')])
 sub('rent-vs-buy.html',[(r'(id="rbRateVal">)[\d.]+%',rf'\g<1>{snap:.2f}%'),(r'(id="rbRate"[^>]*value=")[\d.]+',rf'\g<1>{snap:.2f}')])
 say=("Translation: rates dropped a hair this week. If you're 60 to 90 days from buying, this is the kind of dip worth watching. Reply if you want to chat." if d<0 else
