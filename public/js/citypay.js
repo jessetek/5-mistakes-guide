@@ -4,7 +4,7 @@
    stated estimate, listed under the result.
 */
 (function () {
-  var FALLBACK_RATE = 7.23;   // used only if /api/rates cannot be reached
+  var FALLBACK_RATE = 7.15;   // used only if /api/rates cannot be reached
   var TAX = 0.012;            // property tax, about 1.2% of price per year
   var INS = 0.0022;           // home insurance, about 0.22% of price per year
   var PMI = 0.005;            // mortgage insurance, about 0.5% of the loan per year under 20% down

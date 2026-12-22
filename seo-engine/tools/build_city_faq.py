@@ -26,6 +26,7 @@ def join(x): return x[0] if len(x) == 1 else ', '.join(x[:-1]) + ' and ' + x[-1]
 for slug, v in C.items():
     f = PUB / f'neighborhoods/{slug}.html'; s = f.read_text(); n = name(slug); p = v['median_sale_price']; d = v['median_days_on_market']
     rel = s[s.index('<section class="related-cities"'):]
+    rel = rel[:rel.index('</section>')]   # stop here: the footer city links (added 12-16) are not nearby cities
     near = [x for x in dict.fromkeys(re.findall(r'href="/neighborhoods/([a-z-]+)"', rel)) if x in C and x != slug][:5]
     less = [x for x in near if C[x]['median_sale_price'] < p]; more = [x for x in near if C[x]['median_sale_price'] > p]
     sh = lambda xs: join([f"{name(x)} ({k1(C[x]['median_sale_price'])})" for x in sorted(xs, key=lambda x: C[x]['median_sale_price'])])

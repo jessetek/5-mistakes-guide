@@ -6,7 +6,7 @@ Run from landing-page: python3 seo-engine/tools/build_calc_answers.py   (safe to
 When the rate moves: change RATE and RATE_DAY, run it, done. Every payment below is computed, never typed."""
 import html, json, os, pathlib, re
 PUB = pathlib.Path(__file__).resolve().parents[2] / 'public'
-RATE, RATE_DAY = 7.23, 'December 10, 2026'
+RATE, RATE_DAY = 7.15, 'December 17, 2026'
 def pay(loan, rate=RATE): m = rate / 1200; return round(loan * m / (1 - (1 + m) ** -360))
 def usd(n): return f'${n:,.0f}'
 FM = ('Freddie Mac weekly mortgage survey', 'https://www.freddiemac.com/pmms')
