@@ -39,7 +39,7 @@ body = f"""
 <p>For most of the list, about 11 years. {b1718} of the {N} cities got back to their old high in 2017 or 2018. {len(late)} of them had to wait until 2020 or 2021, and Downey is one of those: {', '.join(late[:-1])} and {late[-1]}.</p>
 <p>If you bought near the top and kept the house, the value came back. If you had to sell in 2011 or 2012, it hadn't yet. That's why I care more about how long you plan to stay than about picking the perfect month.</p>
 <h2>What did homes do in the last 10 years?</h2>
-<p>The middle city is up {m10}% since October 2016. {best10[0]} grew the most. {best10[-1]} grew the least, {pc(full[best10[-1]]['now'], full[best10[-1]]['y10'])}%. Over the past year things are much calmer, and {down1} of the {N} are a little lower than last October.</p>
+<p>The middle city is up {m10}% since November 2016. {best10[0]} grew the most. {best10[-1]} grew the least, {pc(full[best10[-1]]['now'], full[best10[-1]]['y10'])}%. Over the past year things are much calmer, and {down1} of the {N} are a little lower than last November.</p>
 <p>These are typical values, before any remodel or extra room. Your own home can be well above or below the line for your city. And none of this tells you what prices do next.</p>
 <h2>Every LA County city</h2>
 <p>"Fell" is the drop from the top before the crash to the lowest month. "Back in" is the year the typical home was worth that much again. The spreadsheet has the exact month.</p>
@@ -47,9 +47,9 @@ body = f"""
 <h2>Every Orange County city</h2>
 {big('Orange County')}
 <h2>Can I use this data?</h2>
-<p>Yes. <a href="{CSV}" download>Download the whole table as a spreadsheet</a>. It has the exact dollars plus October 2021 and October 2025. If you write about it, please credit Zillow for the values and link to this page for the table. {', '.join(miss[:-1])} and {miss[-1]} aren't here because their numbers don't go back far enough.</p>
+<p>Yes. <a href="{CSV}" download>Download the whole table as a spreadsheet</a>. It has the exact dollars plus November 2021 and November 2025. If you write about it, please credit Zillow for the values and link to this page for the table. {', '.join(miss[:-1])} and {miss[-1]} aren't here because their numbers don't go back far enough.</p>
 """
-dz = dict(label='Zillow Research: home value index by city, through October 2026', url='https://www.zillow.com/research/data/')
+dz = dict(label='Zillow Research: home value index by city, through November 2026', url='https://www.zillow.com/research/data/')
 desc = f"How far home prices fell after 2006 in {N} LA and Orange County cities, when each one came back, and what homes are worth now."
 spec = dict(slug=SLUG, published='2026-12-15', title='Home Prices Since 2006: LA and Orange County, City by City', h1='What every city lost in the crash, <i>and when it came back.</i>',
  description=desc, category='Market', keyword='home prices history los angeles orange county by city', city='downey',
@@ -59,9 +59,9 @@ spec = dict(slug=SLUG, published='2026-12-15', title='Home Prices Since 2006: LA
   dict(q='How much did home prices drop in Downey in the 2008 crash?', a=f"About {fell(D)}%. The typical Downey home went from {k(D['pk'][1])} in {ML(D['pk'][0])} to {k(D['lo'][1])} in {ML(D['lo'][0])}, using Zillow's home value index."),
   dict(q='When did Los Angeles area home prices recover from the crash?', a=f"Most cities got back to their old high in 2017 or 2018. That was true for {b1718} of the {N} LA and Orange County cities in this table. Downey, Palmdale and Lancaster took until 2020."),
   dict(q='Which cities around LA held up best in the crash?', a=f"{worst[-1]}, {worst[-2]} and {worst[-3]} had the smallest drops, between {fell(full[worst[-1]])}% and {fell(full[worst[-3]])}%."),
-  dict(q='How much has my home gone up in 10 years?', a=f"In the middle city here, about {m10}% since October 2016. In Downey it's {pc(D['now'], D['y10'])}%, from {k(D['y10'])} to {k(D['now'])}. Your own number depends on your house, so get it checked before you plan around it.")],
+  dict(q='How much has my home gone up in 10 years?', a=f"In the middle city here, about {m10}% since November 2016. In Downey it's {pc(D['now'], D['y10'])}%, from {k(D['y10'])} to {k(D['now'])}. Your own number depends on your house, so get it checked before you plan around it.")],
  cta=dict(h='What did your home do?', p='Send me the address. I will look at what sold near you and tell you what yours is worth today.', href='/valuation', label='Get a home value report'),
  sources=[dz],
  related=[dict(href='/insights/home-prices-by-city-southeast-la-orange-county', title='Home prices by city, with 3 and 4 bedrooms'), dict(href='/neighborhoods/downey', title='Downey home values and guide')],
- schema_extra=[{'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Typical home values since 2006 for LA and Orange County cities', 'description': desc + ' Values are Zillow Home Value Index, all homes, middle tier.', 'url': f'https://jessetek.net/insights/{SLUG}', 'temporalCoverage': '2004-01/2026-10', 'spatialCoverage': 'Los Angeles County and Orange County, California', 'isBasedOn': 'https://www.zillow.com/research/data/', 'isAccessibleForFree': True, 'creator': {'@type': 'Person', '@id': 'https://jessetek.net/about#jesse', 'name': 'Jesse Onate'}, 'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': 'https://jessetek.net' + CSV}]}])
+ schema_extra=[{'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Typical home values since 2006 for LA and Orange County cities', 'description': desc + ' Values are Zillow Home Value Index, all homes, middle tier.', 'url': f'https://jessetek.net/insights/{SLUG}', 'temporalCoverage': '2004-01/2026-11', 'spatialCoverage': 'Los Angeles County and Orange County, California', 'isBasedOn': 'https://www.zillow.com/research/data/', 'isAccessibleForFree': True, 'creator': {'@type': 'Person', '@id': 'https://jessetek.net/about#jesse', 'name': 'Jesse Onate'}, 'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': 'https://jessetek.net' + CSV}]}])
 json.dump(spec, open(R + f'/drafts/{SLUG}.json', 'w'), ensure_ascii=False, indent=1); print(N, la, oc, 'fell', mfell, 'm10', m10, 'late', late, 'yrs', yrs(D), 'best', best10[0], 'down', down1)

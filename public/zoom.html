@@ -55,10 +55,10 @@
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=39">
+<link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css?v=1">
+<link rel="stylesheet" href="/css/kb.css?v=40">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#D1EEF9;--th2:#9ED4EF">
@@ -168,7 +168,7 @@
       <div class="zoom-step">
         <div class="zoom-step-num">1</div>
         <div>
-          <h4>You tell me where you're at</h4>
+          <h4 aria-level="3">You tell me where you're at</h4>
           <p>Buying? Selling? Just thinking about it? We start with what's real for you right now, your timeline, your budget, your goals.</p>
         </div>
       </div>
@@ -176,7 +176,7 @@
       <div class="zoom-step">
         <div class="zoom-step-num">2</div>
         <div>
-          <h4>I tell you what's realistic</h4>
+          <h4 aria-level="3">I tell you what's realistic</h4>
           <p>I'll be straight with you about what's possible in your price range and timeline. Even when it's not what you want to hear.</p>
         </div>
       </div>
@@ -184,7 +184,7 @@
       <div class="zoom-step">
         <div class="zoom-step-num">3</div>
         <div>
-          <h4>We figure out the next step together</h4>
+          <h4 aria-level="3">We figure out the next step together</h4>
           <p>Maybe it's getting pre-approved. Maybe it's a home valuation. Maybe it's "let's wait 6 months." Whatever it is, you'll leave the call knowing your next move.</p>
         </div>
       </div>
@@ -209,7 +209,7 @@
       </div>
     </div>
     <div class="f-col">
-      <h4>For Buyers</h4>
+      <h4 aria-level="2">For Buyers</h4>
       <a href="/buyer">Buyer Guide</a>
       <a href="/move">Move Up Quiz</a>
       <a href="/guide">5-Mistakes Guide</a>
@@ -219,7 +219,7 @@
       <a href="/rates">Rate Alerts</a>
     </div>
     <div class="f-col">
-      <h4>For Sellers</h4>
+      <h4 aria-level="2">For Sellers</h4>
       <a href="/seller">Seller Guide</a>
       <a href="/valuation">Valuation</a>
       <a href="/seller-net">Net Proceeds Calculator</a>
@@ -227,7 +227,7 @@
       <a href="/sellers">Why Sell with Jesse</a>
     </div>
     <div class="f-col">
-      <h4>Resources</h4>
+      <h4 aria-level="2">Resources</h4>
       <a href="/about">About Jesse</a>
       <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>

@@ -75,7 +75,7 @@ save(dict(slug=SLUG, published='2026-12-15', title='Property Tax Rate by City in
  dict(q='Is property tax in Los Angeles County 1% or 1.25%?', a=f"The base is 1%. Local bonds bring most cities to between {pc(sorted(s['rate'] for s in C.values())[N//10])} and {pc(sorted(s['rate'] for s in C.values())[-N//10])}. Flat charges come on top of that.")],
  cta=dict(h='Want the real tax on a house you like?', p='Send me the address. I’ll look up the rate and send you the full monthly payment.', href='/zoom', label='Send me the address'),
  schema_extra=ds('Property tax rate by city, Los Angeles County, 2026 to 2027', f'The property tax rate most homes pay in {N} Los Angeles County cities, the lowest and highest rate in each city, and the yearly tax on a typical home.', SLUG, '2026-07-01/2027-06-30', TRA),
- sources=[dict(label='LA County Auditor-Controller: tax rates by area, 2026 to 2027', url=TRA), dict(label='LA County Assessor: parcel map, 2026 roll', url=PUBL), dict(label='Zillow Home Value Index, October 2026', url=ZR)]))
+ sources=[dict(label='LA County Auditor-Controller: tax rates by area, 2026 to 2027', url=TRA), dict(label='LA County Assessor: parcel map, 2026 roll', url=PUBL), dict(label='Zillow Home Value Index, November 2026', url=ZR)]))
 print(SLUG, N, 'cities', hi[:5], lo[:5], round(mid, 4), [c for c, s in C.items() if not s['price']])
 
 # 2. Age, size, lot, pools and ADUs of houses by city

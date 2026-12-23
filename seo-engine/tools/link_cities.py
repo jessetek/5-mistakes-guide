@@ -3,7 +3,7 @@
 Run from landing-page: python3 seo-engine/tools/link_cities.py"""
 import json,re
 from pathlib import Path
-R=Path(__file__).resolve().parents[2]; D=json.load(open(R/'seo-engine/data/zillow-oct-2026.json')); Z,X=D['cities'],D['more']
+R=Path(__file__).resolve().parents[2]; D=json.load(open(R/'seo-engine/data/zillow-cities.json')); Z,X=D['cities'],D['more']
 INC=['Pico Rivera','Norwalk','Bellflower','Whittier','Montebello','Long Beach','Santa Ana','Lakewood','Downey','La Mirada','La Habra','Anaheim','Garden Grove','Fullerton','Cerritos']
 VS={'bellflower':[('bellflower-vs-lakewood','Bellflower vs Lakewood')],'lakewood':[('bellflower-vs-lakewood','Bellflower vs Lakewood')],'pico-rivera':[('pico-rivera-vs-montebello','Pico Rivera vs Montebello')],'montebello':[('pico-rivera-vs-montebello','Pico Rivera vs Montebello')]}
 a=lambda u,t:f'<a href="{u}" style="color:var(--blue);font-weight:500">{t}</a>'

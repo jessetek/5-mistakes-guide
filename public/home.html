@@ -101,10 +101,10 @@
 .svc-onhome-more i{font-style:normal}
 @media(max-width:760px){.svc-onhome{padding:60px 0 10px}.svc-onhome .sec-head{padding:0 20px}.svc-onhome-more{padding:0 16px}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=39">
+<link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css?v=1">
+<link rel="stylesheet" href="/css/kb.css?v=40">
 <style id="phoneCalm">
 /* Phones (2026-11-27 QC): the hero and 100+ Families scroll like a normal page.
    No scale/rotate while scrolling, no full-screen sections with empty space,
@@ -199,7 +199,7 @@
 <div class="hero-scroll-stage" id="heroScrollStage">
 <section class="hero">
   <picture><source media="(max-width:760px)" srcset="/img/hero-sky-tall.webp?v=3" type="image/webp"><source media="(max-width:760px)" srcset="/img/hero-sky-tall.jpg?v=3"><source srcset="/img/hero-sky-wide.webp?v=3" type="image/webp"><img src="/img/hero-sky-wide.jpg?v=3" alt="" class="hero-photo-bg" id="heroBg" fetchpriority="high" decoding="async" width="2400" height="1400"></picture>
-  <div class="sky-clouds" aria-hidden="true"><img class="sc sc-l1" data-dir="-1" data-k="1" src="/img/sky/hero-left.webp" srcset="/img/sky/hero-left-480.webp 480w, /img/sky/hero-left.webp 960w" sizes="(max-width:760px) 90vw, 40vw" alt="" fetchpriority="high" width="960" height="600"><img class="sc sc-r1" data-dir="1" data-k="1" src="/img/sky/hero-right.webp" srcset="/img/sky/hero-right-480.webp 480w, /img/sky/hero-right.webp 960w" sizes="(max-width:760px) 70vw, 40vw" alt="" width="960" height="603"><img class="sc sc-l2" data-dir="-1" data-k="1.35" src="/img/sky/hero-right.webp" srcset="/img/sky/hero-right-480.webp 480w, /img/sky/hero-right.webp 960w" sizes="(max-width:760px) 60vw, 26vw" alt="" loading="lazy" width="960" height="603"><img class="sc sc-r2" data-dir="1" data-k="1.35" src="/img/sky/hero-left.webp" srcset="/img/sky/hero-left-480.webp 480w, /img/sky/hero-left.webp 960w" sizes="(max-width:760px) 56vw, 26vw" alt="" loading="lazy" width="960" height="600"></div>
+  <div class="sky-clouds" aria-hidden="true"><img class="sc sc-l1" data-dir="-1" data-k="1" src="/img/sky/hero-left.webp" srcset="/img/sky/hero-left-480.webp 480w, /img/sky/hero-left-640.webp 640w, /img/sky/hero-left.webp 960w" sizes="(max-width:760px) 55vw, 40vw" alt="" fetchpriority="high" width="960" height="600"><img class="sc sc-r1" data-dir="1" data-k="1" src="/img/sky/hero-right.webp" srcset="/img/sky/hero-right-480.webp 480w, /img/sky/hero-right-640.webp 640w, /img/sky/hero-right.webp 960w" sizes="(max-width:760px) 45vw, 40vw" alt="" width="960" height="603"><img class="sc sc-l2" data-dir="-1" data-k="1.35" src="/img/sky/hero-right.webp" srcset="/img/sky/hero-right-480.webp 480w, /img/sky/hero-right.webp 960w" sizes="(max-width:760px) 60vw, 26vw" alt="" loading="lazy" width="960" height="603"><img class="sc sc-r2" data-dir="1" data-k="1.35" src="/img/sky/hero-left.webp" srcset="/img/sky/hero-left-480.webp 480w, /img/sky/hero-left.webp 960w" sizes="(max-width:760px) 56vw, 26vw" alt="" loading="lazy" width="960" height="600"></div>
   <div class="hero-overlay"></div>
 
   <div class="hero-inner">
@@ -388,9 +388,14 @@
 
     <!-- COLS 3-4 ROWS 1-3: Jesse Hero Photo -->
     <a href="/about" class="bc bc-hero reveal-s d2">
-      <video class="hero-card-img" autoplay muted loop playsinline preload="metadata" poster="/video/reel-poster.jpg?v=2" aria-label="Montage of Jesse Oñate's Instagram home tours">
+      <video class="hero-card-img" id="reelVid" muted loop playsinline preload="none" poster="/video/reel-poster.webp" aria-label="Montage of Jesse Oñate's Instagram home tours">
         <source src="/video/reel-montage.mp4?v=2" type="video/mp4">
       </video>
+      <script>
+      /* The reel is 6 MB, so it only starts loading when its card is close to the screen, and pauses when it leaves. */
+      (function(){var v=document.getElementById('reelVid');if(!('IntersectionObserver' in window)){v.play();return}
+      new IntersectionObserver(function(e){if(e[e.length-1].isIntersecting){var p=v.play();if(p)p.catch(function(){})}else v.pause()},{rootMargin:'200px'}).observe(v)})();
+      </script>
       <div class="hero-card-overlay"></div>
       <div class="hero-card-text">
         <div class="hero-card-name">Jesse Oñate</div>
@@ -526,7 +531,7 @@
     <p class="sec-sub">Every city has its own page with real home values and a monthly payment estimate.</p>
   </div>
   <div class="svc-wrap">
-    <div class="svc-map svc-map-main" data-servicemap aria-label="Interactive map of the cities Jesse serves in Southern California"></div>
+    <div class="svc-map svc-map-main" data-servicemap role="group" aria-label="Interactive map of the cities Jesse serves in Southern California"></div>
     <aside class="svc-side" data-svc-list aria-label="Cities on the map"><a href="/neighborhoods/downey">Downey home values</a> <a href="/neighborhoods/whittier">Whittier home values</a> <a href="/neighborhoods/norwalk">Norwalk home values</a> <a href="/neighborhoods/long-beach">Long Beach home values</a> <a href="/neighborhoods/cerritos">Cerritos home values</a> <a href="/neighborhoods/lakewood">Lakewood home values</a> <a href="/neighborhoods/bellflower">Bellflower home values</a> <a href="/neighborhoods/pico-rivera">Pico Rivera home values</a> <a href="/neighborhoods/la-mirada">La Mirada home values</a> <a href="/neighborhoods/la-habra">La Habra home values</a> <a href="/neighborhoods/montebello">Montebello home values</a></aside>
   </div>
   <p class="svc-onhome-more"><a href="/service-areas">See every service area <i aria-hidden="true">&rarr;</i></a></p>
@@ -637,8 +642,8 @@
   <div class="cta-blob cta-blob-1"></div>
   <div class="cta-blob cta-blob-2"></div>
   <div class="cta-card cta-card-cal reveal">
-    <iframe src="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_1787695000312" title="Book a Call with Jesse"></iframe>
-    <script src="https://api.jtek.pro/js/form_embed.js" type="text/javascript"></script>
+    <iframe data-booking="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_1787695000312" title="Book a Call with Jesse"></iframe>
+    <script src="/js/booking.js?v=1" defer></script>
   </div>
 </section>
 
@@ -654,7 +659,7 @@
       </div>
     </div>
     <div class="f-col">
-      <h4>For Buyers</h4>
+      <h4 aria-level="2">For Buyers</h4>
       <a href="/buyer">Buyer Guide</a>
       <a href="/move">Move Up Quiz</a>
       <a href="/guide">5-Mistakes Guide</a>
@@ -664,7 +669,7 @@
       <a href="/rates">Rate Alerts</a>
     </div>
     <div class="f-col">
-      <h4>For Sellers</h4>
+      <h4 aria-level="2">For Sellers</h4>
       <a href="/seller">Seller Guide</a>
       <a href="/valuation">Valuation</a>
       <a href="/seller-net">Net Proceeds Calculator</a>
@@ -672,7 +677,7 @@
       <a href="/sellers">Why Sell with Jesse</a>
     </div>
     <div class="f-col">
-      <h4>Resources</h4>
+      <h4 aria-level="2">Resources</h4>
       <a href="/about">About Jesse</a>
       <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>
@@ -1111,7 +1116,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
     .catch(function(){});
 })();
 </script>
-<script src="/js/servicemap.js?v=13" defer></script>
+<script src="/js/servicemap.js?v=14" defer></script>
 <script src="/js/analytics.js" defer></script>
 <script src="/js/cro.js" defer></script>
 <script src="/js/reviews.js?v=2" defer></script>

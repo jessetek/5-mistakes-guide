@@ -41,7 +41,7 @@ for slug in sorted({*REMOVE, *RENAME, *TEXT}):
     for n in REMOVE.get(slug, []):
         s = drop_from_sentence(s, n)
         for x in both(n):
-            s = re.sub(r'<li data-spot="[^"]*"[^>]*>' + re.escape(x) + r'(?:<(?:span|em|small)[^>]*>[^<]*</(?:span|em|small)>)?</li>', '', s)
+            s = re.sub(r'<li data-spot="[^"]*"[^>]*>(?:<(?:b|span) role="button"[^>]*>)?' + re.escape(x) + r'(?:</(?:b|span)>)?(?:<(?:span|em|small)[^>]*>[^<]*</(?:span|em|small)>)?</li>', '', s)
         s = re.sub(r'<div class="hub-list"[^>]*><h3>(?:(?!</h3>).)*</h3><ul></ul></div>', '', s, flags=re.S)
         def data(m):
             return m[1] + json.dumps([r for r in json.loads(m[2]) if r[2] != n], ensure_ascii=False, separators=(',', ':')) + m[3]

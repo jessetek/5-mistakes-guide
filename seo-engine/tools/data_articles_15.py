@@ -17,7 +17,7 @@ body = f"""
 <p>Maybe not. Capital gains tax on a house only hits the profit, and if it's the home you live in, the first $250,000 of profit is tax free. For a married couple it's $500,000. You have to have owned it and lived there for two of the last five years.</p>
 <p>That used to cover almost everybody. Here, it doesn't anymore. The typical <a href="/neighborhoods/downey">Downey</a> home has gone up about {k(g('Downey', '2020-06'))} since the middle of 2020. So a single owner who bought six years ago can already be at the limit.</p>
 <h2>How much has your home gone up since you bought it?</h2>
-<p>This is the change in the typical home value in each city, from the month of June that year to October 2026. The numbers in bold are over $250,000.</p>
+<p>This is the change in the typical home value in each city, from the month of June that year to November 2026. The numbers in bold are over $250,000.</p>
 {T(rows)}
 <p>It comes from {a(ZH, 'Zillow’s city data')}. Your house isn't the typical house, so use this to see which side of the line you're close to, not to do your taxes. Out of {len(allLA)} places I track in LA and Orange County, {n20} went up by more than $250,000 just since 2020. And in {n12} of them, the typical home is up more than $500,000 since 2012.</p>
 <h2>What counts as profit?</h2>

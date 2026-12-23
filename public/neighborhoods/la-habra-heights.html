@@ -51,10 +51,10 @@
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=39">
+<link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css?v=1">
+<link rel="stylesheet" href="/css/kb.css?v=40">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#F2F599;--th2:#F5F8B2">
@@ -129,7 +129,7 @@
       <a href="/valuation" class="btn-ghost">Home Valuation</a>
     </div>
   </div>
-  <a class="hero-shape" href="#map" aria-label="The outline of La Habra Heights. Jump to the map.">
+  <a class="hero-shape" href="#map" aria-label="The real city limit of La Habra Heights. Jump to the map.">
       <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M22.5,29.5 22.6,44.6 13.7,44.3 13.5,45.8 15,48.8 15.6,50.7 14.2,50.7 14,51.7 13.6,52.2 14,52.9 15.9,53.7 17.3,55.2 2,67.1 2.4,67.7 3.1,67.5 7.2,67.4 8,66.2 9.2,66.8 9.5,66.6 10.3,67 10.1,67.5 36.8,67.5 36.8,68.6 36.7,69 36.2,70.3 35.8,70.8 35.6,71.5 35.2,71.8 35,73 37.4,73 37.4,69.5 37.5,69.1 38.1,68.5 38.6,68.2 39.7,68.3 40.5,67.4 50.7,67.5 50.6,68.7 51.6,69 51.5,69.9 50.6,69.7 50.5,72.9 82,72.9 83.3,71.4 84.2,70.1 86.1,70.1 86,70.9 84.2,72.9 86.2,72.9 98,38.7 75.5,32.3 56.4,27 56.4,29.8 46,32.9 32.4,32.9 22.5,29.5Z" fill-rule="evenodd"/></svg>
       <span>The real city limit</span>
     </a>
@@ -269,7 +269,7 @@
       <p class="sec-sub">The outline is the official city limit. The dots are its public schools, parks, things to do and local food. Tap the chips to show or hide each kind. Pick any nearby city to open its guide.</p>
     </div>
     <script type="application/json" id="hubPlaces">[[-117.95887,33.9567,"Hacienda Park","park","Park"],[-117.94815,33.9609,"Hacienda Golf Club","park","Golf course"],[-117.96609,33.97152,"Puente Hills Preserve","park","Nature area"]]</script>
-    <div class="svc-map svc-map-mini" data-servicemap data-focus="la-habra-heights" aria-label="Map of La Habra Heights: schools, parks, places and nearby cities"></div>
+    <div class="svc-map svc-map-mini" data-servicemap data-focus="la-habra-heights" role="group" aria-label="Map of La Habra Heights: schools, parks, places and nearby cities"></div>
     
   </div>
 </section>
@@ -295,7 +295,7 @@
       </details>
       <details class="faq-item" data-crash>
         <summary>How much did La Habra Heights home prices drop in the last crash?</summary>
-        <p>The typical La Habra Heights home fell 31%, from $865,000 in May 2007 to $600,000 in October 2011. That was a smaller drop than the middle city in LA and Orange County (39%). Prices got back to the old high in April 2018. That is when most cities around here got there too. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
+        <p>The typical La Habra Heights home fell 31%, from $862,000 in May 2007 to $598,000 in October 2011. That was a smaller drop than the middle city in LA and Orange County (39%). Prices got back to the old high in April 2018. That is when most cities around here got there too. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
       </details>
       <details class="faq-item">
         <summary>What cities are near La Habra Heights?</summary>
@@ -329,8 +329,8 @@
   <div class="cta-blob cta-blob-1"></div>
   <div class="cta-blob cta-blob-2"></div>
   <div class="cta-card cta-card-cal reveal">
-    <iframe src="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
-    <script src="https://api.jtek.pro/js/form_embed.js" type="text/javascript"></script>
+    <iframe data-booking="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
+    <script src="/js/booking.js?v=1" defer></script>
   </div>
 </section>
 
@@ -381,7 +381,7 @@
       </div>
     </div>
     <div class="f-col">
-      <h4>For Buyers</h4>
+      <h4 aria-level="2">For Buyers</h4>
       <a href="/buyer">Buyer Guide</a>
       <a href="/move">Move Up Quiz</a>
       <a href="/guide">5-Mistakes Guide</a>
@@ -391,7 +391,7 @@
       <a href="/rates">Rate Alerts</a>
     </div>
     <div class="f-col">
-      <h4>For Sellers</h4>
+      <h4 aria-level="2">For Sellers</h4>
       <a href="/seller">Seller Guide</a>
       <a href="/valuation">Valuation</a>
       <a href="/seller-net">Net Proceeds Calculator</a>
@@ -399,7 +399,7 @@
       <a href="/sellers">Why Sell with Jesse</a>
     </div>
     <div class="f-col">
-      <h4>Resources</h4>
+      <h4 aria-level="2">Resources</h4>
       <a href="/about">About Jesse</a>
       <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>
@@ -499,7 +499,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
       "name": "How much did La Habra Heights home prices drop in the last crash?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The typical La Habra Heights home fell 31%, from $865,000 in May 2007 to $600,000 in October 2011. That was a smaller drop than the middle city in LA and Orange County (39%). Prices got back to the old high in April 2018. That is when most cities around here got there too. See every city side by side."
+        "text": "The typical La Habra Heights home fell 31%, from $862,000 in May 2007 to $598,000 in October 2011. That was a smaller drop than the middle city in LA and Orange County (39%). Prices got back to the old high in April 2018. That is when most cities around here got there too. See every city side by side."
       }
     }
   ]
@@ -573,7 +573,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 
 <script src="/js/citypay.js?v=4" defer></script>
-<script src="/js/servicemap.js?v=13" defer></script>
+<script src="/js/servicemap.js?v=14" defer></script>
 <script src="/js/cityhub.js?v=3" defer></script>
 <script src="/js/header.js?v=4" defer></script>
 </body>

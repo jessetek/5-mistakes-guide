@@ -327,7 +327,9 @@
           });
         }
         document.addEventListener('click', function (e) { var el = e.target.closest && e.target.closest('[data-spot]'); if (el) goSpot(el); });
-        document.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[data-spot]')) { e.preventDefault(); goSpot(e.target); } });
+        document.addEventListener('keydown', function (e) { var sp = (e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('[data-spot]'); if (sp) { e.preventDefault(); goSpot(sp); } });
+        box._spots = true;
+        if (box._want) map.once('idle', function () { goSpot(box._want); box._want = null; });   // tapped before the map had loaded; wait for the opening city view to settle or it overrides this
       });
     }
 
@@ -351,6 +353,14 @@
       en.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); start(e.target); } });
     }, { rootMargin: '500px' });
     boxes.forEach(function (b) { io.observe(b); });
+    // a place tapped before the map exists: go to the map (which starts it loading) and remember the place
+    var early = function (e) {
+      var el = e.target.closest && e.target.closest('[data-spot]'), b = boxes[0];
+      if (!el || b._spots || (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ')) return;
+      if (e.type === 'keydown') e.preventDefault();
+      b._want = el; b.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    document.addEventListener('click', early); document.addEventListener('keydown', early);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();

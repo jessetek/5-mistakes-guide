@@ -367,6 +367,8 @@ def gallery(r, skip_first=False):
 
 TINTS = ['#FDE99B', '#D1EEF9', '#9BD8A9', '#B8CAF5', '#9ED4EF', '#F7C9B6']
 def eye(label, color): return f'<span class="hub-eye"><i style="background:{color}"></i>{e(label)}</span>'
+def spot_li(p):   # a list row: the button goes on the name inside, so <ul> keeps real <li> children
+    return f' data-spot="{p["lon"]},{p["lat"]}"', f' role="button" tabindex="0" title="Show {e(p["name"])} on the map"'
 def spot(p): return f' data-spot="{p["lon"]},{p["lat"]}" role="button" tabindex="0" title="Show {e(p["name"])} on the map"'
 _IC = lambda d: f'<svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
 ICONS = {
@@ -455,7 +457,7 @@ def things(r):
     rows = ''
     for i, k in enumerate(k for k in order if k in groups):
         items = groups[k]
-        rows += f'<div class="hub-list" style="--tint:{TINTS[i % 6]}"><h3>{ICONS.get(k, "")}{plural[k] if len(items) > 1 else k}</h3><ul>' + ''.join(f'<li{spot(p)}>{e(p["name"])}</li>' for p in items[:7]) + (f'<li class="hub-list-more">and {len(items) - 7} more</li>' if len(items) > 7 else '') + '</ul></div>'
+        rows += f'<div class="hub-list" style="--tint:{TINTS[i % 6]}"><h3>{ICONS.get(k, "")}{plural[k] if len(items) > 1 else k}</h3><ul>' + ''.join(f'<li{spot_li(p)[0]}><span{spot_li(p)[1]}>{e(p["name"])}</span></li>' for p in items[:7]) + (f'<li class="hub-list-more">and {len(items) - 7} more</li>' if len(items) > 7 else '') + '</ul></div>'
     return f'''<!-- hub: things to do -->
 <section class="hub-section">
   <div class="hub-inner">
@@ -493,7 +495,7 @@ def eat(r):
     while len(picks) < 10 and any(pool.values()):
         for k in list(pool):
             if pool[k] and len(picks) < 10: picks.append(pool[k].pop(0))
-    spots = ''.join(f'<li{spot(p)}><b>{e(p["name"])}</b><span style="background:{CZT.get((p["cuisine"] or [""])[0], "#EFEDE7")}">{e((p["cuisine"] or [p["kind"]])[0])}</span></li>' for p in picks)
+    spots = ''.join(f'<li{spot_li(p)[0]}><b{spot_li(p)[1]}>{e(p["name"])}</b><span style="background:{CZT.get((p["cuisine"] or [""])[0], "#EFEDE7")}">{e((p["cuisine"] or [p["kind"]])[0])}</span></li>' for p in picks)
     return f'''<!-- hub: food -->
 <section class="hub-section hub-band hub-band-p">
   <div class="hub-inner">

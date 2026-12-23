@@ -51,10 +51,10 @@
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=39">
+<link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css?v=1">
+<link rel="stylesheet" href="/css/kb.css?v=40">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#9B99F5;--th2:#B4B2F8">
@@ -129,7 +129,7 @@
       <a href="/valuation" class="btn-ghost">Home Valuation</a>
     </div>
   </div>
-  <a class="hero-shape" href="#map" aria-label="The outline of Temescal Valley. Jump to the map.">
+  <a class="hero-shape" href="#map" aria-label="The real community boundary of Temescal Valley. Jump to the map.">
       <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M6.4,14.4 5.3,14.8 4.3,14.8 3.4,15.1 3,15.3 3.7,16.1 4.1,16.3 4.7,16.9 5.1,17.3 4.2,17.4 3.7,17.4 3.1,17.6 6.9,20.6 7.2,20.9 9.2,21.2 10.5,20.9 11.5,22.4 13.4,22.4 14.5,23.9 17.5,23.9 17.8,23.3 17.8,25.8 14.9,28.3 15.4,28.3 16.3,28 16.9,27.6 17.7,26.7 20.6,24.3 20.1,25.3 19.5,26.6 19.1,27.6 18.8,28.1 18.7,28.5 19.1,29.3 19.8,29 20.9,27.6 21.3,26.9 21.7,27.6 21.4,28.3 21,28.7 20.6,29.3 20.4,29.6 19.4,30.4 19,30.6 18.9,31.3 18.6,31.9 18.4,32.3 18.2,33 17.8,33.3 17.5,43.2 17.4,43.8 17.2,44.9 17.1,51 24.7,51.1 25.1,57.1 30.6,57.4 33,57.4 33.1,60.5 36.1,60.5 36.1,63.6 36.4,64.1 42.1,64.2 42.1,69.7 45.2,69.7 45.2,66.6 47.9,66.6 48,70.2 57.1,70 57.2,70.5 57.5,70.8 57.9,71.3 57.1,71.8 57.2,72.3 57.5,72.7 60.5,72.9 60.3,74.3 60.4,88.6 66.8,88.3 66.2,91.1 65.8,91.8 63.9,91.8 64,98 66.8,98 66.8,95 69.6,95 69.5,89 69.7,88.6 84.7,88.8 84.9,75.9 92.1,76 92.1,75.5 93,75.6 93.4,74.9 94.1,74.6 94.1,73.1 94.4,73.3 94.7,72.9 96.2,73.7 96.7,73.9 97.2,74.1 97.3,64.4 84.7,64.6 84.6,56.2 73,56.3 68.3,55.8 68.1,49.8 67.6,49.8 66.8,50.1 66.2,50 65.8,50.5 64.7,51 64.4,50.7 64,50.2 63.2,50 61.6,49.7 60.6,49.8 58.8,49.8 58.2,49.6 57.4,49.5 56.3,49.2 55.9,49 55,47.9 55.4,47.4 55.6,46.7 56.2,46 56.8,45.8 57.2,45.4 57.6,45.3 58.1,44.9 58.7,44.8 59.1,44.4 59.7,44.1 60.2,44 60.6,44.1 61,41.7 59.6,41.1 59.8,40.2 59.6,39.9 58.2,39.5 57.7,39.5 57.7,38.8 58,37.9 58.1,37.5 58,36.6 58,36.1 58.2,35.8 58.7,35.6 59.2,35.6 59.4,34.9 59.2,34.5 58.9,34.3 58,34.1 57.5,34 56.7,34.4 55.9,34.4 54.5,34.9 54.1,35.2 53.9,35.7 53.3,36.3 53.2,36.9 52.2,37.6 51.7,37.5 51.4,36.8 50.6,36.5 50.2,36.1 50.1,35.4 49.5,34.5 49.1,34.1 49,33.7 48,33.6 47.3,33.9 46.3,32.9 46.1,32.4 46.1,31.9 44.8,30 44.7,29.4 44.2,29.2 43.7,29.2 41.7,28.9 37.4,28.4 35.8,27.1 36,26.7 35.9,26.2 35.5,25.8 34.8,25.4 34.4,25 34.2,23.7 34.6,23.4 36.3,24.3 36.8,24.3 37.2,23.9 37.5,23.4 38,22.9 38.8,23.1 39.1,22.9 38.4,22.1 39,21.5 39.3,20.7 39.4,20.2 39.3,19.5 40,19.2 40.6,19.2 41.6,18.7 41.9,17.8 41.7,17 39.4,15.2 38.9,14.5 36.4,14.5 36.4,13.8 35.7,14.1 34.6,13.8 33.8,13.9 32.6,14.5 31.8,14.5 31.2,14.4 30.9,14.7 30.6,15.2 29.5,14.4 29.3,14.1 29,13.5 28.8,12.5 30.2,12.1 30.8,11.5 31.1,11.1 30.3,11 30.3,11.5 28.1,11.4 27.4,10.7 27.5,8.4 23.7,8.4 23.7,9 22.6,8.7 22.7,8.1 20.1,8.9 19.9,8.3 18.9,5.7 18,4.9 17.9,3.4 17.8,2.9 17.4,2.1 11.8,2.3 11.8,5.3 8.7,5.3 8.7,5.9 8.1,6.6 7.6,7 7.5,7.4 6.1,8.4 8.8,8.3 8.7,14.4 6.4,14.4Z" fill-rule="evenodd"/></svg>
       <span>The real community boundary</span>
     </a>
@@ -191,7 +191,7 @@
       <h2 class="sec-title">Things to Do and<br>Places to Hang Out.</h2>
       <p class="sec-sub">Real places inside Temescal Valley. Tap any one to see it on the map.</p>
     </div>
-    <div class="hub-lists reveal"><div class="hub-list" style="--tint:#FDE99B"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Attractions</h3><ul><li data-spot="-117.48666,33.77158" role="button" tabindex="0" title="Show Shooting Gallery on the map">Shooting Gallery</li><li data-spot="-117.4868,33.77149" role="button" tabindex="0" title="Show Tom&#x27;s Mining Company on the map">Tom&#x27;s Mining Company</li><li data-spot="-117.48673,33.77173" role="button" tabindex="0" title="Show Tractor Driving on the map">Tractor Driving</li><li data-spot="-117.48651,33.77207" role="button" tabindex="0" title="Show Train Ride on the map">Train Ride</li></ul></div><div class="hub-list" style="--tint:#D1EEF9"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="11" r="7"/><path d="M12 4v14M5 11h14M7 6l10 10M17 6 7 16M9 21l3-3 3 3"/></svg>Theme park</h3><ul><li data-spot="-117.48631,33.77153" role="button" tabindex="0" title="Show Tom&#x27;s Farms on the map">Tom&#x27;s Farms</li></ul></div></div>
+    <div class="hub-lists reveal"><div class="hub-list" style="--tint:#FDE99B"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Attractions</h3><ul><li data-spot="-117.48666,33.77158"><span role="button" tabindex="0" title="Show Shooting Gallery on the map">Shooting Gallery</span></li><li data-spot="-117.4868,33.77149"><span role="button" tabindex="0" title="Show Tom&#x27;s Mining Company on the map">Tom&#x27;s Mining Company</span></li><li data-spot="-117.48673,33.77173"><span role="button" tabindex="0" title="Show Tractor Driving on the map">Tractor Driving</span></li><li data-spot="-117.48651,33.77207"><span role="button" tabindex="0" title="Show Train Ride on the map">Train Ride</span></li></ul></div><div class="hub-list" style="--tint:#D1EEF9"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="11" r="7"/><path d="M12 4v14M5 11h14M7 6l10 10M17 6 7 16M9 21l3-3 3 3"/></svg>Theme park</h3><ul><li data-spot="-117.48631,33.77153"><span role="button" tabindex="0" title="Show Tom&#x27;s Farms on the map">Tom&#x27;s Farms</span></li></ul></div></div>
   </div>
 </section>
 
@@ -206,7 +206,7 @@
     
     <div class="hub-grid2">
       
-      <div class="hub-card reveal"><h3>Local spots on the map</h3><ul class="hub-spots"><li data-spot="-117.50456,33.80396" role="button" tabindex="0" title="Show The Sportsman&#x27;s Bar on the map"><b>The Sportsman&#x27;s Bar</b><span style="background:#EFEDE7">Bar</span></li><li data-spot="-117.48743,33.77182" role="button" tabindex="0" title="Show Tom&#x27;s Old-Fashioned Burgers on the map"><b>Tom&#x27;s Old-Fashioned Burgers</b><span style="background:#EFEDE7">Burgers</span></li><li data-spot="-117.48699,33.77217" role="button" tabindex="0" title="Show Cheese and Wine Shoppe / Patio Pizza on the map"><b>Cheese and Wine Shoppe / Patio Pizza</b><span style="background:#EFEDE7">Restaurant</span></li><li data-spot="-117.50136,33.79867" role="button" tabindex="0" title="Show Marquee 15 - Concert, Entertainment, &amp; Dinner Theater on the map"><b>Marquee 15 - Concert, Entertainment, &amp; Dinner Theater</b><span style="background:#EFEDE7">Bar</span></li><li data-spot="-117.50427,33.80488" role="button" tabindex="0" title="Show Rockefellas on the map"><b>Rockefellas</b><span style="background:#EFEDE7">Bar</span></li></ul>
+      <div class="hub-card reveal"><h3>Local spots on the map</h3><ul class="hub-spots"><li data-spot="-117.50456,33.80396"><b role="button" tabindex="0" title="Show The Sportsman&#x27;s Bar on the map">The Sportsman&#x27;s Bar</b><span style="background:#EFEDE7">Bar</span></li><li data-spot="-117.48743,33.77182"><b role="button" tabindex="0" title="Show Tom&#x27;s Old-Fashioned Burgers on the map">Tom&#x27;s Old-Fashioned Burgers</b><span style="background:#EFEDE7">Burgers</span></li><li data-spot="-117.48699,33.77217"><b role="button" tabindex="0" title="Show Cheese and Wine Shoppe / Patio Pizza on the map">Cheese and Wine Shoppe / Patio Pizza</b><span style="background:#EFEDE7">Restaurant</span></li><li data-spot="-117.50136,33.79867"><b role="button" tabindex="0" title="Show Marquee 15 - Concert, Entertainment, &amp; Dinner Theater on the map">Marquee 15 - Concert, Entertainment, &amp; Dinner Theater</b><span style="background:#EFEDE7">Bar</span></li><li data-spot="-117.50427,33.80488"><b role="button" tabindex="0" title="Show Rockefellas on the map">Rockefellas</b><span style="background:#EFEDE7">Bar</span></li></ul>
       <p class="hub-fine">Listed from OpenStreetMap, not a ranking or a recommendation. Restaurants open and close, so check hours before you go.</p></div>
     </div>
   </div>
@@ -221,7 +221,7 @@
     </div>
     <script type="application/json" id="hubSchools">[[-117.49774,33.78795,"Temescal Valley Elementary","elementary"],[-117.4694,33.7565,"Dr. Bernice Jameson Todd Elementary","elementary"],[-117.42339,33.72554,"Luiseno","elementary"]]</script>
     <script type="application/json" id="hubPlaces">[[-117.46568,33.74529,"Deleo Regional Sports Park","park","Park"],[-117.46986,33.75739,"Coral Canyon Park","park","Park"],[-117.46708,33.76369,"Terramor Park","park","Park"],[-117.51034,33.77816,"Montecito Ranch Park","park","Park"],[-117.49988,33.76783,"Glen Ivy Golf Club","park","Golf course"],[-117.48666,33.77158,"Shooting Gallery","fun","Attraction"],[-117.48631,33.77153,"Tom's Farms","fun","Theme park"],[-117.4868,33.77149,"Tom's Mining Company","fun","Attraction"],[-117.48673,33.77173,"Tractor Driving","fun","Attraction"],[-117.48651,33.77207,"Train Ride","fun","Attraction"],[-117.50136,33.79867,"Marquee 15 - Concert, Entertainment, & Dinner Theater","eat","Bar"],[-117.50456,33.80396,"The Sportsman's Bar","eat","Bar"],[-117.48699,33.77217,"Cheese and Wine Shoppe / Patio Pizza","eat","Restaurant"],[-117.50427,33.80488,"Rockefellas","eat","Bar"],[-117.48743,33.77182,"Tom's Old-Fashioned Burgers","eat","Burgers"]]</script>
-    <div class="svc-map svc-map-mini" data-servicemap data-focus="temescal-valley" aria-label="Map of Temescal Valley: schools, parks, places and nearby cities"></div>
+    <div class="svc-map svc-map-mini" data-servicemap data-focus="temescal-valley" role="group" aria-label="Map of Temescal Valley: schools, parks, places and nearby cities"></div>
     <div class="hub-card hub-schools reveal">
       <h3>3 public schools inside the Temescal Valley boundary</h3>
       <div class="hub-sch"><div class="hub-sch-n" style="background:#FDE99B"><b>3</b><span><i class="hub-lvl hub-lvl-elementary"></i>Elementary</span></div></div>
@@ -279,8 +279,8 @@
   <div class="cta-blob cta-blob-1"></div>
   <div class="cta-blob cta-blob-2"></div>
   <div class="cta-card cta-card-cal reveal">
-    <iframe src="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
-    <script src="https://api.jtek.pro/js/form_embed.js" type="text/javascript"></script>
+    <iframe data-booking="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
+    <script src="/js/booking.js?v=1" defer></script>
   </div>
 </section>
 
@@ -331,7 +331,7 @@
       </div>
     </div>
     <div class="f-col">
-      <h4>For Buyers</h4>
+      <h4 aria-level="2">For Buyers</h4>
       <a href="/buyer">Buyer Guide</a>
       <a href="/move">Move Up Quiz</a>
       <a href="/guide">5-Mistakes Guide</a>
@@ -341,7 +341,7 @@
       <a href="/rates">Rate Alerts</a>
     </div>
     <div class="f-col">
-      <h4>For Sellers</h4>
+      <h4 aria-level="2">For Sellers</h4>
       <a href="/seller">Seller Guide</a>
       <a href="/valuation">Valuation</a>
       <a href="/seller-net">Net Proceeds Calculator</a>
@@ -349,7 +349,7 @@
       <a href="/sellers">Why Sell with Jesse</a>
     </div>
     <div class="f-col">
-      <h4>Resources</h4>
+      <h4 aria-level="2">Resources</h4>
       <a href="/about">About Jesse</a>
       <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>
@@ -507,7 +507,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 }
 </script>
 
-<script src="/js/servicemap.js?v=13" defer></script>
+<script src="/js/servicemap.js?v=14" defer></script>
 <script src="/js/cityhub.js?v=3" defer></script>
 <script src="/js/header.js?v=4" defer></script>
 </body>

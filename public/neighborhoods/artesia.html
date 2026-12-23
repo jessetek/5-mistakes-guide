@@ -51,10 +51,10 @@
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=39">
+<link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css?v=1">
+<link rel="stylesheet" href="/css/kb.css?v=40">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#AFEFBB;--th2:#C3F3CC">
@@ -129,7 +129,7 @@
       <a href="/valuation" class="btn-ghost">Home Valuation</a>
     </div>
   </div>
-  <a class="hero-shape" href="#map" aria-label="The outline of Artesia. Jump to the map.">
+  <a class="hero-shape" href="#map" aria-label="The real city limit of Artesia. Jump to the map.">
       <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M26.8,2.1 27,15.1 17.3,15.3 17.7,52.3 17.4,55.8 17.7,69.9 20.4,69.8 20.5,73.7 30.8,73.7 30.9,88.8 43.7,88.6 43.7,79.7 41.9,79.7 41.9,77.2 43.6,77.2 43.7,72.8 64.3,88 64.2,85.4 72.7,85.3 72.9,94.1 78.1,98 82.7,98 82.4,79.7 75.9,79.7 75.8,73.4 78.9,73.3 78.6,40.9 72.1,40.9 72.1,39.6 78.5,39.5 78.4,27.9 49.8,28.1 49.7,20 51,20 51,15 65.2,14.8 65,2 26.8,2.1Z" fill-rule="evenodd"/></svg>
       <span>The real city limit</span>
     </a>
@@ -270,7 +270,7 @@
       <h2 class="sec-title">Things to Do and<br>Places to Hang Out.</h2>
       <p class="sec-sub">Real places inside Artesia. Tap any one to see it on the map.</p>
     </div>
-    <div class="hub-lists reveal"><div class="hub-list" style="--tint:#FDE99B"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Attraction</h3><ul><li data-spot="-118.08218,33.86214" role="button" tabindex="0" title="Show Little India on the map">Little India</li></ul></div><div class="hub-list" style="--tint:#D1EEF9"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5c2.7-1 5.300-1 8 .5v13c-2.7-1.5-5.300-1.5-8-.5zM20 5.5c-2.7-1-5.300-1-8 .5v13c2.7-1.5 5.300-1.5 8-.5z"/></svg>Libraries</h3><ul><li data-spot="-118.07764,33.86059" role="button" tabindex="0" title="Show County of Los Angeles Public Library on the map">County of Los Angeles Public Library</li><li data-spot="-118.0791,33.8606" role="button" tabindex="0" title="Show Artesia Library on the map">Artesia Library</li></ul></div></div>
+    <div class="hub-lists reveal"><div class="hub-list" style="--tint:#FDE99B"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Attraction</h3><ul><li data-spot="-118.08218,33.86214"><span role="button" tabindex="0" title="Show Little India on the map">Little India</span></li></ul></div><div class="hub-list" style="--tint:#D1EEF9"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5c2.7-1 5.300-1 8 .5v13c-2.7-1.5-5.300-1.5-8-.5zM20 5.5c-2.7-1-5.300-1-8 .5v13c2.7-1.5 5.300-1.5 8-.5z"/></svg>Libraries</h3><ul><li data-spot="-118.07764,33.86059"><span role="button" tabindex="0" title="Show County of Los Angeles Public Library on the map">County of Los Angeles Public Library</span></li><li data-spot="-118.0791,33.8606"><span role="button" tabindex="0" title="Show Artesia Library on the map">Artesia Library</span></li></ul></div></div>
   </div>
 </section>
 
@@ -286,7 +286,7 @@
       <div class="hub-split-k"><span><b>35</b> local spots</span><span><b>2</b> chain locations</span></div></div>
     <div class="hub-grid2">
       <div class="hub-card reveal"><h3>What is on the menu</h3><p class="hub-sub">The kitchens you find most often here.</p><div class="hub-czs"><div class="hub-cz" style="--i:0"><span>Coffee</span><span class="hub-bar"><i style="width:100%"></i></span><b>5</b></div><div class="hub-cz" style="--i:1"><span>Korean</span><span class="hub-bar"><i style="width:100%"></i></span><b>5</b></div><div class="hub-cz" style="--i:2"><span>Chinese</span><span class="hub-bar"><i style="width:100%"></i></span><b>5</b></div><div class="hub-cz" style="--i:3"><span>Japanese</span><span class="hub-bar"><i style="width:60%"></i></span><b>3</b></div><div class="hub-cz" style="--i:4"><span>Indian</span><span class="hub-bar"><i style="width:40%"></i></span><b>2</b></div><div class="hub-cz" style="--i:5"><span>Thai</span><span class="hub-bar"><i style="width:40%"></i></span><b>2</b></div><div class="hub-cz" style="--i:6"><span>Boba tea</span><span class="hub-bar"><i style="width:40%"></i></span><b>2</b></div></div></div>
-      <div class="hub-card reveal"><h3>Local spots on the map</h3><ul class="hub-spots"><li data-spot="-118.08185,33.86596" role="button" tabindex="0" title="Show Tastea Smoothies and Teas on the map"><b>Tastea Smoothies and Teas</b><span style="background:#EFEDE7">Restaurant</span></li><li data-spot="-118.07214,33.85963" role="button" tabindex="0" title="Show Thailicious on the map"><b>Thailicious</b><span style="background:#F7C9B6">Thai</span></li><li data-spot="-118.08235,33.86185" role="button" tabindex="0" title="Show Bhookhe on the map"><b>Bhookhe</b><span style="background:#9ED4EF">Indian</span></li><li data-spot="-118.07105,33.85801" role="button" tabindex="0" title="Show Homeboy Coffee on the map"><b>Homeboy Coffee</b><span style="background:#FDE99B">Coffee</span></li><li data-spot="-118.08305,33.85809" role="button" tabindex="0" title="Show Moo BBQ on the map"><b>Moo BBQ</b><span style="background:#D1EEF9">Korean</span></li><li data-spot="-118.08319,33.87256" role="button" tabindex="0" title="Show Taibat Restaurant on the map"><b>Taibat Restaurant</b><span style="background:#EFEDE7">Asian</span></li><li data-spot="-118.08481,33.85739" role="button" tabindex="0" title="Show Sam Woo Cafe on the map"><b>Sam Woo Cafe</b><span style="background:#9BD8A9">Chinese</span></li><li data-spot="-118.07156,33.87272" role="button" tabindex="0" title="Show Pampanga&#x27;s on the map"><b>Pampanga&#x27;s</b><span style="background:#EFEDE7">Bakery</span></li><li data-spot="-118.07293,33.85824" role="button" tabindex="0" title="Show Sunright Tea Studio on the map"><b>Sunright Tea Studio</b><span style="background:#FDE99B">Boba tea</span></li><li data-spot="-118.08482,33.85745" role="button" tabindex="0" title="Show Dandy Fine Ice Cream on the map"><b>Dandy Fine Ice Cream</b><span style="background:#EFEDE7">Ice cream</span></li></ul>
+      <div class="hub-card reveal"><h3>Local spots on the map</h3><ul class="hub-spots"><li data-spot="-118.08185,33.86596"><b role="button" tabindex="0" title="Show Tastea Smoothies and Teas on the map">Tastea Smoothies and Teas</b><span style="background:#EFEDE7">Restaurant</span></li><li data-spot="-118.07214,33.85963"><b role="button" tabindex="0" title="Show Thailicious on the map">Thailicious</b><span style="background:#F7C9B6">Thai</span></li><li data-spot="-118.08235,33.86185"><b role="button" tabindex="0" title="Show Bhookhe on the map">Bhookhe</b><span style="background:#9ED4EF">Indian</span></li><li data-spot="-118.07105,33.85801"><b role="button" tabindex="0" title="Show Homeboy Coffee on the map">Homeboy Coffee</b><span style="background:#FDE99B">Coffee</span></li><li data-spot="-118.08305,33.85809"><b role="button" tabindex="0" title="Show Moo BBQ on the map">Moo BBQ</b><span style="background:#D1EEF9">Korean</span></li><li data-spot="-118.08319,33.87256"><b role="button" tabindex="0" title="Show Taibat Restaurant on the map">Taibat Restaurant</b><span style="background:#EFEDE7">Asian</span></li><li data-spot="-118.08481,33.85739"><b role="button" tabindex="0" title="Show Sam Woo Cafe on the map">Sam Woo Cafe</b><span style="background:#9BD8A9">Chinese</span></li><li data-spot="-118.07156,33.87272"><b role="button" tabindex="0" title="Show Pampanga&#x27;s on the map">Pampanga&#x27;s</b><span style="background:#EFEDE7">Bakery</span></li><li data-spot="-118.07293,33.85824"><b role="button" tabindex="0" title="Show Sunright Tea Studio on the map">Sunright Tea Studio</b><span style="background:#FDE99B">Boba tea</span></li><li data-spot="-118.08482,33.85745"><b role="button" tabindex="0" title="Show Dandy Fine Ice Cream on the map">Dandy Fine Ice Cream</b><span style="background:#EFEDE7">Ice cream</span></li></ul>
       <p class="hub-fine">Listed from OpenStreetMap, not a ranking or a recommendation. Restaurants open and close, so check hours before you go.</p></div>
     </div>
   </div>
@@ -301,7 +301,7 @@
     </div>
     <script type="application/json" id="hubSchools">[[-118.07065,33.87216,"Kennedy (John F.) Elementary","elementary"],[-118.08568,33.87858,"Niemes (John H.) Elementary","elementary"],[-118.08667,33.86884,"Burbank (Luther) Elementary","elementary"],[-118.0769,33.87097,"Ross (Faye) Middle","middle"]]</script>
     <script type="application/json" id="hubPlaces">[[-118.07819,33.85988,"Artesia Park","park","Park"],[-118.08218,33.86214,"Little India","fun","Attraction"],[-118.07764,33.86059,"County of Los Angeles Public Library","fun","Library"],[-118.0791,33.8606,"Artesia Library","fun","Library"],[-118.08235,33.86185,"Bhookhe","eat","Indian"],[-118.07803,33.85812,"Crimson Coward","eat","Restaurant"],[-118.07105,33.85801,"Homeboy Coffee","eat","Coffee"],[-118.08305,33.85809,"Moo BBQ","eat","Korean, Barbecue"],[-118.08146,33.86594,"Paradise Biryani Pointe Indian Lounge","eat","Restaurant"],[-118.08319,33.87256,"Taibat Restaurant","eat","Asian"],[-118.08185,33.86596,"Tastea Smoothies and Teas","eat","Restaurant"],[-118.07214,33.85963,"Thailicious","eat","Thai"],[-118.08481,33.85739,"Sam Woo Cafe","eat","Chinese"],[-118.08419,33.85717,"Bakers & Baristas","eat","Coffee, Breakfast"],[-118.07051,33.8582,"Ondo Coffee","eat","Coffee"],[-118.07327,33.85913,"Solid Coffee Roasters","eat","Coffee"],[-118.08423,33.8582,"BCD Tofu House","eat","Korean"],[-118.07133,33.87273,"Cafe Maji","eat","Restaurant"],[-118.07272,33.85925,"Chung Dam","eat","Korean"],[-118.08482,33.85745,"Dandy Fine Ice Cream","eat","Ice cream"],[-118.07066,33.8582,"Hsiang Yuen","eat","Chinese"],[-118.07213,33.87268,"Maruichi","eat","Japanese"],[-118.07118,33.87273,"Pa Dak","eat","Restaurant"],[-118.07156,33.87272,"Pampanga's","eat","Bakery"],[-118.07293,33.85831,"Red Flame","eat","Japanese"],[-118.07214,33.85973,"Red Palace","eat","Korean"],[-118.07293,33.85824,"Sunright Tea Studio","eat","Boba tea"],[-118.07166,33.85974,"Szechwan Garden","eat","Chinese, Noodles"],[-118.08241,33.86214,"Thali Express","eat","Indian"],[-118.08482,33.85751,"YGF Malatang","eat","Chinese"],[-118.0715,33.85799,"Yubudori","eat","Restaurant"],[-118.07012,33.8582,"Ziggle BBQ","eat","Korean, Barbecue"],[-118.07263,33.85879,"Aikan Sushi & Ramen","eat","Japanese"],[-118.0826,33.86754,"Boiling Point","eat","Chinese"],[-118.07135,33.85994,"Hakka Brother","eat","Restaurant"],[-118.08167,33.86035,"Kabob Chicken;Nansing Chinese","eat","Restaurant"],[-118.08061,33.87355,"Organic Thai","eat","Thai"],[-118.08444,33.85722,"Sweetie Thai","eat","Restaurant"],[-118.07181,33.85974,"Taste Tea","eat","Boba tea"]]</script>
-    <div class="svc-map svc-map-mini" data-servicemap data-focus="artesia" aria-label="Map of Artesia: schools, parks, places and nearby cities"></div>
+    <div class="svc-map svc-map-mini" data-servicemap data-focus="artesia" role="group" aria-label="Map of Artesia: schools, parks, places and nearby cities"></div>
     <div class="hub-card hub-schools reveal">
       <h3>4 public schools inside the Artesia limits</h3>
       <div class="hub-sch"><div class="hub-sch-n" style="background:#FDE99B"><b>3</b><span><i class="hub-lvl hub-lvl-elementary"></i>Elementary</span></div><div class="hub-sch-n" style="background:#D1EEF9"><b>1</b><span><i class="hub-lvl hub-lvl-middle"></i>Middle</span></div></div>
@@ -333,7 +333,7 @@
       </details>
       <details class="faq-item" data-crash>
         <summary>How much did Artesia home prices drop in the last crash?</summary>
-        <p>The typical Artesia home fell 41%, from $506,000 in January 2007 to $301,000 in May 2012. That was about the same as the middle city in LA and Orange County (39%). Prices got back to the old high in February 2018. That is when most cities around here got there too. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
+        <p>The typical Artesia home fell 41%, from $505,000 in January 2007 to $301,000 in May 2012. That was about the same as the middle city in LA and Orange County (39%). Prices got back to the old high in February 2018. That is when most cities around here got there too. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
       </details>
       <details class="faq-item">
         <summary>How many public schools are in Artesia?</summary>
@@ -371,8 +371,8 @@
   <div class="cta-blob cta-blob-1"></div>
   <div class="cta-blob cta-blob-2"></div>
   <div class="cta-card cta-card-cal reveal">
-    <iframe src="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
-    <script src="https://api.jtek.pro/js/form_embed.js" type="text/javascript"></script>
+    <iframe data-booking="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
+    <script src="/js/booking.js?v=1" defer></script>
   </div>
 </section>
 
@@ -423,7 +423,7 @@
       </div>
     </div>
     <div class="f-col">
-      <h4>For Buyers</h4>
+      <h4 aria-level="2">For Buyers</h4>
       <a href="/buyer">Buyer Guide</a>
       <a href="/move">Move Up Quiz</a>
       <a href="/guide">5-Mistakes Guide</a>
@@ -433,7 +433,7 @@
       <a href="/rates">Rate Alerts</a>
     </div>
     <div class="f-col">
-      <h4>For Sellers</h4>
+      <h4 aria-level="2">For Sellers</h4>
       <a href="/seller">Seller Guide</a>
       <a href="/valuation">Valuation</a>
       <a href="/seller-net">Net Proceeds Calculator</a>
@@ -441,7 +441,7 @@
       <a href="/sellers">Why Sell with Jesse</a>
     </div>
     <div class="f-col">
-      <h4>Resources</h4>
+      <h4 aria-level="2">Resources</h4>
       <a href="/about">About Jesse</a>
       <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>
@@ -549,7 +549,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
       "name": "How much did Artesia home prices drop in the last crash?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The typical Artesia home fell 41%, from $506,000 in January 2007 to $301,000 in May 2012. That was about the same as the middle city in LA and Orange County (39%). Prices got back to the old high in February 2018. That is when most cities around here got there too. See every city side by side."
+        "text": "The typical Artesia home fell 41%, from $505,000 in January 2007 to $301,000 in May 2012. That was about the same as the middle city in LA and Orange County (39%). Prices got back to the old high in February 2018. That is when most cities around here got there too. See every city side by side."
       }
     }
   ]
@@ -623,7 +623,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 
 <script src="/js/citypay.js?v=4" defer></script>
-<script src="/js/servicemap.js?v=13" defer></script>
+<script src="/js/servicemap.js?v=14" defer></script>
 <script src="/js/cityhub.js?v=3" defer></script>
 <script src="/js/header.js?v=4" defer></script>
 </body>

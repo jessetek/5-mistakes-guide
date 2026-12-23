@@ -55,10 +55,10 @@
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=39">
+<link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css?v=1">
+<link rel="stylesheet" href="/css/kb.css?v=40">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#9BD8A9;--th2:#FDE99B">
@@ -148,7 +148,7 @@
       <div class="faq-list">
         <details class="faq-item">
           <summary>How much money do I need to buy a home?</summary>
-          <p>Plan on the down payment plus about 3% of the price for closing costs. On a typical Downey home at about $878,000, 3.5% down with an FHA loan is about $30,700, and 20% down is about $175,600. Closing costs would be around $26,000 on top. Some conventional loans start at 3% down. Talk to a lender first, I can connect you with mine, and you'll get a real number for your situation.</p>
+          <p>Plan on the down payment plus about 3% of the price for closing costs. On a typical Downey home at about $875,000, 3.5% down with an FHA loan is about $30,600, and 20% down is about $175,000. Closing costs would be around $26,000 on top. Some conventional loans start at 3% down. Talk to a lender first, I can connect you with mine, and you'll get a real number for your situation.</p>
         </details>
         <details class="faq-item">
           <summary>Should I get pre-approved before house hunting?</summary>
@@ -160,7 +160,7 @@
         </details>
         <details class="faq-item">
           <summary>What are closing costs and how much are they?</summary>
-          <p>Closing costs are the fees to finalize the purchase: lender fees, title insurance, escrow, recording, and prepaid taxes and insurance. For buyers here they usually run 2 to 3% of the price. On an $878,000 home, expect about $17,600 to $26,300 on top of your down payment.</p>
+          <p>Closing costs are the fees to finalize the purchase: lender fees, title insurance, escrow, recording, and prepaid taxes and insurance. For buyers here they usually run 2 to 3% of the price. On an $875,000 home, expect about $17,500 to $26,300 on top of your down payment.</p>
         </details>
         <details class="faq-item">
           <summary>Can I back out of a deal after I make an offer?</summary>
@@ -245,8 +245,8 @@
   <div class="cta-blob cta-blob-1"></div>
   <div class="cta-blob cta-blob-2"></div>
   <div class="cta-card cta-card-cal reveal">
-    <iframe src="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
-    <script src="https://api.jtek.pro/js/form_embed.js" type="text/javascript"></script>
+    <iframe data-booking="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
+    <script src="/js/booking.js?v=1" defer></script>
   </div>
 </section>
 
@@ -262,7 +262,7 @@
       </div>
     </div>
     <div class="f-col">
-      <h4>For Buyers</h4>
+      <h4 aria-level="2">For Buyers</h4>
       <a href="/buyer">Buyer Guide</a>
       <a href="/move">Move Up Quiz</a>
       <a href="/guide">5-Mistakes Guide</a>
@@ -272,7 +272,7 @@
       <a href="/rates">Rate Alerts</a>
     </div>
     <div class="f-col">
-      <h4>For Sellers</h4>
+      <h4 aria-level="2">For Sellers</h4>
       <a href="/seller">Seller Guide</a>
       <a href="/valuation">Valuation</a>
       <a href="/seller-net">Net Proceeds Calculator</a>
@@ -280,7 +280,7 @@
       <a href="/sellers">Why Sell with Jesse</a>
     </div>
     <div class="f-col">
-      <h4>Resources</h4>
+      <h4 aria-level="2">Resources</h4>
       <a href="/about">About Jesse</a>
       <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>
@@ -551,7 +551,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
    "name": "How much money do I need to buy a home?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Plan on the down payment plus about 3% of the price for closing costs. On a typical Downey home at about $878,000, 3.5% down with an FHA loan is about $30,700, and 20% down is about $175,600. Closing costs would be around $26,000 on top. Some conventional loans start at 3% down. Talk to a lender first, I can connect you with mine, and you'll get a real number for your situation."
+    "text": "Plan on the down payment plus about 3% of the price for closing costs. On a typical Downey home at about $875,000, 3.5% down with an FHA loan is about $30,600, and 20% down is about $175,000. Closing costs would be around $26,000 on top. Some conventional loans start at 3% down. Talk to a lender first, I can connect you with mine, and you'll get a real number for your situation."
    }
   },
   {
@@ -575,7 +575,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
    "name": "What are closing costs and how much are they?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Closing costs are the fees to finalize the purchase: lender fees, title insurance, escrow, recording, and prepaid taxes and insurance. For buyers here they usually run 2 to 3% of the price. On an $878,000 home, expect about $17,600 to $26,300 on top of your down payment."
+    "text": "Closing costs are the fees to finalize the purchase: lender fees, title insurance, escrow, recording, and prepaid taxes and insurance. For buyers here they usually run 2 to 3% of the price. On an $875,000 home, expect about $17,500 to $26,300 on top of your down payment."
    }
   },
   {

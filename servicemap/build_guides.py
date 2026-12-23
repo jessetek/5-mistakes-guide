@@ -24,7 +24,7 @@ COUNTY_Z = CD.COUNTY_Z
 HUES = [('#FDE99B', '#F7C9B6'), ('#D1EEF9', '#9ED4EF'), ('#9BD8A9', '#FDE99B'), ('#B8CAF5', '#D1EEF9'),
         ('#9ED4EF', '#9BD8A9'), ('#F7C9B6', '#FDE99B')]
 MARK = '<meta name="generator" content="servicemap/build_guides.py">'
-VER = {'map': 13, 'pay': 3, 'hub': 3}     # bump when the script files change
+VER = {'map': 14, 'pay': 3, 'hub': 3}     # bump when the script files change
 e = lambda s: html.escape(str(s), quote=True)
 money, short, pct, signed, month, join = H.money, H.short, H.pct, H.signed, H.month, H.join
 
@@ -62,7 +62,7 @@ def shape(slug):
     d = shape_path(slug)
     if not d: return ''
     kind = 'city limit' if CD.ALL[slug]['kind'] == 'city' else 'community boundary'
-    return f'''<a class="hero-shape" href="#map" aria-label="The outline of {e(CD.ALL[slug]['name'])}. Jump to the map.">
+    return f'''<a class="hero-shape" href="#map" aria-label="The real {kind} of {e(CD.ALL[slug]['name'])}. Jump to the map.">
       <svg viewBox="0 0 100 100" aria-hidden="true"><path d="{d}" fill-rule="evenodd"/></svg>
       <span>The real {kind}</span>
     </a>'''
@@ -147,7 +147,7 @@ def map_block(r):
       <h2 class="sec-title">{e(r['name'])} on the Map.</h2>
       <p class="sec-sub">{e(sub)}</p>
     </div>
-    {data}<div class="svc-map svc-map-mini" data-servicemap data-focus="{r['slug']}" aria-label="Map of {e(r['name'])}: schools, parks, places and nearby cities"></div>
+    {data}<div class="svc-map svc-map-mini" data-servicemap data-focus="{r['slug']}" role="group" aria-label="Map of {e(r['name'])}: schools, parks, places and nearby cities"></div>
     {H.schools(r)}
   </div>
 </section>

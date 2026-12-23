@@ -51,10 +51,10 @@
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=39">
+<link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css?v=1">
+<link rel="stylesheet" href="/css/kb.css?v=40">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#EFAFE2;--th2:#F3C3E9">
@@ -129,7 +129,7 @@
       <a href="/valuation" class="btn-ghost">Home Valuation</a>
     </div>
   </div>
-  <a class="hero-shape" href="#map" aria-label="The outline of Bradbury. Jump to the map.">
+  <a class="hero-shape" href="#map" aria-label="The real city limit of Bradbury. Jump to the map.">
       <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M75.1,14 25.3,14.2 25.2,45 13.9,40.6 10.1,39.6 9.7,40.6 8.8,41.1 4.3,42.2 2.8,47.1 2,47.6 3.4,50.2 4.3,53.6 4.1,59.4 3.4,59.4 8.3,59.7 8.8,61.2 9,63.3 9.6,65.1 10.7,66.2 12.8,66.6 12.9,72.2 17.8,72.2 17.8,75.3 31.2,75.1 31.2,86 48.9,85.8 48.8,77.8 50.8,77 51.5,74.2 53.7,72.1 53.8,72.6 54.9,73.6 54.4,77.6 55.2,79.5 55.6,81.6 55.5,85.8 61.3,85.7 61.5,86 98,85.9 98,62.3 74.8,57.9 75.1,14Z" fill-rule="evenodd"/></svg>
       <span>The real city limit</span>
     </a>
@@ -255,7 +255,7 @@
       <p class="sec-sub">The outline is the official city limit. The dots are its public schools, parks, things to do and local food. Tap the chips to show or hide each kind. Pick any nearby city to open its guide.</p>
     </div>
     <script type="application/json" id="hubSchools">[[-117.95215,34.14462,"Royal Oaks STEAM Academy (K-8)","elementary"]]</script>
-    <div class="svc-map svc-map-mini" data-servicemap data-focus="bradbury" aria-label="Map of Bradbury: schools, parks, places and nearby cities"></div>
+    <div class="svc-map svc-map-mini" data-servicemap data-focus="bradbury" role="group" aria-label="Map of Bradbury: schools, parks, places and nearby cities"></div>
     <div class="hub-card hub-schools reveal">
       <h3>1 public schools inside the Bradbury limits</h3>
       <div class="hub-sch"><div class="hub-sch-n" style="background:#FDE99B"><b>1</b><span><i class="hub-lvl hub-lvl-elementary"></i>Elementary</span></div></div>
@@ -287,7 +287,7 @@
       </details>
       <details class="faq-item" data-crash>
         <summary>How much did Bradbury home prices drop in the last crash?</summary>
-        <p>The typical Bradbury home fell 32%, from $1.48 million in August 2006 to $1.01 million in April 2012. That was a smaller drop than the middle city in LA and Orange County (39%). Prices got back to the old high in January 2014. Most cities around here needed until 2017 or 2018, so it came back early. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
+        <p>The typical Bradbury home fell 32%, from $1.49 million in August 2006 to $1.02 million in April 2012. That was a smaller drop than the middle city in LA and Orange County (39%). Prices got back to the old high in January 2014. Most cities around here needed until 2017 or 2018, so it came back early. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
       </details>
       <details class="faq-item">
         <summary>How many public schools are in Bradbury?</summary>
@@ -325,8 +325,8 @@
   <div class="cta-blob cta-blob-1"></div>
   <div class="cta-blob cta-blob-2"></div>
   <div class="cta-card cta-card-cal reveal">
-    <iframe src="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
-    <script src="https://api.jtek.pro/js/form_embed.js" type="text/javascript"></script>
+    <iframe data-booking="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
+    <script src="/js/booking.js?v=1" defer></script>
   </div>
 </section>
 
@@ -377,7 +377,7 @@
       </div>
     </div>
     <div class="f-col">
-      <h4>For Buyers</h4>
+      <h4 aria-level="2">For Buyers</h4>
       <a href="/buyer">Buyer Guide</a>
       <a href="/move">Move Up Quiz</a>
       <a href="/guide">5-Mistakes Guide</a>
@@ -387,7 +387,7 @@
       <a href="/rates">Rate Alerts</a>
     </div>
     <div class="f-col">
-      <h4>For Sellers</h4>
+      <h4 aria-level="2">For Sellers</h4>
       <a href="/seller">Seller Guide</a>
       <a href="/valuation">Valuation</a>
       <a href="/seller-net">Net Proceeds Calculator</a>
@@ -395,7 +395,7 @@
       <a href="/sellers">Why Sell with Jesse</a>
     </div>
     <div class="f-col">
-      <h4>Resources</h4>
+      <h4 aria-level="2">Resources</h4>
       <a href="/about">About Jesse</a>
       <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>
@@ -503,7 +503,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
       "name": "How much did Bradbury home prices drop in the last crash?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The typical Bradbury home fell 32%, from $1.48 million in August 2006 to $1.01 million in April 2012. That was a smaller drop than the middle city in LA and Orange County (39%). Prices got back to the old high in January 2014. Most cities around here needed until 2017 or 2018, so it came back early. See every city side by side."
+        "text": "The typical Bradbury home fell 32%, from $1.49 million in August 2006 to $1.02 million in April 2012. That was a smaller drop than the middle city in LA and Orange County (39%). Prices got back to the old high in January 2014. Most cities around here needed until 2017 or 2018, so it came back early. See every city side by side."
       }
     }
   ]
@@ -577,7 +577,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 
 <script src="/js/citypay.js?v=4" defer></script>
-<script src="/js/servicemap.js?v=13" defer></script>
+<script src="/js/servicemap.js?v=14" defer></script>
 <script src="/js/cityhub.js?v=3" defer></script>
 <script src="/js/header.js?v=4" defer></script>
 </body>

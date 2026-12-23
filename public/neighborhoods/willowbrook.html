@@ -51,10 +51,10 @@
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=39">
+<link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css?v=1">
+<link rel="stylesheet" href="/css/kb.css?v=40">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#F1E3BB;--th2:#F4EACC">
@@ -129,7 +129,7 @@
       <a href="/valuation" class="btn-ghost">Home Valuation</a>
     </div>
   </div>
-  <a class="hero-shape" href="#map" aria-label="The outline of Willowbrook. Jump to the map.">
+  <a class="hero-shape" href="#map" aria-label="The real community boundary of Willowbrook. Jump to the map.">
       <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M73.1,2.1 68.8,19.4 70.3,27.6 73.8,27.7 79.6,27.2 82.3,26.4 79.3,2.8 75.4,3.3 75.2,2 73.1,2.1ZM70.3,27.6 45.8,26 9.5,26.2 11.6,28.7 10.8,29.6 10.7,30.1 10.7,32.8 11.4,32.8 11.3,43.6 29.8,43.6 30,63.4 33,63.4 33,61.8 47.9,61.7 47.9,65.8 48.1,66.7 50,66.7 50.1,72.2 51.1,72.2 51.1,74.3 55.7,74.2 55.7,98 69.5,93.5 69.1,92.6 70.2,92.4 70.4,93.3 74.5,92 74.3,91.3 75.8,90.9 76,91.5 83.7,88.8 89.2,89.3 89.6,89.6 90.5,89.3 86.1,55.7 76.1,55.6 74.2,46.9 70.7,28.8 70.3,27.6Z" fill-rule="evenodd"/></svg>
       <span>The real community boundary</span>
     </a>
@@ -269,7 +269,7 @@
       <h2 class="sec-title">Things to Do and<br>Places to Hang Out.</h2>
       <p class="sec-sub">Real places inside Willowbrook. Tap any one to see it on the map.</p>
     </div>
-    <div class="hub-lists reveal"><div class="hub-list" style="--tint:#FDE99B"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5c2.7-1 5.300-1 8 .5v13c-2.7-1.5-5.300-1.5-8-.5zM20 5.5c-2.7-1-5.300-1-8 .5v13c2.7-1.5 5.300-1.5 8-.5z"/></svg>Libraries</h3><ul><li data-spot="-118.23933,33.92616" role="button" tabindex="0" title="Show Willowbrook Library on the map">Willowbrook Library</li><li data-spot="-118.23054,33.91587" role="button" tabindex="0" title="Show Bilbrew Library on the map">Bilbrew Library</li></ul></div><div class="hub-list" style="--tint:#D1EEF9"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 9.5 9.5-4.5 9.5 4.5L12 14z"/><path d="M6.5 11.5V16c1.5 1.5 3.5 2 5.5 2s4-.5 5.5-2v-4.5"/></svg>College</h3><ul><li data-spot="-118.2426,33.92635" role="button" tabindex="0" title="Show Charles R Drew University of Medicine and Science on the map">Charles R Drew University of Medicine and Science</li></ul></div></div>
+    <div class="hub-lists reveal"><div class="hub-list" style="--tint:#FDE99B"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5c2.7-1 5.300-1 8 .5v13c-2.7-1.5-5.300-1.5-8-.5zM20 5.5c-2.7-1-5.300-1-8 .5v13c2.7-1.5 5.300-1.5 8-.5z"/></svg>Libraries</h3><ul><li data-spot="-118.23933,33.92616"><span role="button" tabindex="0" title="Show Willowbrook Library on the map">Willowbrook Library</span></li><li data-spot="-118.23054,33.91587"><span role="button" tabindex="0" title="Show Bilbrew Library on the map">Bilbrew Library</span></li></ul></div><div class="hub-list" style="--tint:#D1EEF9"><h3><svg class="hub-ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 9.5 9.5-4.5 9.5 4.5L12 14z"/><path d="M6.5 11.5V16c1.5 1.5 3.5 2 5.5 2s4-.5 5.5-2v-4.5"/></svg>College</h3><ul><li data-spot="-118.2426,33.92635"><span role="button" tabindex="0" title="Show Charles R Drew University of Medicine and Science on the map">Charles R Drew University of Medicine and Science</span></li></ul></div></div>
   </div>
 </section>
 
@@ -282,7 +282,7 @@
     </div>
     <script type="application/json" id="hubSchools">[[-118.24623,33.92947,"Dr George J McKenna III Middle College High","high"],[-118.22785,33.93435,"Ritter Elementary","elementary"],[-118.2252,33.91146,"Jefferson Elementary","elementary"],[-118.23221,33.91434,"Anderson Elementary","elementary"],[-118.25003,33.92379,"Carver Elementary","elementary"],[-118.23223,33.92117,"Martin Luther King Elementary","elementary"],[-118.22829,33.92073,"Bunche Middle","middle"]]</script>
     <script type="application/json" id="hubPlaces">[[-118.2302,33.92239,"Mona Park","park","Park"],[-118.25057,33.92564,"G W Carver Park","park","Park"],[-118.23933,33.92616,"Willowbrook Library","fun","Library"],[-118.2426,33.92635,"Charles R Drew University of Medicine and Science","fun","College"],[-118.23054,33.91587,"Bilbrew Library","fun","Library"]]</script>
-    <div class="svc-map svc-map-mini" data-servicemap data-focus="willowbrook" aria-label="Map of Willowbrook: schools, parks, places and nearby cities"></div>
+    <div class="svc-map svc-map-mini" data-servicemap data-focus="willowbrook" role="group" aria-label="Map of Willowbrook: schools, parks, places and nearby cities"></div>
     <div class="hub-card hub-schools reveal">
       <h3>7 public schools inside the Willowbrook boundary</h3>
       <div class="hub-sch"><div class="hub-sch-n" style="background:#FDE99B"><b>5</b><span><i class="hub-lvl hub-lvl-elementary"></i>Elementary</span></div><div class="hub-sch-n" style="background:#D1EEF9"><b>1</b><span><i class="hub-lvl hub-lvl-middle"></i>Middle</span></div><div class="hub-sch-n" style="background:#9BD8A9"><b>1</b><span><i class="hub-lvl hub-lvl-high"></i>High</span></div></div>
@@ -314,11 +314,11 @@
       </details>
       <details class="faq-item" data-crash>
         <summary>How do Willowbrook home values compare by ZIP code?</summary>
-        <p>90061 is the highest at $640,000, and 90059 is at $618,000. That is the typical home in October 2026, houses and condos together, and the gap from top to bottom is about $22,000. <a href="/insights/home-values-by-zip-code-los-angeles-orange-county">See every ZIP code</a>.</p>
+        <p>90061 is the highest at $629,000, and 90059 is at $615,000. That is the typical home in November 2026, houses and condos together, and the gap from top to bottom is about $13,000. <a href="/insights/home-values-by-zip-code-los-angeles-orange-county">See every ZIP code</a>.</p>
       </details>
       <details class="faq-item" data-crash>
         <summary>How much did Willowbrook home prices drop in the last crash?</summary>
-        <p>The typical Willowbrook home fell 53%, from $373,000 in June 2007 to $176,000 in June 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in February 2018. That is when most cities around here got there too. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
+        <p>The typical Willowbrook home fell 53%, from $368,000 in June 2007 to $174,000 in June 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in February 2018. That is when most cities around here got there too. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
       </details>
       <details class="faq-item">
         <summary>How many public schools are in Willowbrook?</summary>
@@ -360,8 +360,8 @@
   <div class="cta-blob cta-blob-1"></div>
   <div class="cta-blob cta-blob-2"></div>
   <div class="cta-card cta-card-cal reveal">
-    <iframe src="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
-    <script src="https://api.jtek.pro/js/form_embed.js" type="text/javascript"></script>
+    <iframe data-booking="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
+    <script src="/js/booking.js?v=1" defer></script>
   </div>
 </section>
 
@@ -412,7 +412,7 @@
       </div>
     </div>
     <div class="f-col">
-      <h4>For Buyers</h4>
+      <h4 aria-level="2">For Buyers</h4>
       <a href="/buyer">Buyer Guide</a>
       <a href="/move">Move Up Quiz</a>
       <a href="/guide">5-Mistakes Guide</a>
@@ -422,7 +422,7 @@
       <a href="/rates">Rate Alerts</a>
     </div>
     <div class="f-col">
-      <h4>For Sellers</h4>
+      <h4 aria-level="2">For Sellers</h4>
       <a href="/seller">Seller Guide</a>
       <a href="/valuation">Valuation</a>
       <a href="/seller-net">Net Proceeds Calculator</a>
@@ -430,7 +430,7 @@
       <a href="/sellers">Why Sell with Jesse</a>
     </div>
     <div class="f-col">
-      <h4>Resources</h4>
+      <h4 aria-level="2">Resources</h4>
       <a href="/about">About Jesse</a>
       <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>
@@ -546,7 +546,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
       "name": "How do Willowbrook home values compare by ZIP code?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "90061 is the highest at $640,000, and 90059 is at $618,000. That is the typical home in October 2026, houses and condos together, and the gap from top to bottom is about $22,000. See every ZIP code."
+        "text": "90061 is the highest at $629,000, and 90059 is at $615,000. That is the typical home in November 2026, houses and condos together, and the gap from top to bottom is about $13,000. See every ZIP code."
       }
     },
     {
@@ -554,7 +554,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
       "name": "How much did Willowbrook home prices drop in the last crash?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The typical Willowbrook home fell 53%, from $373,000 in June 2007 to $176,000 in June 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in February 2018. That is when most cities around here got there too. See every city side by side."
+        "text": "The typical Willowbrook home fell 53%, from $368,000 in June 2007 to $174,000 in June 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in February 2018. That is when most cities around here got there too. See every city side by side."
       }
     }
   ]
@@ -629,7 +629,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 
 <script src="/js/citypay.js?v=4" defer></script>
-<script src="/js/servicemap.js?v=13" defer></script>
+<script src="/js/servicemap.js?v=14" defer></script>
 <script src="/js/cityhub.js?v=3" defer></script>
 <script src="/js/header.js?v=4" defer></script>
 </body>

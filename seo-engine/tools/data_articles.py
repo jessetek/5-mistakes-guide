@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Articles whose numbers are worked out from data files, so a refresh is: update the data, run this.
-Data: seo-engine/data/zillow-oct-2026.json (Zillow ZHVI csv files). Writes the draft json, then run engine.py build on each.
+Data: seo-engine/data/zillow-cities.json (Zillow ZHVI csv files). Writes the draft json, then run engine.py build on each.
 Every payment here uses the constants below. Change RATE and RATE_WK when Freddie Mac moves."""
 import json,os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-Z=json.load(open(R+'/data/zillow-oct-2026.json'))['cities']
+_Z=json.load(open(os.environ.get('ZILLOW_CITIES',R+'/data/zillow-cities.json'))); Z=_Z['cities']; MON,YR=_Z['month'].split()   # @MON@ in the text = that month
 PUB=os.path.join(os.path.dirname(R),'public')
-RATE=7.23; RATE_WK='December 10, 2026'; TAX=.012; INS=150   # TAX and INS are my planning estimates, and the pages say so
+RATE=float(os.environ.get('RATE',7.15)); RATE_WK=os.environ.get('RATE_WK','December 17, 2026'); TAX=.012; INS=150   # TAX and INS are my planning estimates, and the pages say so
 i=RATE/1200; F=i*(1+i)**360/((1+i)**360-1)
 m=lambda v:f'${v:,.0f}'
 k=lambda v:(f'${v/1e6:.2f}M' if v>=999500 else f'${round(v/1000):,}K')
@@ -18,11 +18,15 @@ def link(c):
 def T(rows): return '<table>\n'+'\n'.join('<tr>'+''.join(f'<{"th" if n==0 else "td"}>{c}</{"th" if n==0 else "td"}>' for c in r)+'</tr>' for n,r in enumerate(rows))+'\n</table>'
 pay20=lambda p:p*.8*F+p*TAX/12+INS
 inc=lambda mo,dti:mo/dti*12
-ZS=dict(label='Zillow Research: home values by city, October 2026',url='https://www.zillow.com/research/data/')
+ZS=dict(label='Zillow Research: home values by city, @MON@',url='https://www.zillow.com/research/data/')
 FM=dict(label=f'Freddie Mac: average mortgage rates, week of {RATE_WK}',url='https://www.freddiemac.com/pmms')
 ACS=dict(label='U.S. Census Bureau: American Community Survey, 2020 to 2024',url='https://data.census.gov/')
 def RF(n,c,i): return dict(label=f'Redfin: {c} housing market, three months ending October 2026',url=f'https://www.redfin.com/city/{i}/CA/{"-".join(c.split())}/housing-market')
-def out(d): json.dump(d,open(f'{R}/drafts/{d["slug"]}.json','w'),ensure_ascii=False,indent=1); print(d['slug'])
+def out(d):
+    # The live drafts carry hand edits this script does not have. Never write over them: run zillow_articles.py, which merges.
+    s=json.dumps(d,ensure_ascii=False,indent=1).replace('@MON@',f'{MON} {YR}').replace('@MON-10@',f'{MON} {int(YR)-10}').replace('@MON-5@',f'{MON} {int(YR)-5}')
+    o=os.environ.get('DRAFTS_OUT'); assert o or '--overwrite' in __import__('sys').argv,'set DRAFTS_OUT or pass --overwrite'
+    open(f'{o or R+"/drafts"}/{d["slug"]}.json','w').write(s); print(d['slug'])
 LA=sorted([c for c in Z if Z[c]['county'][0]=='L'],key=lambda c:Z[c]['all']); OC=sorted([c for c in Z if Z[c]['county'][0]=='O'],key=lambda c:Z[c]['all'])
 pc=lambda c:(Z[c]['all']/Z[c]['all_yr']-1)*100
 
@@ -33,17 +37,17 @@ top=sorted(Z,key=pc,reverse=True); low3=sorted(Z,key=lambda c:Z[c]['b3'])
 u700=[c for c in LA+OC if Z[c]['all']<700000]
 out(dict(slug='home-prices-by-city-southeast-la-orange-county',
  title='Home Prices by City: Southeast LA and Orange County (2026)',h1='Home prices in 34 cities, <i>side by side</i>.',
- description=f'Typical home prices in 34 cities across Southeast LA and North Orange County, from {k(Z[LA[0]]["all"])} in {LA[0]} to {k(Z["La Habra Heights"]["all"])} in La Habra Heights. October 2026 data.',
+ description=f'Typical home prices in 34 cities across Southeast LA and North Orange County, from {k(Z[LA[0]]["all"])} in {LA[0]} to {k(Z["La Habra Heights"]["all"])} in La Habra Heights. @MON@ data.',
  category='Market Update',keyword='home prices by city',
  lede='One table for Southeast LA, one for North Orange County. Sorted from the lowest price to the highest, so you can see what your budget buys.',
  tldr=[f'{LA[0]}, {LA[1]} and {LA[2]} have the lowest typical prices, at about {k(Z[LA[0]]["all"])} to {k(Z[LA[2]]["all"])}.',
   f'In the cities I work in most, Pico Rivera ({k(Z["Pico Rivera"]["all"])}) and Norwalk ({k(Z["Norwalk"]["all"])}) cost the least. Cerritos ({k(Z["Cerritos"]["all"])}) costs the most.',
   f'Stanton ({k(Z["Stanton"]["all"])}) and Santa Ana ({k(Z["Santa Ana"]["all"])}) are the lowest priced on the Orange County side.',
   f'Prices rose in all 34 cities over the last year. {top[0]} rose the most, about {pc(top[0]):.1f}%.',
-  'These are Zillow typical values for October 2026. Your street can be very different.'],
+  'These are Zillow typical values for @MON@. Your street can be very different.'],
  body_html='\n'.join(['',
  f'<p>The lowest typical home price in Southeast LA is in {LA[0]}, at about {k(Z[LA[0]]["all"])}. The highest on this list is La Habra Heights, at about {k(Z["La Habra Heights"]["all"])}. Most cities around <a href="/neighborhoods/downey">Downey</a> land between $750K and $900K.</p>',
- '<p>Buyers ask me some version of this every week: "What does that cost over there?" So I put every city I get asked about in one place. The numbers are Zillow typical values for October 2026. They cover houses, condos and townhomes together, except where a column says how many bedrooms.</p>',
+ '<p>Buyers ask me some version of this every week: "What does that cost over there?" So I put every city I get asked about in one place. The numbers are Zillow typical values for @MON@. They cover houses, condos and townhomes together, except where a column says how many bedrooms.</p>',
  '<h2>What do homes cost in Southeast LA cities?</h2>',T(rows(LA)),
  '<h2>What do homes cost in North Orange County cities?</h2>',T(rows(OC)),
  '<h2>Where can you still buy for under $700,000?</h2>',
@@ -56,18 +60,18 @@ out(dict(slug='home-prices-by-city-southeast-la-orange-county',
  '<h2>Where did prices go up the most?</h2>',
  f'<p>{top[0]} rose about {pc(top[0]):.1f}% in a year, then {top[1]} at {pc(top[1]):.1f}% and {top[2]} at {pc(top[2]):.1f}%. {top[-1]} barely moved, at {pc(top[-1]):.1f}%. A city that went up fast last year does not have to do it again, so I would not pick one for that reason.</p>',
  '<h2>How much have prices gone up in ten years?</h2>',
- f'<p>In Downey, the typical home went from about {k(Z["Downey"]["all_2016"])} in October 2016 to {k(Z["Downey"]["all"])} in October 2026. Here are the cities I work in most.</p>',
+ f'<p>In Downey, the typical home went from about {k(Z["Downey"]["all_2016"])} in @MON-10@ to {k(Z["Downey"]["all"])} in @MON@. Here are the cities I work in most.</p>',
  T([['City','2016','2021','2026','Ten years']]+[[link(c),k(Z[c]['all_2016']),k(Z[c]['all_2021']),k(Z[c]['all']),f'+{(Z[c]["all"]/Z[c]["all_2016"]-1)*100:.0f}%'] for c in FARM]),
- '<p>Look at the middle column too. Much of the jump came before October 2021, when rates were low. The last five years were slower.</p>',
+ '<p>Look at the middle column too. Much of the jump came before @MON-5@, when rates were low. The last five years were slower.</p>',
  '<h2>Which cities sell the fastest?</h2>',
  '<p>Redfin tracks how long homes sit before they sell. For the three months ending October 2026, the median was 31 days in Cerritos, 35 in Lakewood, 37 in Norwalk and 38 in Downey. Montebello was the slowest of the cities I follow, at 58 days. Slower cities give a buyer more room to ask for repairs or closing costs.</p>',
  '<h2>Why is my Redfin or Zillow number different?</h2>',
  '<p>Because they measure different things. Zillow estimates the value of every home in the city, sold or not. Redfin shows the middle price of the homes that sold. In a small city, a few big sales can move the Redfin number by $50,000 in a month.</p>',
  '<p>Neither one has been inside your house. If you own here and want a real number, I do <a href="/valuation">a home value report</a> by hand from the closest sales. If you are buying, see <a href="/insights/income-needed-to-buy-a-house-los-angeles-orange-county">how much income each price takes</a>.</p>']),
- faq=[dict(q='What is the cheapest city to buy a house in Southeast LA?',a=f'{LA[0]} has the lowest typical home price of the cities I track, about {m(Z[LA[0]]["all"])} in October 2026 on Zillow. {LA[1]} and {LA[2]} are next.'),
-  dict(q='What is the average home price in Downey?',a=f'A typical Downey home is about {m(Z["Downey"]["all"])}, and a three bedroom is about {m(Z["Downey"]["b3"])} (Zillow, October 2026).'),
+ faq=[dict(q='What is the cheapest city to buy a house in Southeast LA?',a=f'{LA[0]} has the lowest typical home price of the cities I track, about {m(Z[LA[0]]["all"])} in @MON@ on Zillow. {LA[1]} and {LA[2]} are next.'),
+  dict(q='What is the average home price in Downey?',a=f'A typical Downey home is about {m(Z["Downey"]["all"])}, and a three bedroom is about {m(Z["Downey"]["b3"])} (Zillow, @MON@).'),
   dict(q='Which Orange County city has the lowest home prices near LA?',a=f'Of the 13 North Orange County cities here, Stanton has the lowest typical price at about {m(Z["Stanton"]["all"])}, then Santa Ana at about {m(Z["Santa Ana"]["all"])} and La Habra at about {m(Z["La Habra"]["all"])}.'),
-  dict(q='Are home prices going up in Southeast LA?',a=f'Yes, slowly. All 21 LA County cities here were higher in October 2026 than a year before, and most rose between 1% and 3%.')],
+  dict(q='Are home prices going up in Southeast LA?',a=f'Yes, slowly. All 21 LA County cities here were higher in @MON@ than a year before, and most rose between 1% and 3%.')],
  cta=dict(h='Not sure which city fits your budget?',p='Send me your budget and where you work. I will tell you which two or three cities I would look at first.',href='/zoom',label='Book my 15-min call'),sources=[ZS,dict(label='Redfin: housing market pages, three months ending October 2026',url='https://www.redfin.com/city/3268/CA/Cerritos/housing-market')]))
 assert all(pc(c)>0 for c in Z),[c for c in Z if pc(c)<=0]
 print('LA range',[(c,round(pc(c),1)) for c in LA])
@@ -123,7 +127,7 @@ out(dict(slug='bellflower-vs-lakewood-where-to-buy',title='Bellflower vs Lakewoo
  description=f'Bellflower vs Lakewood from a local realtor: a three bedroom costs about {th(L["b3"]-B["b3"])} more in Lakewood. Compare prices, payments, schools, trains and home types.',
  category='Buyer Education',keyword='bellflower vs lakewood',city='bellflower',
  lede='They share a border and a lot of buyers. One is mostly houses. The other gives you more ways in.',
- tldr=[f'Lakewood costs more. A typical three bedroom is about {k(L["b3"])}, against {k(B["b3"])} in Bellflower (Zillow, October 2026).',
+ tldr=[f'Lakewood costs more. A typical three bedroom is about {k(L["b3"])}, against {k(B["b3"])} in Bellflower (Zillow, @MON@).',
   f'That is about {m(round(pi(L["b3"])-pi(B["b3"]),-1))} a month more at {RATE}% with 20% down.',
   'Lakewood is about 80% detached houses and 71% of homes are lived in by the owner. In Bellflower it is about 48% and 39%.',
   'Bellflower is better for a duplex or a lower first price. Lakewood is better for a house on a street of houses.',
@@ -132,7 +136,7 @@ out(dict(slug='bellflower-vs-lakewood-where-to-buy',title='Bellflower vs Lakewoo
  '<p>Buy in Bellflower if price comes first, or if you want a duplex that helps pay the loan. Buy in Lakewood if you want a detached house on a street of houses, and you can handle the higher payment.</p>',
  '<p>I help buyers in both. They sit side by side, and you can cross from one to the other without noticing. The homes and the prices are what change. Here is how I compare <a href="/neighborhoods/bellflower">Bellflower</a> and <a href="/neighborhoods/lakewood">Lakewood</a>.</p>',
  '<h2>Is Bellflower or Lakewood more expensive?</h2>',f'<p>Lakewood, at every size.</p>',cmp3('Bellflower','Lakewood',0),
- '<p>Those are Zillow typical values for October 2026, and the two bedroom row includes condos and townhomes. The gap shrinks as the house gets bigger. If you need four bedrooms, Lakewood costs you less extra than you would expect.</p>',
+ '<p>Those are Zillow typical values for @MON@, and the two bedroom row includes condos and townhomes. The gap shrinks as the house gets bigger. If you need four bedrooms, Lakewood costs you less extra than you would expect.</p>',
  '<p>Be careful with the monthly headlines in Bellflower. Only about 50 homes sell there in a month. Redfin had the median at about $822,000 through October and $774,000 through November. Homes did not lose $48,000 in a month. A different mix sold.</p>',
  '<h2>What is the difference in the monthly payment?</h2>',
  f'<p>On a typical three bedroom with 20% down at {RATE}%, principal and interest is about {m(round(pi(B["b3"])))} in Bellflower and {m(round(pi(L["b3"])))} in Lakewood. Taxes and insurance come on top. Try your own price in my <a href="/calculator">mortgage calculator</a>.</p>',
@@ -152,7 +156,7 @@ out(dict(slug='bellflower-vs-lakewood-where-to-buy',title='Bellflower vs Lakewoo
  '<p>Bellflower lists a city loan of up to $50,000, but the price cap on the page is $476,900, so call before you count on it. Lakewood has no city loan for buyers. State programs work in both. I keep the list current in <a href="/insights/down-payment-assistance-california">which down payment programs are open</a>, and there is a guide for <a href="/first-time-buyer-bellflower">a first home in Bellflower</a> and <a href="/first-time-buyer-lakewood">a first home in Lakewood</a>.</p>',
  '<h2>So which one would I pick?</h2>',
  '<ul><li><strong>Pick Bellflower</strong> if you want the lower price, a duplex, or a condo to start with.</li><li><strong>Pick Lakewood</strong> if you want a detached house, big parks and an easy home to resell.</li><li><strong>Look at both</strong> if you need four bedrooms. The gap is smaller than you think.</li></ul>']),
- faq=[dict(q='Is Lakewood more expensive than Bellflower?',a=f'Yes. A typical three bedroom is about {m(L["b3"])} in Lakewood and {m(B["b3"])} in Bellflower, based on Zillow values for October 2026.'),
+ faq=[dict(q='Is Lakewood more expensive than Bellflower?',a=f'Yes. A typical three bedroom is about {m(L["b3"])} in Lakewood and {m(B["b3"])} in Bellflower, based on Zillow values for @MON@.'),
   dict(q='Is Bellflower a good place to buy a first home?',a='It can be. Prices start lower than in Lakewood, and there are condos, townhomes and duplexes as well as houses. Walk the exact street at night and on a weekend before you decide.'),
   dict(q='What school district is Lakewood in?',a='Four of them, depending on the address: ABC Unified, Bellflower Unified, Long Beach Unified and Paramount Unified. The city says the districts run the schools, not the city.'),
   dict(q='Is Bellflower getting a Metro train?',a='A Bellflower stop is planned on the Southeast Gateway Line. Metro expects to finish the line around 2035. The project is in the design phase.')],
@@ -164,7 +168,7 @@ out(dict(slug='pico-rivera-vs-montebello-where-to-buy',title='Pico Rivera vs Mon
  description=f'Pico Rivera vs Montebello from a local realtor: a three bedroom is about {th(M["b3"]-P["b3"])} more in Montebello. See prices, payments, schools and trains.',
  category='Buyer Education',keyword='pico rivera vs montebello',city='pico-rivera',
  lede='One is the lower price for a real house. The other gives you hills, a train stop and more time to decide.',
- tldr=[f'Montebello costs more. A typical three bedroom is about {k(M["b3"])}, against {k(P["b3"])} in Pico Rivera (Zillow, October 2026).',
+ tldr=[f'Montebello costs more. A typical three bedroom is about {k(M["b3"])}, against {k(P["b3"])} in Pico Rivera (Zillow, @MON@).',
   f'That is about {m(round(pi(M["b3"])-pi(P["b3"]),-1))} a month more at {RATE}% with 20% down.',
   'Two bedrooms cost about the same in both cities.',
   'Homes take longer to sell in Montebello, a median of 58 days against 45, so you have more room to ask for things.',
@@ -173,7 +177,7 @@ out(dict(slug='pico-rivera-vs-montebello-where-to-buy',title='Pico Rivera vs Mon
  '<p>Buy in Pico Rivera if you want a detached house for the lowest price. Buy in Montebello if you want a condo, a home with a view, or a train to work, and you would like more time to decide.</p>',
  '<p>I have helped people buy in this area and the question comes up a lot, because the two cities touch. Here is how I compare <a href="/neighborhoods/pico-rivera">Pico Rivera</a> and <a href="/neighborhoods/montebello">Montebello</a>.</p>',
  '<h2>Is Pico Rivera or Montebello more expensive?</h2>','<p>Montebello, once you get past two bedrooms.</p>',cmp3('Pico Rivera','Montebello',0),
- '<p>Those are Zillow typical values for October 2026. Look at the last bedroom. Going from three to four costs about '+th(P['b4']-P['b3'])+' in Pico Rivera and about '+th(M['b4']-M['b3'])+' in Montebello. If you need a big house on a budget, that settles it.</p>',
+ '<p>Those are Zillow typical values for @MON@. Look at the last bedroom. Going from three to four costs about '+th(P['b4']-P['b3'])+' in Pico Rivera and about '+th(M['b4']-M['b3'])+' in Montebello. If you need a big house on a budget, that settles it.</p>',
  '<p>On actual sales the gap looks wider. Redfin had the median at about $739,000 in Pico Rivera and $852,000 in Montebello for the three months ending October 2026. Some of that is the hillside homes in Montebello pulling the number up.</p>',
  '<h2>What is the difference in the monthly payment?</h2>',
  f'<p>On a typical three bedroom with 20% down at {RATE}%, principal and interest is about {m(round(pi(P["b3"])))} in Pico Rivera and {m(round(pi(M["b3"])))} in Montebello. Taxes and insurance come on top. Run your own in my <a href="/calculator">mortgage calculator</a>.</p>',
@@ -194,8 +198,8 @@ out(dict(slug='pico-rivera-vs-montebello-where-to-buy',title='Pico Rivera vs Mon
  '<p>I found no city loan for buyers in either one, and neither is on the list for the LA County loan. State programs work in both. See <a href="/insights/down-payment-assistance-california">which down payment programs are open</a>, or read my guides to <a href="/first-time-buyer-pico-rivera">a first home in Pico Rivera</a> and <a href="/first-time-buyer-montebello">a first home in Montebello</a>.</p>',
  '<h2>So which one would I pick?</h2>',
  '<ul><li><strong>Pick Pico Rivera</strong> if you want a house with a yard and the lowest payment, or you need four bedrooms.</li><li><strong>Pick Montebello</strong> if you want a view, a condo, or the train, and you do not like bidding wars.</li><li><strong>Look at both</strong> if two bedrooms are enough. Prices are almost the same.</li></ul>']),
- faq=[dict(q='Is Montebello more expensive than Pico Rivera?',a=f'Yes, for most homes. A typical three bedroom is about {m(M["b3"])} in Montebello and {m(P["b3"])} in Pico Rivera (Zillow, October 2026). Two bedrooms are almost the same price.'),
-  dict(q='Is Pico Rivera a good place to buy a house?',a='If you want a detached house at a lower price, yes. About three in four homes there are detached houses, and a typical one costs about $750,000. Walk the exact street at different times before you write an offer.'),
+ faq=[dict(q='Is Montebello more expensive than Pico Rivera?',a=f'Yes, for most homes. A typical three bedroom is about {m(M["b3"])} in Montebello and {m(P["b3"])} in Pico Rivera (Zillow, @MON@). Two bedrooms are almost the same price.'),
+  dict(q='Is Pico Rivera a good place to buy a house?',a=f'If you want a detached house at a lower price, yes. About three in four homes there are detached houses, and a typical one costs about {th(Z["Pico Rivera"]["house"])}. Walk the exact street at different times before you write an offer.'),
   dict(q='Does Montebello or Pico Rivera have a train station?',a='Montebello has the Montebello/Commerce Metrolink station at 2000 Flotilla Street. Pico Rivera does not have its own station.'),
   dict(q='What school district is Pico Rivera in?',a='Mostly El Rancho Unified. The Montebello Gardens area in the north is in Montebello Unified. Confirm by address with the district.')],
  cta=dict(h='Torn between the two?',p='Send me your budget and where you work. I will tell you which one I would shop first, and why.',href='/zoom',label='Book my 15-min call'),
@@ -249,22 +253,24 @@ out(dict(slug='property-tax-when-you-buy-sell-or-inherit-los-angeles-county',tit
  sources=[dict(label='LA County Auditor-Controller: property tax questions',url='https://auditor.lacounty.gov/faqs/'),dict(label='LA County Treasurer and Tax Collector: annual bills',url='https://ttc.lacounty.gov/secured-property-taxes-general-information/'),dict(label='LA County Treasurer and Tax Collector: new property owners',url='https://ttc.lacounty.gov/new-property-owner/'),dict(label='California State Board of Equalization: Prop 19',url='https://www.boe.ca.gov/prop19/'),dict(label='Board of Equalization: family home rules, August 2026',url='https://www.boe.ca.gov/proptaxes/pdf/lta26026.pdf'),dict(label='Board of Equalization: family home value cap',url='https://www.boe.ca.gov/proptaxes/pdf/lta25009.pdf')]))
 
 # 6. Best cities to buy (rewrite of the May 2026 page: the old one ranked schools and quoted a 6.30% rate with no source)
-X=json.load(open(R+'/data/zillow-oct-2026.json'))['more']; A={**Z,**X}
+X=_Z['more']; A={**Z,**X}
 jump=lambda c:A[c]['b4']-A[c]['b3']
+B3=sorted((c for c in A if A[c]['b3']),key=lambda c:A[c]['b3']); U7=[c for c in B3 if A[c]['b3']<700000 and A[c]['county'][0]=='L']; NX=[c for c in B3 if A[c]['b3']>=700000][:2]
+O20=json.load(open(R+'/data/zillow-20-years.json'))['cities']
 row=lambda c,why:[link(c),k(A[c]['all']),why]
 out(dict(slug='best-socal-cities-to-buy-2026',published='2026-05-01',
  title='Best SoCal Cities to Buy a Home in 2026, by What You Need',h1='The best SoCal city to buy in <i>depends on what you need.</i>',
  description=f'The best LA and Orange County cities to buy in 2026, picked by need: lowest price, cheap fourth bedroom, near the beach, room to negotiate. Real prices.',
  category='Buyer Education',keyword='best socal cities to buy',
  lede='Pick the thing that matters most to you. Each list below starts with a real price and a reason.',
- tldr=[f'Lowest price for a three bedroom: Compton ({k(A["Compton"]["b3"])}), Pomona ({k(A["Pomona"]["b3"])}) and Paramount ({k(A["Paramount"]["b3"])}).',
+ tldr=[f'Lowest price for a three bedroom: {B3[0]} ({k(A[B3[0]]["b3"])}), {B3[1]} ({k(A[B3[1]]["b3"])}) and {B3[2]} ({k(A[B3[2]]["b3"])}).',
   f'Cheapest fourth bedroom: in Santa Fe Springs it adds about {th(jump("Santa Fe Springs"))}, and in Pico Rivera about {th(jump("Pico Rivera"))}. In Downey it adds about {th(jump("Downey"))}.',
   f'Near the beach for under $900,000: Long Beach, at about {k(A["Long Beach"]["all"])}.',
-  f'Lowest prices in Orange County: Stanton ({k(A["Stanton"]["all"])}), then Santa Ana ({k(A["Santa Ana"]["all"])}).',
+  f'Lowest prices in Orange County, outside the 55 and older communities: Stanton ({k(A["Stanton"]["all"])}), then Santa Ana ({k(A["Santa Ana"]["all"])}).',
   'Most room to negotiate: Montebello, where homes took a median of 58 days to sell this fall.'],
  body_html='\n'.join(['',
  f'<p>If price comes first, look at Compton, Paramount, <a href="/neighborhoods/norwalk">Norwalk</a> and <a href="/neighborhoods/pico-rivera">Pico Rivera</a>. If you want Orange County, start in Santa Ana or Stanton. If you want the ocean close by, Long Beach is the one most people can still reach.</p>',
- '<p>I do not believe in one ranked list. A buyer who needs four bedrooms and a buyer who works in Irvine should not get the same answer. So I split this by what you need. Prices are Zillow typical values for October 2026.</p>',
+ '<p>I do not believe in one ranked list. A buyer who needs four bedrooms and a buyer who works in Irvine should not get the same answer. So I split this by what you need. Prices are Zillow typical values for @MON@.</p>',
  '<h2>Where can you buy a three bedroom for the least?</h2>',
  T([['City','3 bedroom','4 bedroom']]+[[link(c),k(A[c]['b3']),k(A[c]['b4'])] for c in sorted(A,key=lambda c:A[c]['b3'])[:10]]),
  '<p>These are all LA County cities. Prices this close together mean the street matters more than the city name. Drive it on a weekday night and again on a Saturday before you decide.</p>',
@@ -274,6 +280,7 @@ out(dict(slug='best-socal-cities-to-buy-2026',published='2026-05-01',
  '<p>In Norwalk and Pico Rivera, some fourth bedrooms were added later. Ask for the permits. If the city never signed off on the room, a lender may not count it.</p>',
  '<h2>Which Orange County cities cost the least?</h2>',
  T([['City','Typical home','Why look']]+[row('Stanton','The lowest typical price in the north county'),row('Santa Ana','Older homes with character, and a city loan for first-time buyers'),row('La Habra','Next to Whittier, with a lower price than Fullerton or Brea'),row('Buena Park','Right at the county line, next to La Mirada'),row('Anaheim','The widest choice of homes, and a city loan for first-time buyers')]),
+ f'<p>Laguna Woods ({k(O20["Laguna Woods"]["now"])}) and Seal Beach ({k(O20["Seal Beach"]["now"])}) show low numbers too, because so many of their homes are in 55 and older communities.</p>',
  '<h2>Where can you live near the beach?</h2>',
  T([['City','Typical home','Why look']]+[row('Long Beach','The lowest price on the coast, with a lot of condos'),row('Huntington Beach','Surf, long beaches, mostly houses'),row('Costa Mesa','Close to the sand without the Newport price'),row('Redondo Beach','South Bay, at less than half of Manhattan Beach'),row('Newport Beach','The top of the market')]),
  f'<p>The gap is huge. A typical home in Long Beach is about {k(A["Long Beach"]["all"])}, and in Huntington Beach it is about {k(A["Huntington Beach"]["all"])}. A condo in Long Beach is often the first step for people who want the coast.</p>',
@@ -289,7 +296,7 @@ out(dict(slug='best-socal-cities-to-buy-2026',published='2026-05-01',
  '<p>If you are down to two, I may have already compared them: <a href="/insights/downey-vs-whittier-where-to-buy">Downey or Whittier</a>, <a href="/insights/downey-vs-norwalk-where-to-buy">Downey or Norwalk</a>, <a href="/insights/bellflower-vs-lakewood-where-to-buy">Bellflower or Lakewood</a>.</p>']),
  faq=[dict(q='What is the best city to buy a first home in Southeast LA?',a=f'It depends on your budget and commute. Norwalk and Pico Rivera are where I start with most first-time buyers, because a three bedroom runs about {th(A["Pico Rivera"]["b3"])} to {th(A["Norwalk"]["b3"])} and most homes are detached houses.'),
   dict(q='What is the cheapest beach city in LA or Orange County?',a=f'Long Beach, at about {m(A["Long Beach"]["all"])} for a typical home. Condos bring the price down more. Huntington Beach is about {m(A["Huntington Beach"]["all"])}.'),
-  dict(q='Where can I buy a house in Southern California for under $700,000?',a=f'In LA County, typical three bedrooms are under $700,000 in Compton, Pomona, Paramount, Azusa and La Puente. Several more cities are just above that, including Bell Gardens and Lynwood.'),
+  dict(q='Where can I buy a house in Southern California for under $700,000?',a=f'In LA County, typical three bedrooms are under $700,000 in {", ".join(U7[:-1])} and {U7[-1]}. Several more cities are just above that, including {NX[0]} and {NX[1]}.'),
   dict(q='Is 2026 a good time to buy in Southern California?',a=f'If the payment works and you plan to stay at least five years, yes. Rates are higher than last year, at {RATE}% the week of {RATE_WK}, so run the full monthly cost first. If it does not fit, waiting is fine.')],
  cta=dict(h='Want me to narrow it down?',p='Send me your budget, your commute and the one thing you will not give up. I will send back two or three cities.',href='/zoom',label='Book my 15-min call'),
  sources=[ZS,dict(label='Redfin: housing market pages, three months ending October 2026',url='https://www.redfin.com/city/12502/CA/Montebello/housing-market'),FM,dict(label='City of Santa Ana: My First Home',url='https://santa-ana.gov/my-first-home/'),dict(label='City of Anaheim: First-Time Homebuyer Program',url='https://www.anaheim.net/6695/First-Time-Homebuyer-Program')]))

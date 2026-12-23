@@ -51,10 +51,10 @@
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=39">
+<link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css?v=1">
+<link rel="stylesheet" href="/css/kb.css?v=40">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#E0ECA2;--th2:#E8F1B9">
@@ -129,7 +129,7 @@
       <a href="/valuation" class="btn-ghost">Home Valuation</a>
     </div>
   </div>
-  <a class="hero-shape" href="#map" aria-label="The outline of Valinda. Jump to the map.">
+  <a class="hero-shape" href="#map" aria-label="The real community boundary of Valinda. Jump to the map.">
       <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18.9,7.7 3.3,24.7 2,26.8 2.4,27.3 3.7,27.4 3.7,28.1 4.5,28.2 4.5,27.5 6.1,27.6 5.2,39 7.4,39.2 7.5,37.8 9.8,38 9.9,36.3 12.1,36.5 11.9,39.5 14.1,39.7 14.3,37.7 16.5,37.9 18.1,38.3 18,40 24.6,40.4 23.3,56.3 39.7,57.5 37.5,83.4 43.7,83.6 45.4,84 70.8,92.3 84.5,94 85.9,89.5 89.5,78.4 91.2,74.3 90.9,73.8 90.6,74.3 88.6,70.5 89.1,70.2 88.5,69.4 88.1,68.1 86.2,65.1 84.7,63.5 82.9,62.3 78.9,60.5 61.5,58.9 61.7,54.7 60.8,49.2 60.6,46 60.9,43.5 63,35.9 63.2,32.1 67.4,32.4 68.9,32.2 70.7,32.3 74.7,31.8 77.4,31.1 77.2,29.9 77.6,29.6 78.2,29.6 79.4,27.6 79.3,27 80.6,26.5 84.1,24.4 86.3,24.1 89.7,24.1 90.4,23.5 92.2,23.3 92.2,22 93.7,22 93.7,19.6 92.3,19.6 92.2,12.6 98,12.6 98,9.8 75,9.5 75,7.3 73.4,7.2 73.4,6.7 63.5,6.5 63.3,18.1 43.3,17.8 43.4,12 52.1,12.2 52,9.1 40.5,9.1 40.5,10.4 42.3,10.5 42.3,12 30.2,11.9 30.2,9.1 29.1,9.1 29.1,6.1 20.4,6 18.9,7.7Z" fill-rule="evenodd"/></svg>
       <span>The real community boundary</span>
     </a>
@@ -270,7 +270,7 @@
     </div>
     <script type="application/json" id="hubSchools">[[-117.94297,34.04808,"Baldwin Academy","elementary"],[-117.92173,34.03227,"Grandview, College Preparatory Academy","middle"],[-117.92874,34.02797,"Wing Lane Elementary","elementary"],[-117.93,34.03684,"Valinda School of Academics","elementary"]]</script>
     <script type="application/json" id="hubPlaces">[[-117.92059,34.03128,"Rimgrove Park","park","Park"]]</script>
-    <div class="svc-map svc-map-mini" data-servicemap data-focus="valinda" aria-label="Map of Valinda: schools, parks, places and nearby cities"></div>
+    <div class="svc-map svc-map-mini" data-servicemap data-focus="valinda" role="group" aria-label="Map of Valinda: schools, parks, places and nearby cities"></div>
     <div class="hub-card hub-schools reveal">
       <h3>4 public schools inside the Valinda boundary</h3>
       <div class="hub-sch"><div class="hub-sch-n" style="background:#FDE99B"><b>3</b><span><i class="hub-lvl hub-lvl-elementary"></i>Elementary</span></div><div class="hub-sch-n" style="background:#D1EEF9"><b>1</b><span><i class="hub-lvl hub-lvl-middle"></i>Middle</span></div></div>
@@ -302,7 +302,7 @@
       </details>
       <details class="faq-item" data-crash>
         <summary>How much did Valinda home prices drop in the last crash?</summary>
-        <p>The typical Valinda home fell 47%, from $478,000 in January 2007 to $254,000 in June 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in May 2018. That is when most cities around here got there too. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
+        <p>The typical Valinda home fell 47%, from $474,000 in January 2007 to $252,000 in June 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in May 2018. That is when most cities around here got there too. <a href="/insights/home-values-since-2006-los-angeles-orange-county">See every city side by side</a>.</p>
       </details>
       <details class="faq-item">
         <summary>How many public schools are in Valinda?</summary>
@@ -340,8 +340,8 @@
   <div class="cta-blob cta-blob-1"></div>
   <div class="cta-blob cta-blob-2"></div>
   <div class="cta-card cta-card-cal reveal">
-    <iframe src="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
-    <script src="https://api.jtek.pro/js/form_embed.js" type="text/javascript"></script>
+    <iframe data-booking="https://api.jtek.pro/widget/booking/28f2ayq3SHijgkHqCXwW" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:720px" scrolling="no" id="28f2ayq3SHijgkHqCXwW_cta" title="Book a Call with Jesse"></iframe>
+    <script src="/js/booking.js?v=1" defer></script>
   </div>
 </section>
 
@@ -392,7 +392,7 @@
       </div>
     </div>
     <div class="f-col">
-      <h4>For Buyers</h4>
+      <h4 aria-level="2">For Buyers</h4>
       <a href="/buyer">Buyer Guide</a>
       <a href="/move">Move Up Quiz</a>
       <a href="/guide">5-Mistakes Guide</a>
@@ -402,7 +402,7 @@
       <a href="/rates">Rate Alerts</a>
     </div>
     <div class="f-col">
-      <h4>For Sellers</h4>
+      <h4 aria-level="2">For Sellers</h4>
       <a href="/seller">Seller Guide</a>
       <a href="/valuation">Valuation</a>
       <a href="/seller-net">Net Proceeds Calculator</a>
@@ -410,7 +410,7 @@
       <a href="/sellers">Why Sell with Jesse</a>
     </div>
     <div class="f-col">
-      <h4>Resources</h4>
+      <h4 aria-level="2">Resources</h4>
       <a href="/about">About Jesse</a>
       <a href="/services">Services</a>
       <a href="/reviews">Reviews</a>
@@ -518,7 +518,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
       "name": "How much did Valinda home prices drop in the last crash?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The typical Valinda home fell 47%, from $478,000 in January 2007 to $254,000 in June 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in May 2018. That is when most cities around here got there too. See every city side by side."
+        "text": "The typical Valinda home fell 47%, from $474,000 in January 2007 to $252,000 in June 2012. That was a bigger drop than the middle city in LA and Orange County (39%). Prices got back to the old high in May 2018. That is when most cities around here got there too. See every city side by side."
       }
     }
   ]
@@ -589,7 +589,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 </script>
 
 <script src="/js/citypay.js?v=4" defer></script>
-<script src="/js/servicemap.js?v=13" defer></script>
+<script src="/js/servicemap.js?v=14" defer></script>
 <script src="/js/cityhub.js?v=3" defer></script>
 <script src="/js/header.js?v=4" defer></script>
 </body>

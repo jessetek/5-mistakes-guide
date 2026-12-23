@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """What happens to the house in a divorce? (2026-12-15). Read that day: California Courts self-help (dividing property; served papers and the standard restraining orders), BOE change in ownership FAQ (R&T 63), IRS Pub 504 and 523, San Mateo County transfer tax exemptions.
-Buyout math: typical Downey home from data/zillow-buy-years.json, a made-up $420,000 loan, 7.23% (Freddie Mac, Dec 10 2026). Refresh the rate when it moves by half a point."""
+Buyout math: typical Downey home from data/zillow-buy-years.json, a made-up $420,000 loan, 7.15% (Freddie Mac, Dec 17 2026). Refresh the rate when it moves by half a point."""
 import json, os
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = json.load(open(R + '/data/zillow-buy-years.json'))['cities']['Downey']
 def T(rows): return '<table>\n' + '\n'.join('<tr>' + ''.join(f'<{"th" if n == 0 else "td"}>{c}</{"th" if n == 0 else "td"}>' for c in x) + '</tr>' for n, x in enumerate(rows)) + '\n</table>'
@@ -19,7 +19,7 @@ body = f"""
 <h2>How do you figure out a buyout?</h2>
 <p>You need two numbers: what it would sell for today, and what you owe. Here's a typical <a href="/neighborhoods/downey">Downey</a> home, with a loan I made up:</p>
 {T([['', 'Amount'], ['What it would sell for', d(V)], ['What’s left on the loan', d(L)], ['Equity', d(eq)], ['Half of the equity', d(half)], ['New loan to keep the house', d(new)]])}
-<p>The person who stays needs a new loan that pays off the old one and pays the other person. That's where it gets hard. If the old loan was at 3%, the payment was about {d(round(pay(L, 3), -1))} a month before taxes and insurance. The new one, at 7.23% (the average the week of December 10, 2026), is about {d(round(pay(new, 7.23), -1))}. And now it has to work on one income.</p>
+<p>The person who stays needs a new loan that pays off the old one and pays the other person. That's where it gets hard. If the old loan was at 3%, the payment was about {d(round(pay(L, 3), -1))} a month before taxes and insurance. The new one, at 7.15% (the average the week of December 17, 2026), is about {d(round(pay(new, 7.15), -1))}. And now it has to work on one income.</p>
 <p>So before you fight for the house, have a lender run your income alone. I've got a page on <a href="/insights/income-needed-to-buy-a-house-los-angeles-orange-county">the income it takes in each city</a> that gives you a quick idea.</p>
 <h2>What would you each get if you sell?</h2>
 <p>Take the same house. It sells for {d(V)}, you pay off {d(L)}, and it costs about 5.7% to sell, or {d(cost)}. That leaves {d(net)}, so about {d(net / 2)} each. You can put your own numbers in my <a href="/seller-net">net sheet</a>.</p>
@@ -50,4 +50,4 @@ json.dump(dict(slug='selling-house-in-a-divorce-california', published='2026-12-
  cta=dict(h='Want one honest number for both of you?', p='Send me the address. I will send the same report to both sides, with what it would sell for and what it would cost to sell.', href='/valuation', label='Get the number'),
  sources=[dict(label='California Courts: property and debts in a divorce', url=PR), dict(label='California Courts: rules once you are served', url=SV), dict(label='California Board of Equalization: change in ownership', url=BOE), dict(label='IRS Publication 504: divorced or separated', url=P504), dict(label='IRS Publication 523: selling your home', url=P523), dict(label='San Mateo County: transfer tax exemptions', url=SM), dict(label='Zillow Home Value Index by city', url='https://www.zillow.com/research/data/')]),
  open(R + '/drafts/selling-house-in-a-divorce-california.json', 'w'), ensure_ascii=False, indent=1)
-print(V, eq, half, new, pay(L, 3), pay(new, 7.23), cost, net)
+print(V, eq, half, new, pay(L, 3), pay(new, 7.15), cost, net)

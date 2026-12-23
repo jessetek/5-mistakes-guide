@@ -258,7 +258,19 @@ def qc(paths):
             hit = rx.search(s if 'Rating' in rx.pattern else scan)
             if hit:
                 (warns if 'guarantee' in rx.pattern else fails).append(f'{name}: {why} ("{hit.group(0)}")')
-        if re.search(r'\$97\b', vis):
+        # damage a script can leave behind (both were live on city guides until 2026-12-23)
+        raw = re.search(r'&lt;/?(?:a|b|p|strong|em|span|br|div)\b', re.sub(r'<(script|style|pre|code)\b.*?</\1>', '', s, flags=re.S))
+        if raw:
+            fails.append(f'{name}: raw code shows as text ("{raw.group(0)}")')
+        mon = '(?:January|February|March|April|May|June|July|August|September|October|November|December)'
+        bad = re.search(rf'\bat {mon} (?:million|thousand)|\b{mon} \(\$[\d,]+\)|\$[\d,]+ \(\$[\d,]+\)(?=,| and )|\$\$|\$NaN|\$None|\bundefined\b', vis)
+        if bad:
+            fails.append(f'{name}: garbled number ("{vis[max(0, bad.start() - 30):bad.end() + 30].strip()}")')
+        if 'fonts.googleapis.com' in s and not (f.stem in OWN_LOOK or f.stem in UTILITY):
+            warns.append(f'{name}: loads Google Fonts, use /css/fonts.css')
+        if re.search(r'<iframe[^>]*(?<!data-booking=")src="https://api\.jtek\.pro/widget/booking', s):
+            warns.append(f'{name}: booking calendar loads right away, use data-booking and /js/booking.js')
+        if re.search(r'\$97(?![\d,])', vis):
             fails.append(f'{name}: $97 appears')
         own, util = f.stem in OWN_LOOK, f.stem in UTILITY
         # page structure

@@ -19,6 +19,14 @@ def fair(slug, n):
     z = ZIPS[slug].split(); a, b, c = (sum(FP[x][i] for x in z) for i in (0, 1, 4)); g = round((a / b - 1) * 100)
     last = 'It barely changed in the last year' if abs(g) <= 1 else f'It went {"up" if g > 0 else "down"} {abs(g)}% in the last year'
     return (f'How hard is it to insure a home in {n}?', f'It depends on the house and its wildfire score, so get a quote in the first days of escrow. One sign to watch: in the {n} ZIP code{"s" if len(z) > 1 else ""} I counted, the state backup plan, called the FAIR Plan, had {a:,} home policies in September 2026, up from {c:,} in 2022. {last}.')
+# Extra answers for one city only, for a search it already shows up for. Never copy one of these to another city.
+LAW = ('California Civil Code 1102', 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102')
+def extra(slug, d):
+    if slug != 'santa-ana': return []
+    return [('Can I sell my house as is in Santa Ana?', 'Yes. As is means you sell the house in the shape it is in and you do not plan to make repairs. You still have to tell the buyer what you know is wrong with it. California has a disclosure form for that, and a seller cannot skip it, even when the contract says as is. '
+             'You can take one cash offer, or list the house as is and let more buyers see it. I can price both for you, so you see what each one leaves you. <a href="/insights/cash-offer-vs-listing-your-house-los-angeles">Compare a cash offer with listing</a>.'),
+            ('How fast can I sell my house in Santa Ana?', f'A cash sale can close in a few weeks, since there is no loan to wait for. On the open market, plan on about {d} days to find a buyer and 30 to 45 days of escrow after that. If you have a date you need to be out by, tell me first and we work back from it. '
+             '<a href="/seller-net">See what you would walk away with</a>.')]
 def name(slug):
     s = (PUB / f'neighborhoods/{slug}.html').read_text()
     return C[slug]['redfin_name'].replace(', CA', '') if slug in C else re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)[1]
@@ -30,7 +38,7 @@ for slug, v in C.items():
     near = [x for x in dict.fromkeys(re.findall(r'href="/neighborhoods/([a-z-]+)"', rel)) if x in C and x != slug][:5]
     less = [x for x in near if C[x]['median_sale_price'] < p]; more = [x for x in near if C[x]['median_sale_price'] > p]
     sh = lambda xs: join([f"{name(x)} ({k1(C[x]['median_sale_price'])})" for x in sorted(xs, key=lambda x: C[x]['median_sale_price'])])
-    cmpq = f'The median in {n} is {k1(p)}. ' + (f'Homes cost less in {sh(less)}. ' if less else 'It is the lowest priced city in the table above. ') + (f'They cost more in {sh(more)}.' if more else 'It is the highest priced city in the table above.')
+    cmpq = f'The median in {n} is {k1(p)}. ' + (f'Homes cost less in {sh(less)}. ' if less else 'It is the lowest priced city in the table above. ') + (f'Homes cost more in {sh(more)}.' if more else 'It is the highest priced city in the table above.')
     pace = 'That is faster than most cities I track' if d <= MID - 5 else 'That is slower than most cities I track' if d >= MID + 5 else 'That is close to normal for the cities I track'
     if p <= FHA_TOP:
         cash = (f'At the median price of {k1(p)}, 3.5% down is about {k1(p * .035)}. Add 2% to 3% for closing costs and you need about {k1(p * .055)} to {k1(p * .065)} in cash. '
@@ -45,12 +53,13 @@ for slug, v in C.items():
         faq=[(f'How much does a home cost in {n}?', f'The median sale price is {usd(p)} for all home types, in the {PERIOD}. {v["homes_sold_november"]} homes sold there in November.'),
              (f'How do {n} home prices compare with other cities?', cmpq),
              (f'How long does it take to sell a home in {n}?', f'About {d} days to find a buyer, going by the median. {pace}. Then plan on 30 to 45 days of escrow if the buyer has a loan.'),
+             *extra(slug, d),
              (f'How much money do I need to buy in {n}?', cash),
              *[x for x in (byzip(slug), crash(slug)) if x],
              *([fair(slug, n)] if slug in ZIPS else []),
              (f'What is my home in {n} worth?', 'Send me the address. I compare it by hand with homes that sold near you and send you a price range within 24 hours. An online estimate has not seen the inside of your home.')],
         more=[(u, t) for u, t in ((f'/first-time-buyer-{slug}', f'First-time buyer guide'), (f'/sell-over-asking-{slug}', 'Selling guide'), ('/about', 'About Jesse')) if (PUB / (u[1:] + '.html')).exists()] + ([('/insights/downey-housing-market', 'Downey housing market')] if slug == 'downey' else []) + [('/valuation', 'Get my home value'), ('/calculator', 'Mortgage calculator')],
-        src=[(f'Redfin: {n}', v['url'])] + ([('Zillow home value index', 'https://www.zillow.com/research/data/')] if crash(slug) else []) + [FM] + ([('California FAIR Plan policies by ZIP code', 'https://www.cfpnet.com/key-statistics-data/')] if slug in ZIPS else []))
+        src=[(f'Redfin: {n}', v['url'])] + ([LAW] if extra(slug, d) else []) + ([('Zillow home value index', 'https://www.zillow.com/research/data/')] if crash(slug) else []) + [FM] + ([('California FAIR Plan policies by ZIP code', 'https://www.cfpnet.com/key-statistics-data/')] if slug in ZIPS else []))
     b = block(page).replace('calc-answers:start (seo-engine/tools/build_calc_answers.py)', 'city-faq:start (seo-engine/tools/build_city_faq.py)').replace('calc-answers:end', 'city-faq:end')
     s = re.sub(r'<!-- city-faq:start.*?<!-- city-faq:end -->\n', '', s, flags=re.S)
     # the old hidden-only questions

@@ -72,3 +72,6 @@ and delete it here, so this file stays short.
 - (2026-12-23) The 23 city pages have city-only market sections (`seo-engine/data/city_copy_market.py`) and every price is a token, so a refresh cannot leave an old number. All 23 pass the 1,000 word gate.
 - (2026-12-23) "Sell my house fast Downey" had the most impressions near page 1 (positions 7 to 13). `selling-a-house-in-downey-timeline` now answers it first. Check its position around 2027-01-20 before changing it again.
 - (2026-12-23) gsc_snapshot.py failed on the Macs because Python had no certificate list. Fixed in the script. QC no longer flags pages with their own design or the error and tool pages (lists at the top of `qc()` in engine.py).
+- (2026-12-23) 46 city guides showed raw link code (`<a href=`) as text, because the FAQ builder escaped answers that hold links. Fixed in `links()` in build_calc_answers.py. QC now fails on raw code and on garbled numbers ("91006 is at November million").
+- (2026-12-23) A number refresh must also rebuild what repeats the number: ranks, cards, the RSS feed, FAQ, calculators. 98 guides had November rents with October ranks. The full order is in SKILL.md step 2.
+- (2026-12-23) Zillow stopped publishing rent for La Puente and Maywood, so those two guides keep October 2026 rent with its date. That is correct.

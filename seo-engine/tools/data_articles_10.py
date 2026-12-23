@@ -5,7 +5,7 @@ Update every month or two: refresh both data files, change MONTH, run this, then
 import json, os, csv, datetime as dt, statistics as st
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); PUB = os.path.join(os.path.dirname(R), 'public')
 J = json.load(open(R + '/data/zillow-zips.json')); Z = {z: v for z, v in J['zips'].items() if v['now'] and v['y1']}; RF = json.load(open(R + '/data/redfin-city-stats.json'))
-MONTH = 'October 2026'; assert J['month'] == '2026-10-31'
+MONTH = 'November 2026'; assert J['month'] == '2026-11-30'
 k = lambda v: f'${v/1e6:.2f}M' if v >= 999500 else f'${round(v/1000):,}K'; m = lambda v: f'${v:,.0f}'; th = lambda v: m(round(v / 1000) * 1000)
 p1 = lambda v: (v['now'] / v['y1'] - 1) * 100; sg = lambda x, d=1: ('+' if round(x, d) > 0 else '-' if round(x, d) < 0 else '') + f'{abs(x):.{d}f}%'
 p10 = lambda v: sg((v['now'] / v['y10'] - 1) * 100, 0) if v['y10'] else 'n/a'
@@ -44,7 +44,7 @@ body = f"""
 <h2>Every Orange County ZIP code</h2>
 {tab(sorted(oc))}
 <h2>Can I use this table?</h2>
-<p>Yes. <a href="{CSV}" download>Download it as a spreadsheet</a>. It also has October 2021 and the value for single family homes only. Please credit Zillow for the values and link here for the table.</p>
+<p>Yes. <a href="{CSV}" download>Download it as a spreadsheet</a>. It also has November 2021 and the value for single family homes only. Please credit Zillow for the values and link here for the table.</p>
 """
 desc = f'Typical home values for {N} ZIP codes in LA and Orange County, with the 1 year and 10 year change. Downey, Whittier, Long Beach and the rest.'
 save(dict(slug=SLUG, published='2026-12-15', title='Home Values by ZIP Code: LA and Orange County, 2026', h1='What homes are worth <i>in your ZIP code.</i>', description=desc, category='Market', keyword='home values by zip code',
@@ -56,10 +56,10 @@ save(dict(slug=SLUG, published='2026-12-15', title='Home Values by ZIP Code: LA 
   dict(q='What is the most expensive ZIP code in LA or Orange County?', a=f"{hi[0]} in {Z[hi[0]]['city']}, where the typical home is about {k(Z[hi[0]]['now'])}. In LA County it is {next(z for z in hi if z in la)} in {Z[next(z for z in hi if z in la)]['city']}."),
   dict(q='Which ZIP codes in LA County have the cheapest homes?', a=f"The high desert. {lo[0]}, {lo[1]} and {lo[2]}, around Palmdale and Lancaster, are the lowest on the list, at about {th(Z[lo[0]]['now'])} to {th(Z[lo[2]]['now'])}.")],
  cta=dict(h='Want the number for your house?', p='Send me the address. I compare it with homes that sold near you and send you a price range within 24 hours.', href='/valuation', label='Get a home value report'), sources=[SRC],
- schema_extra=[{'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Typical home values by ZIP code, LA and Orange County, October 2026', 'description': desc + ' Values are Zillow Home Value Index.', 'url': f'https://jessetek.net/insights/{SLUG}', 'temporalCoverage': '2016-10/2026-10', 'spatialCoverage': 'Los Angeles County and Orange County, California', 'isBasedOn': SRC['url'], 'isAccessibleForFree': True, 'creator': {'@type': 'Person', '@id': 'https://jessetek.net/about#jesse', 'name': 'Jesse Onate'}, 'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': 'https://jessetek.net' + CSV}]}]))
+ schema_extra=[{'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Typical home values by ZIP code, LA and Orange County, November 2026', 'description': desc + ' Values are Zillow Home Value Index.', 'url': f'https://jessetek.net/insights/{SLUG}', 'temporalCoverage': '2016-11/2026-11', 'spatialCoverage': 'Los Angeles County and Orange County, California', 'isBasedOn': SRC['url'], 'isAccessibleForFree': True, 'creator': {'@type': 'Person', '@id': 'https://jessetek.net/about#jesse', 'name': 'Jesse Onate'}, 'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': 'https://jessetek.net' + CSV}]}]))
 
 # 2. The Downey market
-B = json.load(open(R + '/data/zillow-oct-2026.json'))['cities']['Downey']; NEAR = sorted([c for c in ('downey', 'norwalk', 'bellflower', 'whittier', 'cerritos', 'pico-rivera', 'lakewood', 'montebello', 'la-mirada', 'long-beach') if c in RF['cities']], key=lambda c: -RF['cities'][c]['median_sale_price'])
+B = json.load(open(R + '/data/zillow-cities.json'))['cities']['Downey']; NEAR = sorted([c for c in ('downey', 'norwalk', 'bellflower', 'whittier', 'cerritos', 'pico-rivera', 'lakewood', 'montebello', 'la-mirada', 'long-beach') if c in RF['cities']], key=lambda c: -RF['cities'][c]['median_sale_price'])
 M = J['downey_months']; ks = sorted(M); now, yr = M[ks[-1]], M[ks[-13]]; last = ks[-13:]; low = min(last[:], key=lambda d: M[d]); d = RF['cities']['downey']; PER = RF['period']
 assert D0['now'] > D1['now'] > D2['now']; assert D1['house'] > D0['house']   # the copy says so
 name = lambda s: dt.date(int(s[:4]), int(s[5:]), 1).strftime('%B %Y'); assert now == max(M.values())
@@ -90,7 +90,7 @@ body2 = f"""
 """
 save(dict(slug='downey-housing-market', published='2026-12-15', title='Downey Housing Market: Home Prices by Month and ZIP Code', h1='The Downey housing market, <i>in plain numbers.</i>',
  description=f"The typical Downey home is worth about {th(now)}. See prices month by month, the three ZIP codes side by side, and how long homes take to sell.", category='Market', keyword='downey housing market', city='downey', related=None,
- lede=f'What homes are worth, what they sell for, and how fast they go. Numbers through {MONTH}.',
+ lede=f'What homes are worth, what they sell for, and how fast they go. Sales and home values through {MONTH}.',
  tldr=[f"The typical Downey home is about {th(now)}, up {sg((now / yr - 1) * 100).strip('+')} in a year.", f"The median sale was {m(d['median_sale_price'])}, and it took {d['median_days_on_market']} days to find a buyer.", f"90240 is the highest ZIP at {k(D0['now'])}. 90242 is the lowest at {k(D2['now'])}."],
  body_html=body2, faq=[
   dict(q='What is the median home price in Downey, CA?', a=f"{m(d['median_sale_price'])} for homes that sold in the {PER}, from Redfin. Zillow puts the typical home at about {th(now)} in {MONTH}."),

@@ -15,13 +15,14 @@ CLV = ('Clever: California commission survey, August 2026', 'https://listwithcle
 ESC = ('Neighborhood Escrow: published fees', 'https://www.neighborhoodescrow.com/fees/')
 TIT = ('Grey Square: title insurance cost', 'https://www.greysq.com/blog/title-insurance-california-los-angeles')
 IRS = ('IRS Topic 701: sale of your home', 'https://www.irs.gov/taxtopics/tc701')
-ZIL = ('Zillow Home Value Index and Rent Index, October 2026', 'https://www.zillow.com/research/data/')
+_ZMON = __import__('datetime').date.fromisoformat(json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'zillow-rent-condo.json')))['month']).strftime('%B %Y')   # month of the Zillow file
+ZIL = (f'Zillow Home Value Index and Rent Index, {_ZMON}', 'https://www.zillow.com/research/data/')
 AUD = ('LA County Auditor-Controller: property tax', 'https://auditor.lacounty.gov/faqs/')
 A = lambda u, t: f'<a href="{u}">{t}</a>'
 
 P = [600000, 750000, 900000, 1000000]
 
-_Z = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'zillow-rent-condo.json')))['cities']      # October 2026
+_Z = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'zillow-rent-condo.json')))['cities']
 CONDO = [(c, round(_Z[c]['condo']['now'] / 1000) * 1000, round(_Z[c]['rent']['now'])) for c in ('Downey', 'Norwalk', 'Whittier', 'La Mirada', 'La Habra', 'Long Beach', 'Montebello', 'Lakewood')]
 _V = {c: (v, r) for c, v, r in CONDO}
 PAGES = {
@@ -57,7 +58,7 @@ PAGES = {
    ('Which city near Downey is closest between renting and buying?', f'La Habra and Montebello. In La Habra the loan payment on a typical condo is about {usd(pay(_V["La Habra"][0]*.8))} and the typical rent is {usd(_V["La Habra"][1])}. Lakewood looks even closer, but many of its rentals are whole houses. Taxes, insurance and HOA dues still go on top of the loan.'),
    ('Should I wait for rates to drop?', 'Nobody knows where rates go next. If the payment works today and you plan to stay, you can refinance later if rates fall. If the payment does not work today, keep renting and save. I will tell you the same thing on a call.'),
    ('What does renting let me keep?', 'Your down payment and your freedom to move. The calculator counts what that money could earn if you invested it instead, which most rent vs buy tools leave out.')],
-  more=[('/insights/rent-vs-buy-by-city-los-angeles-orange-county', 'Rent next to own in 115 cities'), ('/insights/condo-vs-house-prices-los-angeles-orange-county', 'Condo and house prices by city'), ('/first-time-buyer-downey', 'First home in Downey'), ('/first-time-buyer-norwalk', 'First home in Norwalk'), ('/calculator', 'Mortgage calculator')], src=[FM, ZIL]),
+  more=[('/insights/rent-vs-buy-by-city-los-angeles-orange-county', 'Rent next to own in 112 cities'), ('/insights/condo-vs-house-prices-los-angeles-orange-county', 'Condo and house prices by city'), ('/first-time-buyer-downey', 'First home in Downey'), ('/first-time-buyer-norwalk', 'First home in Norwalk'), ('/calculator', 'Mortgage calculator')], src=[FM, ZIL]),
 }
 CFPB = ('CFPB: what happens when a lender checks your credit', 'https://www.consumerfinance.gov/ask-cfpb/what-exactly-happens-when-a-mortgage-lender-checks-my-credit-en-2005/')
 NARB = ('NAR: guide to written buyer agreements', 'https://www.nar.realtor/the-facts/consumer-guide-to-written-buyer-agreements')
@@ -150,12 +151,14 @@ PAGES.update({
    ('What should I do first?', 'Check your credit for free, stop opening new accounts and put your pay stubs, W-2s and bank statements in one folder. Then get pre-approved before you look at homes.')],
   more=[('/pre-approval', 'How pre-approval works'), ('/insights/down-payment-assistance-california', 'Down payment programs'), ('/calculator', 'Mortgage calculator'), ('/insights/la-county-closing-costs-2026', 'Closing costs, line by line')], src=[FHA, VA]),
 })
-CSS = '''<style>.ca{padding:72px 22px;background:transparent}.ca-in{max-width:820px;margin:0 auto}.ca h2{font-size:clamp(28px,4.4vw,40px);line-height:1.12;letter-spacing:-.03em;font-weight:600;margin:0 0 16px}.ca p{font-size:17px;line-height:1.6;margin:0}.ca-card{background:#fff;border-radius:22px;padding:26px;margin-top:26px;box-shadow:0 1px 2px rgba(30,25,15,.05),0 10px 30px rgba(30,25,15,.06)}.ca table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4}.ca th,.ca td{text-align:left;padding:13px 10px;border-bottom:1px solid #e9e5de;vertical-align:top}.ca tr:last-child td{border-bottom:0}.ca td:first-child{font-weight:600}.ca .ca-note{font-size:14px;margin-top:14px;opacity:.75}.ca h3{font-size:20px;line-height:1.3;letter-spacing:-.015em;font-weight:600;margin:0 0 8px}.ca-q+.ca-q{margin-top:26px;padding-top:26px;border-top:1px solid #e9e5de}.ca-more{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.ca-more a{background:#fff;border-radius:999px;padding:12px 18px;font-size:15px;font-weight:500;color:inherit;text-decoration:none;box-shadow:0 1px 2px rgba(30,25,15,.08)}.ca-more a:hover{text-decoration:underline}.ca .ca-src{font-size:14px;margin-top:24px}.ca .ca-src a{color:inherit;text-decoration:underline;text-underline-offset:3px}@media(max-width:640px){.ca{padding:52px 18px}.ca-card{padding:20px 16px}.ca table{font-size:14px}.ca th,.ca td{padding:11px 6px}}</style>'''
+CSS = '''<style>.ca{padding:72px 22px;background:transparent}.ca-in{max-width:820px;margin:0 auto}.ca h2{font-size:clamp(28px,4.4vw,40px);line-height:1.12;letter-spacing:-.03em;font-weight:600;margin:0 0 16px}.ca p{font-size:17px;line-height:1.6;margin:0}.ca-card{background:#fff;border-radius:22px;padding:26px;margin-top:26px;box-shadow:0 1px 2px rgba(30,25,15,.05),0 10px 30px rgba(30,25,15,.06)}.ca table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4}.ca th,.ca td{text-align:left;padding:13px 10px;border-bottom:1px solid #e9e5de;vertical-align:top}.ca tr:last-child td{border-bottom:0}.ca td:first-child{font-weight:600}.ca .ca-note{font-size:14px;margin-top:14px;opacity:.75}.ca h3{font-size:20px;line-height:1.3;letter-spacing:-.015em;font-weight:600;margin:0 0 8px}.ca-q+.ca-q{margin-top:26px;padding-top:26px;border-top:1px solid #e9e5de}.ca-more{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.ca-more a{background:#fff;border-radius:999px;padding:12px 18px;font-size:15px;font-weight:500;color:inherit;text-decoration:none;box-shadow:0 1px 2px rgba(30,25,15,.08)}.ca-more a:hover{text-decoration:underline}.ca .ca-src{font-size:14px;margin-top:24px}.ca .ca-q a{color:inherit;font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.ca .ca-src a{color:inherit;text-decoration:underline;text-underline-offset:3px}@media(max-width:640px){.ca{padding:52px 18px}.ca-card{padding:20px 16px}.ca table{font-size:14px}.ca th,.ca td{padding:11px 6px}}</style>'''
 e = lambda s: html.escape(s, quote=False)
+def links(b):   # an answer may hold <a> links; everything else is escaped
+    return ''.join(x if re.fullmatch(r'<a href="[^"<>]*">|</a>', x) else e(x) for x in re.split(r'(<a href="[^"<>]*">|</a>)', b))
 def block(d):
     hd, rows = d['table']
     t = '<table><thead><tr>' + ''.join(f'<th scope="col">{e(x)}</th>' for x in hd) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{e(c)}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table>'
-    q = ''.join(f'<div class="ca-q"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in d['faq'])
+    q = ''.join(f'<div class="ca-q"><h3>{e(a)}</h3><p>{links(b)}</p></div>' for a, b in d['faq'])
     ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'dateModified': '2026-12-15', 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': b}} for a, b in d['faq']]}
     return (f'<!-- calc-answers:start (seo-engine/tools/build_calc_answers.py) -->\n{CSS}\n<section class="ca" aria-labelledby="ca-h"><div class="ca-in">\n<h2 id="ca-h">{e(d["h"])}</h2>\n<p>{e(d["lead"])}</p>\n'
             f'<div class="ca-card">{t}<p class="ca-note">{e(d["note"])}</p></div>\n<div class="ca-card">{q}</div>\n'

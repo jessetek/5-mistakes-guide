@@ -23,7 +23,7 @@ def zips(slug):   # cities with two or more ZIP codes: what each one is worth
     if len(z) < 2 or slug == 'los-angeles': return None
     n = z[0][1]['city']; r = lambda v: k(v['now']); part = [f'{c} ({r(v)})' for c, v in z]; gap = z[0][1]['now'] - z[-1][1]['now']
     txt = (f"{z[0][0]} is the highest at {r(z[0][1])}, and {z[1][0]} is at {r(z[1][1])}." if len(z) == 2 else f"From highest to lowest: {', '.join(part[:-1])} and {part[-1]}.")
-    return (f'How do {n} home values compare by ZIP code?', f"{txt} That is the typical home in October 2026, houses and condos together, and the gap from top to bottom is about {k(gap)}. <a href=\"/insights/home-values-by-zip-code-los-angeles-orange-county\">See every ZIP code</a>.")
+    return (f'How do {n} home values compare by ZIP code?', f"{txt} That is the typical home in {dt.date.fromisoformat(json.load(open(PUB.parent / 'seo-engine/data/zillow-zips.json'))['month']).strftime('%B %Y')}, houses and condos together, and the gap from top to bottom is about {k(gap)}. <a href=\"/insights/home-values-by-zip-code-los-angeles-orange-county\">See every ZIP code</a>.")
 def run():
     n = 0; none = []
     for f in sorted((PUB / 'neighborhoods').glob('*.html')):

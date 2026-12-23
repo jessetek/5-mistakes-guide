@@ -1,116 +1,113 @@
 city,county,typical_rent_oct_2026,typical_home_value_oct_2026,monthly_cost_to_own_20pct_down,price_to_rent_ratio,rent_change_1yr_pct,rent_change_5yr_pct
-Agoura Hills,Los Angeles County,3881,1227893,8066,26.4,4.7,
-Alhambra,Los Angeles County,2589,912309,6031,29.4,0.8,23.2
-Aliso Viejo,Orange County,3544,977390,6451,23.0,3.5,22.4
-Altadena,Los Angeles County,4171,1121997,7383,22.4,,
-Anaheim,Orange County,2714,942424,6225,28.9,2.9,20.3
-Arcadia,Los Angeles County,3375,1360201,8919,33.6,2.4,22.7
-Azusa,Los Angeles County,2671,704077,4689,22.0,2.0,30.2
-Baldwin Park,Los Angeles County,2746,707753,4713,21.5,,
-Bell,Los Angeles County,2450,689500,4595,23.5,,
-Bellflower,Los Angeles County,2171,796077,5282,30.6,1.5,29.3
-Beverly Hills,Los Angeles County,3870,3744565,24290,80.6,5.2,26.6
-Brea,Orange County,2848,1114975,7338,32.6,4.8,20.0
-Buena Park,Orange County,2663,930672,6150,29.1,2.8,28.0
-Burbank,Los Angeles County,2710,1165755,7665,35.8,1.2,19.7
-Calabasas,Los Angeles County,4289,1685957,11019,32.8,2.3,14.3
-Carson,Los Angeles County,2954,788964,5236,22.3,0.5,25.6
-Castaic,Los Angeles County,3598,788034,5230,18.3,,
-Cerritos,Los Angeles County,3479,1083292,7134,25.9,0.3,21.3
-Claremont,Los Angeles County,3208,1011257,6669,26.3,2.6,
-Compton,Los Angeles County,2301,640491,4279,23.2,2.1,
-Costa Mesa,Orange County,3167,1424600,9334,37.5,4.5,21.9
-Coto de Caza,Orange County,7575,1969698,12848,21.7,,
-Covina,Los Angeles County,2567,787245,5225,25.6,4.8,24.7
-Culver City,Los Angeles County,3479,1283330,8423,30.7,3.5,16.0
-Cypress,Orange County,3044,1068637,7039,29.3,3.2,28.4
-Dana Point,Orange County,4196,1776801,11604,35.3,6.0,30.0
-Diamond Bar,Los Angeles County,3377,998035,6584,24.6,3.8,26.3
-Downey,Los Angeles County,2275,878142,5811,32.2,2.2,25.0
-Duarte,Los Angeles County,2842,779732,5177,22.9,-2.0,
-East Los Angeles,Los Angeles County,2242,669828,4468,24.9,2.2,
-El Monte,Los Angeles County,2448,748967,4978,25.5,1.9,
-El Segundo,Los Angeles County,3149,1745550,11403,46.2,7.2,24.8
-Florence-Graham,Los Angeles County,2698,595722,3990,18.4,,
-Fountain Valley,Orange County,2962,1384553,9076,39.0,7.8,29.6
-Fullerton,Orange County,2915,1036715,6833,29.6,3.6,21.7
-Garden Grove,Orange County,2733,1004468,6625,30.6,4.4,27.1
-Gardena,Los Angeles County,2289,778668,5170,28.3,1.6,24.1
-Glendale,Los Angeles County,2732,1174593,7722,35.8,0.4,16.4
-Glendora,Los Angeles County,3129,876014,5797,23.3,3.1,28.1
-Hacienda Heights,Los Angeles County,3604,936353,6186,21.7,3.4,34.7
-Hawthorne,Los Angeles County,2067,869636,5756,35.1,2.4,22.3
-Hermosa Beach,Los Angeles County,4008,2271464,14793,47.2,9.8,35.3
-Huntington Beach,Orange County,3104,1350894,8859,36.3,4.0,20.9
-Huntington Park,Los Angeles County,1709,668317,4458,32.6,5.2,
-Inglewood,Los Angeles County,2553,751839,4997,24.5,1.2,18.5
-Irvine,Orange County,3634,1466014,9601,33.6,1.9,14.0
-La Canada Flintridge,Los Angeles County,5092,2454605,15974,40.2,,
-La Crescenta-Montrose,Los Angeles County,3282,1278244,8390,32.5,5.8,
-La Habra,Orange County,2726,898772,5944,27.5,2.5,22.6
-La Mirada,Los Angeles County,2839,879128,5817,25.8,8.2,
-La Puente,Los Angeles County,2619,716091,4766,22.8,,
-La Verne,Los Angeles County,3016,934984,6177,25.8,8.8,
-Ladera Ranch,Orange County,3660,1361440,8927,31.0,2.3,
-Laguna Beach,Orange County,5278,3055807,19849,48.3,8.4,35.5
-Laguna Hills,Orange County,2991,1224874,8046,34.1,5.6,
-Laguna Niguel,Orange County,3268,1482575,9708,37.8,7.4,22.1
-Laguna Woods,Orange County,3079,458203,3104,12.4,4.6,
-Lake Forest,Orange County,3226,1165082,7661,30.1,3.7,23.4
-Lakewood,Los Angeles County,3370,872155,5772,21.6,6.8,31.2
-Lancaster,Los Angeles County,2440,458246,3104,15.7,1.8,19.6
-Lawndale,Los Angeles County,2663,784723,5209,24.6,4.4,24.4
-Lomita,Los Angeles County,2740,905290,5986,27.5,1.4,
-Long Beach,Los Angeles County,2308,854209,5657,30.8,2.9,17.6
-Los Alamitos,Orange County,3194,1579561,10333,41.2,3.1,
-Los Angeles,Los Angeles County,2761,926192,6121,28.0,1.1,13.6
-Lynwood,Los Angeles County,1887,689396,4594,30.4,5.6,
-Malibu,Los Angeles County,15342,3186581,20692,17.3,3.0,20.0
-Manhattan Beach,Los Angeles County,6001,3399282,22064,47.2,8.2,32.6
-Marina del Rey,Los Angeles County,4091,1359232,8912,27.7,2.1,14.1
-Maywood,Los Angeles County,1687,644132,4302,31.8,,
-Mission Viejo,Orange County,3280,1197505,7870,30.4,8.1,26.1
-Monrovia,Los Angeles County,2856,970047,6403,28.3,-1.5,18.3
-Montebello,Los Angeles County,2572,817612,5421,26.5,0.1,
-Monterey Park,Los Angeles County,2491,906274,5992,30.3,0.1,23.2
-Newport Beach,Orange County,4365,3770005,24454,72.0,7.1,27.7
-Norwalk,Los Angeles County,2541,756261,5025,24.8,2.4,24.1
-Orange,Orange County,3046,1119746,7369,30.6,3.9,22.8
-Palmdale,Los Angeles County,2717,495747,3346,15.2,3.8,25.8
-Paramount,Los Angeles County,2658,649018,4334,20.4,3.7,
-Pasadena,Los Angeles County,3004,1183263,7778,32.8,2.2,21.4
-Pico Rivera,Los Angeles County,2256,746473,4962,27.6,-1.6,
-Placentia,Orange County,2886,1101178,7249,31.8,3.2,
-Pomona,Los Angeles County,2329,682929,4553,24.4,2.2,24.3
-Rancho Mission Viejo,Orange County,3811,1180044,7757,25.8,1.7,
-Rancho Palos Verdes,Los Angeles County,4662,1779990,11625,31.8,7.6,25.1
-Rancho Santa Margarita,Orange County,2896,996360,6573,28.7,4.9,19.8
-Redondo Beach,Los Angeles County,3571,1475220,9660,34.4,4.2,24.1
-Rosemead,Los Angeles County,2860,890367,5890,25.9,-4.4,
-Rowland Heights,Los Angeles County,2622,964874,6370,30.7,9.4,20.9
-San Clemente,Orange County,3513,1757243,11478,41.7,6.0,31.6
-San Dimas,Los Angeles County,2685,896917,5932,27.8,1.0,
-San Fernando,Los Angeles County,2443,742973,4940,25.3,,
-San Gabriel,Los Angeles County,2690,1088791,7169,33.7,1.9,23.6
-San Juan Capistrano,Orange County,4504,1336621,8767,24.7,6.0,
-Santa Ana,Orange County,2786,864803,5725,25.9,2.2,22.8
-Santa Clarita,Los Angeles County,2794,782916,5197,23.4,0.8,15.9
-Santa Monica,Los Angeles County,3540,1677415,10964,39.5,1.5,15.8
-Seal Beach,Orange County,2968,835754,5538,23.5,-4.9,
-Sierra Madre,Los Angeles County,2935,1382841,9065,39.3,3.1,
-South Gate,Los Angeles County,2440,693816,4623,23.7,-3.3,
-South Pasadena,Los Angeles County,2629,1683613,11004,53.4,4.1,22.2
-Stanton,Orange County,2709,782784,5196,24.1,4.3,
-Temple City,Los Angeles County,3313,1067747,7033,26.9,-0.6,
-Topanga,Los Angeles County,6967,1382623,9063,16.5,,
-Torrance,Los Angeles County,3032,1108203,7294,30.5,1.8,22.3
-Tustin,Orange County,3171,1140708,7504,30.0,1.1,15.9
-Valinda,Los Angeles County,2750,760046,5050,23.0,,
-View Park-Windsor Hills,Los Angeles County,2714,1182539,7773,36.3,,
-Walnut,Los Angeles County,4276,1160605,7632,22.6,3.7,
-West Covina,Los Angeles County,2558,831533,5511,27.1,2.0,17.9
-West Hollywood,Los Angeles County,3120,975367,6438,26.1,1.1,14.5
-Westminster,Orange County,2705,1093450,7199,33.7,5.1,
-Westmont,Los Angeles County,2330,694017,4624,24.8,0.8,
-Whittier,Los Angeles County,2513,815115,5405,27.0,3.6,27.9
-Yorba Linda,Orange County,3987,1394912,9142,29.2,3.8,25.2
+Agoura Hills,Los Angeles County,4198,1222936,7981,24.3,7.7,
+Alhambra,Los Angeles County,2490,901515,5923,30.2,-1.0,21.5
+Aliso Viejo,Orange County,3498,977439,6409,23.3,5.2,21.9
+Altadena,Los Angeles County,4012,1121910,7334,23.3,,
+Anaheim,Orange County,2715,941285,6177,28.9,3.1,19.4
+Arcadia,Los Angeles County,3401,1351467,8804,33.1,3.3,23.0
+Artesia,Los Angeles County,2870,863938,5682,25.1,,
+Azusa,Los Angeles County,2690,700693,4637,21.7,2.8,
+Baldwin Park,Los Angeles County,2570,702314,4647,22.8,,
+Bell Gardens,Los Angeles County,1838,685257,4538,31.1,,
+Bellflower,Los Angeles County,2160,794227,5236,30.6,4.3,28.1
+Beverly Hills,Los Angeles County,3824,3689117,23772,80.4,3.5,22.9
+Brea,Orange County,2789,1107447,7241,33.1,4.2,21.0
+Buena Park,Orange County,2683,929278,6100,28.9,3.6,26.7
+Burbank,Los Angeles County,2618,1154294,7541,36.7,0.4,18.1
+Calabasas,Los Angeles County,4464,1669590,10841,31.2,3.5,13.8
+Carson,Los Angeles County,3043,784367,5173,21.5,-0.1,23.7
+Cerritos,Los Angeles County,3443,1084480,7094,26.3,-1.7,19.5
+Claremont,Los Angeles County,3312,1005695,6590,25.3,3.1,
+Compton,Los Angeles County,2317,638213,4237,23.0,0.5,
+Costa Mesa,Orange County,3184,1421913,9255,37.2,5.6,21.6
+Coto de Caza,Orange County,5025,1966220,12740,32.6,,
+Covina,Los Angeles County,2593,784463,5173,25.2,5.6,28.7
+Culver City,Los Angeles County,3445,1266945,8263,30.6,3.2,16.2
+Cypress,Orange County,3031,1064237,6965,29.3,3.5,25.6
+Dana Point,Orange County,4106,1792930,11631,36.4,9.2,33.9
+Diamond Bar,Los Angeles County,3416,989596,6487,24.1,1.3,21.9
+Downey,Los Angeles County,2273,874738,5751,32.1,4.9,22.4
+Duarte,Los Angeles County,2900,776242,5120,22.3,-1.5,
+East Los Angeles,Los Angeles County,2201,664550,4405,25.2,0.0,
+El Monte,Los Angeles County,2443,744893,4920,25.4,2.6,
+El Segundo,Los Angeles County,3212,1717464,11147,44.6,8.8,27.5
+Fountain Valley,Orange County,2907,1382220,9001,39.6,6.0,28.5
+Fullerton,Orange County,2867,1032006,6758,30.0,4.6,21.6
+Garden Grove,Orange County,2759,1003659,6577,30.3,2.9,25.2
+Gardena,Los Angeles County,2307,776020,5119,28.0,0.8,21.2
+Glendale,Los Angeles County,2752,1164720,7608,35.3,0.6,16.0
+Glendora,Los Angeles County,3029,871299,5729,24.0,5.7,26.6
+Hacienda Heights,Los Angeles County,3397,934007,6131,22.9,4.8,34.1
+Hawthorne,Los Angeles County,2027,862091,5670,35.4,1.7,21.3
+Hermosa Beach,Los Angeles County,3927,2268620,14677,48.1,8.3,36.2
+Huntington Beach,Orange County,3079,1350417,8797,36.6,4.9,21.5
+Huntington Park,Los Angeles County,1770,666356,4417,31.4,3.9,
+Inglewood,Los Angeles County,2599,745734,4925,23.9,2.4,18.0
+Irvine,Orange County,3649,1460155,9500,33.3,2.6,12.9
+La Canada Flintridge,Los Angeles County,4600,2447874,15824,44.3,,
+La Crescenta-Montrose,Los Angeles County,3321,1271307,8291,31.9,4.8,
+La Habra,Orange County,2867,894066,5875,26.0,4.5,25.4
+La Mirada,Los Angeles County,2952,874441,5749,24.7,9.0,
+La Verne,Los Angeles County,3042,929265,6100,25.5,10.5,
+Ladera Ranch,Orange County,3627,1365507,8894,31.4,2.2,
+Laguna Beach,Orange County,5152,3013876,19449,48.8,10.5,39.7
+Laguna Hills,Orange County,2983,1222703,7979,34.2,5.1,
+Laguna Niguel,Orange County,3262,1486836,9671,38.0,5.4,20.6
+Laguna Woods,Orange County,3005,450917,3037,12.5,5.5,
+Lake Forest,Orange County,3220,1160878,7583,30.0,3.3,20.4
+Lakewood,Los Angeles County,3182,869445,5717,22.8,4.2,25.3
+Lancaster,Los Angeles County,2420,455478,3067,15.7,2.6,20.9
+Lawndale,Los Angeles County,2686,774883,5112,24.0,2.2,25.7
+Lomita,Los Angeles County,3052,899592,5910,24.6,1.1,
+Long Beach,Los Angeles County,2286,847268,5575,30.9,2.8,17.2
+Los Alamitos,Orange County,3230,1575715,10240,40.7,2.8,
+Los Angeles,Los Angeles County,2750,918304,6030,27.8,1.5,13.0
+Lynwood,Los Angeles County,2167,686936,4549,26.4,-3.1,
+Malibu,Los Angeles County,15498,3094857,19967,16.6,3.4,23.1
+Manhattan Beach,Los Angeles County,5324,3355112,21634,52.5,8.8,32.8
+Marina del Rey,Los Angeles County,4104,1344206,8757,27.3,2.7,14.4
+Mission Viejo,Orange County,3413,1194317,7798,29.2,16.1,23.3
+Monrovia,Los Angeles County,2795,962424,6313,28.7,-2.5,18.8
+Montebello,Los Angeles County,2278,808410,5326,29.6,1.2,
+Monterey Park,Los Angeles County,2490,899192,5908,30.1,1.9,22.2
+Newport Beach,Orange County,4361,3728695,24026,71.2,6.1,27.3
+Norwalk,Los Angeles County,2548,752585,4969,24.6,3.3,22.8
+Orange,Orange County,2978,1117355,7305,31.3,4.1,22.5
+Palmdale,Los Angeles County,2779,492903,3306,14.8,3.2,27.7
+Paramount,Los Angeles County,2549,646789,4292,21.1,5.4,
+Pasadena,Los Angeles County,2970,1174949,7673,33.0,1.6,19.9
+Pico Rivera,Los Angeles County,2199,739265,4884,28.0,-1.5,
+Placentia,Orange County,2923,1095746,7166,31.2,3.8,17.2
+Pomona,Los Angeles County,2395,675483,4475,23.5,2.4,23.1
+Rancho Mission Viejo,Orange County,4666,1189792,7769,21.2,2.9,
+Rancho Palos Verdes,Los Angeles County,4445,1764204,11447,33.1,8.6,22.3
+Rancho Santa Margarita,Orange County,2940,997433,6537,28.3,4.3,19.4
+Redondo Beach,Los Angeles County,3662,1471161,9570,33.5,4.6,24.1
+Rosemead,Los Angeles County,2862,879288,5780,25.6,-2.7,
+Rowland Heights,Los Angeles County,2581,956373,6274,30.9,9.1,22.2
+San Clemente,Orange County,3538,1758502,11410,41.4,4.7,29.3
+San Dimas,Los Angeles County,2766,893067,5869,26.9,-1.1,
+San Fernando,Los Angeles County,2606,724420,4789,23.2,,
+San Gabriel,Los Angeles County,2674,1072617,7018,33.4,-1.6,20.8
+San Juan Capistrano,Orange County,4343,1341786,8742,25.7,9.0,
+San Marino,Los Angeles County,8200,2776754,17930,28.2,,
+Santa Ana,Orange County,2795,860698,5661,25.7,0.8,19.3
+Santa Clarita,Los Angeles County,2804,776550,5122,23.1,1.1,14.9
+Santa Monica,Los Angeles County,3534,1661164,10787,39.2,1.8,15.3
+Seal Beach,Orange County,3245,835700,5501,21.5,1.1,
+Sierra Madre,Los Angeles County,2818,1373465,8945,40.6,3.3,
+Signal Hill,Los Angeles County,3029,693033,4588,19.1,,
+South Gate,Los Angeles County,2332,692279,4583,24.7,-2.5,
+South Pasadena,Los Angeles County,2543,1668359,10833,54.7,2.6,22.6
+Stanton,Orange County,2624,781136,5152,24.8,2.2,
+Temple City,Los Angeles County,3353,1057034,6918,26.3,3.0,
+Topanga,Los Angeles County,6650,1366110,8898,17.1,,
+Torrance,Los Angeles County,3013,1100758,7198,30.4,2.1,22.2
+Tustin,Orange County,3198,1135517,7421,29.6,2.7,15.4
+Walnut,Los Angeles County,4231,1158442,7568,22.8,3.7,
+West Covina,Los Angeles County,2606,827253,5447,26.4,3.3,19.4
+West Hollywood,Los Angeles County,3035,971271,6369,26.7,2.1,13.6
+Westminster,Orange County,2569,1092310,7144,35.4,3.7,
+Westmont,Los Angeles County,2449,685920,4542,23.3,1.4,
+Whittier,Los Angeles County,2457,810364,5339,27.5,4.2,25.6
+Yorba Linda,Orange County,3897,1390532,9054,29.7,4.9,26.0

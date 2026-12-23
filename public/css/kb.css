@@ -7,10 +7,10 @@
    no purple. Same tokens as /move and /guide.
    ===================================================================== */
 :root{
-  --bg:#FCF9F7;--white:#FFFFFF;--text:#030302;--text2:#4a4a52;--text3:#86868e;
+  --bg:#FCF9F7;--white:#FFFFFF;--text:#030302;--text2:#4a4a52;--text3:#6a6a73;
   --blue:#030302;--blue2:#030302;--r:22px;
   --font:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
-  --kb-ink:#030302;--kb-ink2:#4a4a52;--kb-mute:#86868e;--kb-line:rgba(3,3,2,.08);
+  --kb-ink:#030302;--kb-ink2:#4a4a52;--kb-mute:#6a6a73;--kb-line:rgba(3,3,2,.08);
   --kb-serif:"Newsreader",Georgia,"Times New Roman",serif;
   --kb-yellow:#FDE99B;--kb-blue:#B8CAF5;--kb-sky:#D1EEF9;--kb-green:#9BD8A9;--kb-aqua:#9ED4EF;
   --kb-tile:#F9F7F4;--kb-soft:#F3F0EC;--kb-tip:#FEF6D2;
@@ -938,7 +938,7 @@ html.nav-hidden .hub-jump{top:0}
 .hub-place[data-spot]::after{right:14px;top:18px;margin:0}
 .hub-list li[data-spot]:hover::after,.hub-place[data-spot]:hover::after{opacity:.8}
 .hub-morelink{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
-[data-spot]:focus-visible,.hub-jump a:focus-visible,.svc-chip:focus-visible,.hub-sch-all summary:focus-visible,.hero-shape:focus-visible{outline:2.5px solid #3D2FB8;outline-offset:3px;border-radius:10px}
+[data-spot]:focus-visible,[data-spot] [role=button]:focus-visible,.hub-jump a:focus-visible,.svc-chip:focus-visible,.hub-sch-all summary:focus-visible,.hero-shape:focus-visible{outline:2.5px solid #3D2FB8;outline-offset:3px;border-radius:10px}
 .hub-pl{display:grid;grid-template-columns:auto minmax(120px,1fr) auto;gap:22px;align-items:center;background:#fff;border:1px solid var(--kb-line);border-radius:22px;box-shadow:var(--shadow);padding:20px 24px;margin-bottom:12px}
 .hub-pl-n b{display:block;font-family:var(--kb-serif);font-weight:400;font-size:38px;line-height:1;letter-spacing:-.02em;color:var(--kb-ink)}
 .hub-pl-n span{display:block;font-size:13px;color:var(--kb-ink2);margin-top:6px;max-width:190px}
@@ -1198,3 +1198,10 @@ html body .rv2-still .rv2-tape-set{flex-shrink:1!important;width:100%;box-sizing
 .kb-g p{font-size:16px;line-height:1.5;color:rgba(3,3,2,.72);margin:0}
 .kb-g p a,.kb-more a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .kb-more{text-align:center;font-size:16px;margin:28px 0 56px;color:rgba(3,3,2,.72)}
+
+/* Readability, 2026-12-23: text at 4.5:1 or better, taps at least 24px tall */
+html body .lrc-live{color:#1c7c3c}
+html body .f-contact-quick{gap:0}
+html body .f-contact-quick a{padding:5px 0}
+/* links inside a guide answer: ink and underline, never the browser default blue (2026-12-23) */
+.faq-item p a:not([class]):not([style]),.services-section p a:not([class]):not([style]),.pa-grid a:not([class]):not([style]),.svc-onhome li a:not([class]):not([style]){color:inherit;font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}

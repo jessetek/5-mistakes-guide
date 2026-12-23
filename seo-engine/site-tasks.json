@@ -1,5 +1,5 @@
 {
- "_how": "Do exactly ONE open task per run, in order. Mark it done with the date and a one-line note. refresh-oldest repeats forever once the rest are done.",
+ "_how": "Do exactly ONE open task per run, in order. A task with a not_before date later than today is skipped, take the next one. Mark it done with the date and a one-line note. refresh-oldest repeats forever once the rest are done or waiting.",
  "tasks": [
   {
    "id": "predated-drafts",
@@ -138,6 +138,46 @@
    "status": "done",
    "done": "2026-12-23",
    "note": "All 23 city pages (10 seller, 13 first-time buyer) are at 1,000+ words with city-only sections, November Zillow values and the 7.15% rate. QC 0 fail."
+  },
+  {
+   "id": "rate-7-23-articles",
+   "title": "Move the 4 articles still on the 7.23% rate to the newest Freddie Mac rate",
+   "detail": "fha-vs-conventional-los-angeles-orange-county, la-county-closing-costs-2026, seller-credit-closing-costs-los-angeles-orange-county and socal-refinance-guide-2026 compute their examples at 7.23% (week of December 10, 2026). They are dated, so they are true, but old. Edit the draft JSON of each one: new rate, new week, and recompute every payment, total and break-even in the text, the tables and the FAQ with python, never by hand. Rebuild with engine.py build, then touch. Leave socal-mortgage-rate-history alone, its 7.23% is history.",
+   "status": "open"
+  },
+  {
+   "id": "limits-2027",
+   "title": "Put the 2027 loan limits and new-year rules on the pages that quote 2026 limits",
+   "detail": "From January 1, 2027 the conforming and FHA loan limits, the property tax rules with a dollar cap and any down payment program rules may differ. Search public/ and seo-engine/drafts/ for \"2026 limit\", \"loan limit\", \"1,249,125\" and \"FHA limit\". Get the 2027 numbers for Los Angeles and Orange County from fhfa.gov and hud.gov only. Update the sentence, the year and any math that uses it, including FHA_TOP in seo-engine/tools/build_city_faq.py. If a 2027 number cannot be read on a .gov page, leave the 2026 number with its year and report it.",
+   "status": "open",
+   "not_before": "2027-01-01"
+  },
+  {
+   "id": "titles-2027",
+   "title": "Refresh pages with 2026 in the title",
+   "detail": "List every page whose <title> says 2026 (54 on 2026-12-23). Skip the monthly rate watches and anything about a past month. Change the title and h1 to 2027 only after you checked that the facts on the page are still right today. Do at most 12 per run, most Search Console impressions first (seo-engine/data/gsc-latest.json), log which ones are done, and leave this task open until all are done. Never change a URL.",
+   "status": "open",
+   "not_before": "2027-01-04"
+  },
+  {
+   "id": "fast-sale-check",
+   "title": "Check the \"sell my house fast\" pages in Search Console",
+   "detail": "Compare gsc-latest.json with these positions from 2026-12-23: \"sell my house fast downey ca\" 9.6, \"sell my house fast downey\" 13.5, \"sell your house fast downey\" 6.7 (all selling-a-house-in-downey-timeline), \"sell my house as is santa ana ca\" 22.4 and \"sell my house fast santa ana ca\" 13 (old Santa Ana page, now /neighborhoods/santa-ana, answers added 2026-12-23 in extra() in build_city_faq.py). If a page went up or held, change nothing. If it dropped, add one sourced section that answers the exact search. Write the new positions in the note either way.",
+   "status": "open",
+   "not_before": "2027-01-20"
+  },
+  {
+   "id": "keyword-early",
+   "title": "Say the main search phrase early on the articles QC warns about",
+   "detail": "Run engine.py qc on public/insights/*.html. About 20 articles warn that their keyword is not in the first 150 words or not in the title. Fix 5 per run in the draft JSON: rewrite the first or second sentence so it uses the words people search, and only if it still reads like a person talking. If the phrase cannot be said naturally, change the keyword in the draft to the one the page really answers. Leave this task open until the warnings are gone.",
+   "status": "open"
+  },
+  {
+   "id": "zillow-december",
+   "title": "Tell Jesse the December home numbers are ready to refresh",
+   "detail": "Zillow posts December values around the third week of January and Redfin around the same time. This refresh is too big for a weekly run: it is done in a session on the Mac with the steps in SKILL.md, \"Moving Zillow to a new month\". In the report, add one line for Jesse: \"December home prices are out. Ask me to run the monthly number refresh.\" Then mark this done.",
+   "status": "open",
+   "not_before": "2027-01-25"
   },
   {
    "id": "refresh-oldest",

@@ -3,7 +3,7 @@
 Safe to run again after new data: python3 seo-engine/tools/city_rent_links.py"""
 import glob, html, json, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); PUB = os.path.join(os.path.dirname(R), 'public'); J = json.load(open(R + '/data/zillow-rent-condo.json')); D = J['cities']
-MON = 'October 2026'; assert J['month'] == '2026-10-31'
+MON = __import__('datetime').date.fromisoformat(J['month']).strftime('%B %Y')
 slug = {c.lower().replace(' ', '-'): c for c in D}; n = a = b = big = 0; miss = []
 RL = ' <a href="/insights/rent-vs-buy-by-city-los-angeles-orange-county">Compare every city</a>'; CL = ' <a href="/insights/condo-vs-house-prices-los-angeles-orange-county">Condo and house prices in every city</a>'
 for f in sorted(glob.glob(PUB + '/neighborhoods/*.html')):

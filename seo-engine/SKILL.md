@@ -60,6 +60,13 @@ automatically, serving `public/`. The engine lives in `seo-engine/`, which is no
   `fetch_zillow.py <folder>`, `refresh_guides.py <old set> --write` and `build_city_pages.py all`. Never run `build_guides.py` for this.
   The city page builder stops when a sentence says "up" and the new number is down. Rewrite that sentence in `city_copy_market.py`.
   Prices in the city page copy are tokens like `{condo}`. Never type a price there.
+- **Articles, same Zillow month** (a Mac session, not the weekly run). Same csv folder, plus the plain rent file `City_zori_uc_sfrcondomfr_sm_month.csv`. In order:
+  1. `git show HEAD:seo-engine/data/zillow-cities.json > /tmp/old.json`, then `zillow_month.py <folder>` rebuilds the data files.
+  2. `zillow_articles.py /tmp/old.json` merges the new numbers into the live drafts and keeps hand edits. Never run `data_articles.py` straight over the drafts.
+  3. `data_articles_{9,10,12,15,16,17,18}.py` write their own drafts and spreadsheets. Change the month at the top of each one and read what they print.
+  4. `engine.py build` every changed draft, then `related_articles.py`, `build_calc_answers.py`, `build_city_faq.py`, `city_crash.py`, `city_rent_links.py`, `link_cities.py`.
+  5. `sync_cards.py` makes the cards on /insights and the RSS feed say what the articles say.
+  6. Read every changed sentence. Words like "up", "cheaper" and "closest" do not update themselves. Hand-written comparisons (Downey vs Norwalk, best neighborhoods) need their math redone.
 - Anything else (programs, tax rules, rates, insurance, laws, landmarks, transit) must come from a page
   you fetch this run. Prefer .gov, county, city, Freddie Mac, CAR and school district sites. Put each one
   in the spec's `sources`. If you cannot verify it, leave it out.
@@ -101,9 +108,17 @@ python3 seo-engine/tools/engine.py qc public/insights/<slug>.html <every other p
 ```
 Fix every FAIL and re-run. Warnings: fix them if they are quick.
 Then run `python3 seo-engine/tools/calm_motion.py --check`. It must say 0.
+Then run `python3 seo-engine/tools/sync_cards.py --check`. It must say 0.
+
+Speed and readability rules (2026-12-23, phone score went from 58 to 79 on the home page and 62 to 93 on a city guide):
+- Fonts come from `/css/fonts.css`. Never add a Google Fonts link.
+- A booking calendar is `<iframe data-booking="...">` plus `/js/booking.js`. Never give it a `src` or `loading="lazy"`: lazy makes it never load.
+- Video below the top of the page: `preload="none"`, a poster image, and play only when it is on screen.
+- Small grey text is `var(--text3)` (#6a6a73). Nothing lighter on a white or beige page.
+- Never skip a heading level, and keep the line `<section class="insights-list">` in insights/index.html exactly as it is (engine.py adds new cards by it).
 
 ## Step 5: One site upgrade
-Take the first `open` task in `seo-engine/site-tasks.json` and do it completely. If it is too big for one
+Take the first `open` task in `seo-engine/site-tasks.json` (skip one whose `not_before` date has not come yet) and do it completely. If it is too big for one
 run (it should not be), do a clean subset and leave a note in the task. Then:
 - Run QC on every page you touched. New pages need the same kb look: `/css/kb.css` link, a `--th` page
   color on `<body>` from the palette in engine.py (`HUES`), a headline-only hero, and one `<h1>`.
