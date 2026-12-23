@@ -19,7 +19,7 @@ for s in SHOW:
     rows.append([f'<a href="/neighborhoods/{s}">{nm(s)}</a>' + (' (city of LA)' if s == 'sherman-oaks' else ''), h(p), h(a), h(b)])
 os.makedirs(f'{R}/../public/downloads', exist_ok=True)
 with open(f'{R}/../public/downloads/cost-to-sell-a-house-by-city-los-angeles-county.csv', 'w', newline='') as f:
-    w = csv.writer(f); w.writerow(['city', 'median_sale_price_aug_to_oct_2026', 'transfer_tax_per_1000', 'transfer_tax', 'escrow_seller_side', 'owners_title_policy_high', 'commission_both_agents_5_08_pct', 'total_both_agents', 'total_listing_agent_only_2_57_pct'])
+    w = csv.writer(f); w.writerow(['city', 'median_sale_price_sep_to_nov_2026', 'transfer_tax_per_1000', 'transfer_tax', 'escrow_seller_side', 'owners_title_policy_high', 'commission_both_agents_5_08_pct', 'total_both_agents', 'total_listing_agent_only_2_57_pct'])
     for s in sorted(RED):
         if s in OC or not isinstance(RED[s], dict): continue
         p = RED[s]['median_sale_price']; t = TAX.get(s, 1.1); a, b, _ = cost(p, t)
@@ -38,7 +38,7 @@ body = f'''<p>Plan on about 5.6% to 5.8% of the price if you pay both agents. On
 <p>The agent fees are almost 90% of it. Take those out and the rest is small: {rng(clo[2], chi[2])} in most cities, which is 0.5% to 0.7% of the price.</p>
 <p>So when one website tells you 2% and another says 8%, they're usually not disagreeing about the fees. One left the agents out and the other one added repairs.</p>
 <h2>What does it cost to sell in my city?</h2>
-<p>Same math in every row. I used what a typical home sold for from August to October 2026, and the high end for title insurance, so your real number should come in at this or a little under.</p>
+<p>Same math in every row. I used what a typical home sold for from September to November 2026, and the high end for title insurance, so your real number should come in at this or a little under.</p>
 {T(rows)}
 <p>Prices are from Redfin and count every kind of home, condos too. <a href="/downloads/cost-to-sell-a-house-by-city-los-angeles-county.csv" download>Get the full list as a spreadsheet</a>. If your city isn't here, put your price in <a href="/seller-net">my net sheet</a> and it does the same thing.</p>
 <h2>Do you have to pay the buyer's agent?</h2>
@@ -85,7 +85,7 @@ json.dump(dict(slug='cost-to-sell-a-house-los-angeles-county', published='2026-1
    ('Clever Real Estate: average commission in California, August 2026 survey', 'https://listwithclever.com/average-real-estate-commission-rate/california/'),
    ('Neighborhood Escrow: published escrow fees', 'https://www.neighborhoodescrow.com/fees/'),
    ('Grey Square: who pays for title insurance in Los Angeles and typical cost', 'https://www.greysq.com/blog/title-insurance-california-los-angeles'),
-   ('Redfin: city housing market pages, three months ending October 2026', 'https://www.redfin.com/city/5092/CA/Downey/housing-market'),
+   ('Redfin: city housing market pages, three months ending November 2026', 'https://www.redfin.com/city/5092/CA/Downey/housing-market'),
    ('IRS Topic 701: sale of your home', 'https://www.irs.gov/taxtopics/tc701')]]),
   open(f'{R}/drafts/cost-to-sell-a-house-los-angeles-county.json', 'w'), ensure_ascii=False, indent=1)
 for r in rows: print(r[0][-30:], r[1:])

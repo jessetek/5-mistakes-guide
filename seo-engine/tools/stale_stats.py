@@ -45,4 +45,23 @@ for f in sorted(glob.glob('public/**/*.html', recursive=True)):
             seen.add(line)
             total += 1
             print(f'{f}: {", ".join(sorted(set(hits)))} | {line[:170]}')
+# the map labels and the downloads are not html, and the 2026-12-23 pass missed them the first time
+for x in json.load(open('public/data/service-area.json'))['features']:
+    p = x['properties']
+    if p['slug'] in new and p.get('value', '').startswith('Median') and p['value'] != 'Median ' + short(new[p['slug']]['median_sale_price']):
+        total += 1
+        print(f'public/data/service-area.json: {p["slug"]} shows {p["value"]}')
+# the payment calculator's starting price sits in an attribute, so the text scan above cannot see it
+for f in glob.glob('public/neighborhoods/*.html'):
+    c = os.path.basename(f)[:-5]
+    m = re.search(r'data-citypay[^>]*? data-median="(\d+)"', open(f, encoding='utf-8').read())
+    if m and c in new and int(m[1]) != round(new[c]['median_sale_price'] / 1000) * 1000:
+        total += 1
+        print(f'{f}: calculator starts at {m[1]} (run servicemap/apply_redfin.py)')
+for f in glob.glob('public/downloads/*.csv'):
+    t = open(f, encoding='utf-8').read()
+    hits = [c for c in new if c in old and old[c]['median_sale_price'] != new[c]['median_sale_price'] and re.search(rf'\b{old[c]["median_sale_price"]}\b', t)]
+    if hits:
+        total += 1
+        print(f'{f}: old prices for {len(hits)} cities')
 print(f'{total} lines to read')
