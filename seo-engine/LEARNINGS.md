@@ -11,6 +11,10 @@ and delete it here, so this file stays short.
 - 10 of 11 farm cities had no "Real Estate Agent in <City>" page. Those are the money queries, so site tasks build them one per week.
 
 ## Log
+### 2026-12-23 (fix pass on the automated run)
+- cities.json came out with names like "Whittier, CA Housing Market:" and no schools, because build_cities.py still parsed the old page titles. Fixed; it now stops if a name does not match its slug, and QC fails a bad schema city name.
+- The stat blocks moved to November but the articles did not. Montebello was still "slowest" (now Pico Rivera, 65 days). Run tools/stale_stats.py after every stats move.
+- The 14 seller and buyer pages were refreshed to November by hand. They are still under 1,000 words (task city-pages-wordcount). Numbers going stale is worse than a short page that is already live.
 ### 2026-12-23 (automated)
 - Article: best-neighborhoods-in-whittier (topic 7). 1,425 body words, 8 sources; linked from the Whittier guide and living-in-whittier-ca. The queue still listed living-in-whittier-ca as queued, so I marked it published.
 - Site task city-stats-november: all 47 cities moved to Redfin November 2026 (curl with a browser user agent works for redfin.com, WebFetch gets 405). 10 city pages were left at October because they already fail QC under 1,000 words; new task city-pages-wordcount added.

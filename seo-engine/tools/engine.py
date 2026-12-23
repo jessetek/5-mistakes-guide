@@ -282,6 +282,10 @@ def qc(paths):
                 json.loads(block)
             except Exception as e:
                 fails.append(f'{name}: bad JSON-LD ({e})')
+        # a City name is just the city. Page title text leaked in here on 2026-12-23 ("Whittier, CA Housing Market:")
+        for cn in re.findall(r'"@type": ?"City",\s*"name": ?"([^"]*)"', s):
+            if ':' in cn or 'Housing Market' in cn or 'Real Estate' in cn:
+                fails.append(f'{name}: schema city name is "{cn}"')
         # internal links resolve
         for href in set(re.findall(r'href="(/[^"#?]*)', s)):
             if href.startswith(('/api/', '/css/', '/js/', '/img/', '/icons/', '/favicon', '/manifest')):

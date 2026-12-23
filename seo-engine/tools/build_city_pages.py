@@ -10,7 +10,7 @@ sys.path.insert(0, R + '/seo-engine/data')
 from city_copy import BUY, SELL, SRC
 from city_copy_extra import PREP, HOMES   # city-only sections, 2026-12-20
 RF = json.load(open(R + '/seo-engine/data/redfin-city-stats.json')); RATE, RATE_WK = .0723, 'December 10, 2026'
-UPDATED, ISO = 'December 20, 2026', '2026-12-20'
+UPDATED, ISO = 'December 23, 2026', '2026-12-23'
 SHORT = {'Condo or townhome': 'Condo', '2 bedroom home': '2 bed', '3 bedroom home': '3 bed', 'Single-family house': 'House'}
 CITIES = list(SELL); OC = [c for c in BUY if c not in SELL]; esc = lambda s: html.escape(s, quote=False)
 NAME = lambda c: c.replace('-', ' ').title()

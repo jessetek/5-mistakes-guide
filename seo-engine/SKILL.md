@@ -47,9 +47,12 @@ automatically, serving `public/`. The engine lives in `seo-engine/`, which is no
 - If the topic would only work with numbers you cannot source, skip it (mark `skipped` with the reason) and take the next one.
 
 ## Step 2: Research (real facts only)
-- City numbers (median price, days on market, residents, ZIPs, schools, neighbors) come from
+- City numbers (median price, days on market, residents, ZIPs, neighbors) come from
   `seo-engine/data/cities.json`. That is the site's own data. Never contradict it. Write "around $874K"
   and name the source as "my Downey market guide" with a link to `/neighborhoods/<city>`.
+- When a run moves the city stats to a new month, save the old file as `redfin-city-stats-<YYYY-MM>.json`, then run
+  `python3 seo-engine/tools/stale_stats.py <old file>` and read every line. Fix articles that say "my market guide",
+  give no month, or rank cities (slowest, fastest, most room to negotiate). Add this to the same commit.
 - Anything else (programs, tax rules, rates, insurance, laws, landmarks, transit) must come from a page
   you fetch this run. Prefer .gov, county, city, Freddie Mac, CAR and school district sites. Put each one
   in the spec's `sources`. If you cannot verify it, leave it out.

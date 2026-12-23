@@ -14,71 +14,8 @@
   "montebello"
  ],
  "cities": {
-  "alhambra": {
-   "name": "Alhambra, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "80K",
-   "schools": [],
-   "neighbors": [
-    "south-pasadena",
-    "san-gabriel",
-    "monterey-park",
-    "san-marino"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/alhambra",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "aliso-viejo": {
-   "name": "Aliso Viejo, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "50K",
-   "schools": [],
-   "neighbors": [
-    "laguna-hills",
-    "laguna-woods",
-    "laguna-beach",
-    "laguna-niguel"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/aliso-viejo",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "altadena": {
-   "name": "Altadena, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "43K",
-   "schools": [],
-   "neighbors": [
-    "pasadena",
-    "la-canada-flintridge",
-    "san-marino",
-    "sierra-madre"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/altadena",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "anaheim": {
-   "name": "Anaheim, CA Housing Market:",
+   "name": "Anaheim",
    "county": "Orange County",
    "zips": [
     "92801",
@@ -93,7 +30,6 @@
    "median_price": "$928K",
    "days_on_market": "48",
    "residents": "345K",
-   "schools": [],
    "neighbors": [
     "fullerton",
     "orange",
@@ -111,134 +47,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/517/CA/Anaheim/housing-market"
   },
-  "arcadia": {
-   "name": "Arcadia, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "54K",
-   "schools": [],
-   "neighbors": [
-    "temple-city",
-    "sierra-madre",
-    "east-san-gabriel",
-    "monrovia"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/arcadia",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "artesia": {
-   "name": "Artesia, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "16K",
-   "schools": [],
-   "neighbors": [
-    "cerritos",
-    "hawaiian-gardens",
-    "la-palma",
-    "lakewood"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/artesia",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "azusa": {
-   "name": "Azusa, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "48K",
-   "schools": [],
-   "neighbors": [
-    "duarte",
-    "vincent",
-    "bradbury",
-    "irwindale"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/azusa",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "baldwin-park": {
-   "name": "Baldwin Park, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "69K",
-   "schools": [],
-   "neighbors": [
-    "irwindale",
-    "west-puente-valley",
-    "vincent",
-    "el-monte"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/baldwin-park",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "bell-gardens": {
-   "name": "Bell Gardens, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "38K",
-   "schools": [],
-   "neighbors": [
-    "cudahy",
-    "bell",
-    "commerce",
-    "downey"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/bell-gardens",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "bell": {
-   "name": "Bell, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "32K",
-   "schools": [],
-   "neighbors": [
-    "maywood",
-    "cudahy",
-    "bell-gardens",
-    "commerce"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/bell",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "bellflower": {
-   "name": "Bellflower, CA Housing Market:",
+   "name": "Bellflower",
    "county": "LA County",
    "zips": [
     "90706"
@@ -247,7 +57,6 @@
    "median_price": "$774K",
    "days_on_market": "32",
    "residents": "76K",
-   "schools": [],
    "neighbors": [
     "lakewood",
     "norwalk",
@@ -266,7 +75,7 @@
    "median_source_url": "https://www.redfin.com/city/1328/CA/Bellflower/housing-market"
   },
   "beverly-hills": {
-   "name": "Beverly Hills, CA Housing Market:",
+   "name": "Beverly Hills",
    "county": "",
    "zips": [
     "90210",
@@ -277,7 +86,6 @@
    "median_price": "$4.15M",
    "days_on_market": "103",
    "residents": "31K",
-   "schools": [],
    "neighbors": [
     "culver-city",
     "santa-monica",
@@ -295,29 +103,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/1669/CA/Beverly-Hills/housing-market"
   },
-  "bradbury": {
-   "name": "Bradbury, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "883",
-   "schools": [],
-   "neighbors": [
-    "monrovia",
-    "duarte",
-    "irwindale",
-    "azusa"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/bradbury",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "brea": {
-   "name": "Brea, CA Housing Market:",
+   "name": "Brea",
    "county": "Orange County",
    "zips": [
     "92821",
@@ -327,7 +114,6 @@
    "median_price": "$1.14M",
    "days_on_market": "35",
    "residents": "48K",
-   "schools": [],
    "neighbors": [
     "fullerton",
     "la-habra",
@@ -346,7 +132,7 @@
    "median_source_url": "https://www.redfin.com/city/2099/CA/Brea/housing-market"
   },
   "buena-park": {
-   "name": "Buena Park, CA Housing Market:",
+   "name": "Buena Park",
    "county": "Orange County",
    "zips": [
     "90620",
@@ -356,7 +142,6 @@
    "median_price": "$919K",
    "days_on_market": "43",
    "residents": "83K",
-   "schools": [],
    "neighbors": [
     "fullerton",
     "anaheim",
@@ -375,10 +160,13 @@
    "median_source_url": "https://www.redfin.com/city/2280/CA/Buena-Park/housing-market"
   },
   "burbank": {
-   "name": "Burbank, CA Housing Market:",
+   "name": "Burbank",
    "county": "LA County",
    "zips": [
     "91501",
+    "91502",
+    "91504",
+    "91505",
     "91506",
     "91510",
     "91521",
@@ -388,7 +176,6 @@
    "median_price": "$1.15M",
    "days_on_market": "42",
    "residents": "104K",
-   "schools": [],
    "neighbors": [
     "glendale",
     "pasadena",
@@ -407,7 +194,7 @@
    "median_source_url": "https://www.redfin.com/city/2320/CA/Burbank/housing-market"
   },
   "calabasas": {
-   "name": "Calabasas, CA Housing Market:",
+   "name": "Calabasas",
    "county": "",
    "zips": [
     "91301",
@@ -417,7 +204,6 @@
    "median_price": "$1.53M",
    "days_on_market": "54",
    "residents": "22K",
-   "schools": [],
    "neighbors": [
     "sherman-oaks",
     "beverly-hills",
@@ -435,29 +221,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/2471/CA/Calabasas/housing-market"
   },
-  "carson": {
-   "name": "Carson, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "91K",
-   "schools": [],
-   "neighbors": [
-    "west-carson",
-    "compton",
-    "west-rancho-dominguez",
-    "east-rancho-dominguez"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/carson",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "cerritos": {
-   "name": "Cerritos, CA Housing Market:",
+   "name": "Cerritos",
    "county": "LA County",
    "zips": [
     "90703"
@@ -466,7 +231,6 @@
    "median_price": "$1.07M",
    "days_on_market": "32",
    "residents": "47K",
-   "schools": [],
    "neighbors": [
     "lakewood",
     "la-mirada",
@@ -484,134 +248,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/3268/CA/Cerritos/housing-market"
   },
-  "chino-hills": {
-   "name": "Chino Hills, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "77K",
-   "schools": [],
-   "neighbors": [
-    "chino",
-    "yorba-linda",
-    "anaheim",
-    "diamond-bar"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/chino-hills",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "chino": {
-   "name": "Chino, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "94K",
-   "schools": [],
-   "neighbors": [
-    "chino-hills",
-    "eastvale",
-    "ontario",
-    "montclair"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/chino",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "claremont": {
-   "name": "Claremont, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "36K",
-   "schools": [],
-   "neighbors": [
-    "upland",
-    "la-verne",
-    "montclair",
-    "pomona"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/claremont",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "commerce": {
-   "name": "Commerce, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "12K",
-   "schools": [],
-   "neighbors": [
-    "bell",
-    "bell-gardens",
-    "maywood",
-    "montebello"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/commerce",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "compton": {
-   "name": "Compton, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "91K",
-   "schools": [],
-   "neighbors": [
-    "east-rancho-dominguez",
-    "willowbrook",
-    "west-rancho-dominguez",
-    "lynwood"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/compton",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "corona": {
-   "name": "Corona, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "162K",
-   "schools": [],
-   "neighbors": [
-    "norco",
-    "eastvale",
-    "temescal-valley",
-    "chino"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/corona",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "costa-mesa": {
-   "name": "Costa Mesa, CA Housing Market:",
+   "name": "Costa Mesa",
    "county": "Orange County",
    "zips": [
     "92626",
@@ -622,7 +260,6 @@
    "median_price": "$1.5M",
    "days_on_market": "39",
    "residents": "109K",
-   "schools": [],
    "neighbors": [
     "newport-beach",
     "huntington-beach",
@@ -640,50 +277,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/4306/CA/Costa-Mesa/housing-market"
   },
-  "covina": {
-   "name": "Covina, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "49K",
-   "schools": [],
-   "neighbors": [
-    "vincent",
-    "west-covina",
-    "azusa",
-    "walnut"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/covina",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "cudahy": {
-   "name": "Cudahy, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "22K",
-   "schools": [],
-   "neighbors": [
-    "bell",
-    "south-gate",
-    "bell-gardens",
-    "maywood"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/cudahy",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "culver-city": {
-   "name": "Culver City, CA Housing Market:",
+   "name": "Culver City",
    "county": "",
    "zips": [
     "90230",
@@ -693,7 +288,6 @@
    "median_price": "$1.25M",
    "days_on_market": "58",
    "residents": "40K",
-   "schools": [],
    "neighbors": [
     "santa-monica",
     "beverly-hills",
@@ -712,7 +306,7 @@
    "median_source_url": "https://www.redfin.com/city/4557/CA/Culver-City/housing-market"
   },
   "cypress": {
-   "name": "Cypress, CA Housing Market:",
+   "name": "Cypress",
    "county": "Orange County",
    "zips": [
     "90630"
@@ -721,7 +315,6 @@
    "median_price": "$949K",
    "days_on_market": "43",
    "residents": "49K",
-   "schools": [],
    "neighbors": [
     "buena-park",
     "anaheim",
@@ -738,29 +331,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/4596/CA/Cypress/housing-market"
   },
-  "dana-point": {
-   "name": "Dana Point, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "33K",
-   "schools": [],
-   "neighbors": [
-    "san-juan-capistrano",
-    "laguna-niguel",
-    "san-clemente",
-    "ladera-ranch"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/dana-point",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "diamond-bar": {
-   "name": "Diamond Bar, CA Housing Market:",
+   "name": "Diamond Bar",
    "county": "LA County",
    "zips": [
     "91765",
@@ -770,7 +342,6 @@
    "median_price": "$1.02M",
    "days_on_market": "67",
    "residents": "52K",
-   "schools": [],
    "neighbors": [
     "rowland-heights",
     "brea",
@@ -789,7 +360,7 @@
    "median_source_url": "https://www.redfin.com/city/4957/CA/Diamond-Bar/housing-market"
   },
   "downey": {
-   "name": "Downey, CA Housing Market:",
+   "name": "Downey",
    "county": "LA County",
    "zips": [
     "90240",
@@ -800,7 +371,6 @@
    "median_price": "$874K",
    "days_on_market": "43",
    "residents": "109K",
-   "schools": [],
    "neighbors": [
     "pico-rivera",
     "norwalk",
@@ -818,113 +388,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/5092/CA/Downey/housing-market"
   },
-  "duarte": {
-   "name": "Duarte, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "23K",
-   "schools": [],
-   "neighbors": [
-    "bradbury",
-    "monrovia",
-    "azusa",
-    "irwindale"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/duarte",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "east-los-angeles": {
-   "name": "East Los Angeles, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "119K",
-   "schools": [],
-   "neighbors": [
-    "monterey-park",
-    "commerce",
-    "maywood",
-    "vernon"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/east-los-angeles",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "east-rancho-dominguez": {
-   "name": "East Rancho Dominguez, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "15K",
-   "schools": [],
-   "neighbors": [
-    "paramount",
-    "compton",
-    "lynwood",
-    "willowbrook"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/east-rancho-dominguez",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "east-san-gabriel": {
-   "name": "East San Gabriel, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "23K",
-   "schools": [],
-   "neighbors": [
-    "temple-city",
-    "san-gabriel",
-    "san-marino",
-    "arcadia"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/east-san-gabriel",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "eastvale": {
-   "name": "Eastvale, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "71K",
-   "schools": [],
-   "neighbors": [
-    "norco",
-    "ontario",
-    "chino",
-    "corona"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/eastvale",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "el-monte": {
-   "name": "El Monte, CA Housing Market:",
+   "name": "El Monte",
    "county": "LA County",
    "zips": [
     "91731",
@@ -937,7 +402,6 @@
    "median_price": "$781K",
    "days_on_market": "50",
    "residents": "105K",
-   "schools": [],
    "neighbors": [
     "la-puente",
     "west-covina",
@@ -955,50 +419,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/5726/CA/El-Monte/housing-market"
   },
-  "florence-graham": {
-   "name": "Florence-Graham, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "62K",
-   "schools": [],
-   "neighbors": [
-    "walnut-park",
-    "huntington-park",
-    "vernon",
-    "willowbrook"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/florence-graham",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "fountain-valley": {
-   "name": "Fountain Valley, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "56K",
-   "schools": [],
-   "neighbors": [
-    "huntington-beach",
-    "westminster",
-    "costa-mesa",
-    "santa-ana"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/fountain-valley",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "fullerton": {
-   "name": "Fullerton, CA Housing Market:",
+   "name": "Fullerton",
    "county": "Orange County",
    "zips": [
     "92831",
@@ -1010,7 +432,6 @@
    "median_price": "$1.12M",
    "days_on_market": "43",
    "residents": "140K",
-   "schools": [],
    "neighbors": [
     "brea",
     "la-habra",
@@ -1029,7 +450,7 @@
    "median_source_url": "https://www.redfin.com/city/7158/CA/Fullerton/housing-market"
   },
   "garden-grove": {
-   "name": "Garden Grove, CA Housing Market:",
+   "name": "Garden Grove",
    "county": "Orange County",
    "zips": [
     "92840",
@@ -1042,7 +463,6 @@
    "median_price": "$1.01M",
    "days_on_market": "47",
    "residents": "172K",
-   "schools": [],
    "neighbors": [
     "westminster",
     "anaheim",
@@ -1060,29 +480,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/7381/CA/Garden-Grove/housing-market"
   },
-  "gardena": {
-   "name": "Gardena, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "59K",
-   "schools": [],
-   "neighbors": [
-    "west-rancho-dominguez",
-    "lawndale",
-    "hawthorne",
-    "westmont"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/gardena",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "glendale": {
-   "name": "Glendale, CA Housing Market:",
+   "name": "Glendale",
    "county": "LA County",
    "zips": [
     "91201",
@@ -1098,7 +497,6 @@
    "median_price": "$1.23M",
    "days_on_market": "47",
    "residents": "188K",
-   "schools": [],
    "neighbors": [
     "pasadena",
     "burbank",
@@ -1116,29 +514,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/7646/CA/Glendale/housing-market"
   },
-  "glendora": {
-   "name": "Glendora, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "50K",
-   "schools": [],
-   "neighbors": [
-    "san-dimas",
-    "azusa",
-    "covina",
-    "la-verne"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/glendora",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "hacienda-heights": {
-   "name": "Hacienda Heights, CA Housing Market:",
+   "name": "Hacienda Heights",
    "county": "LA County",
    "zips": [
     "91745"
@@ -1147,7 +524,6 @@
    "median_price": "$924K",
    "days_on_market": "57",
    "residents": "54K",
-   "schools": [],
    "neighbors": [
     "rowland-heights",
     "la-puente",
@@ -1165,50 +541,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/23174/CA/Hacienda-Heights/housing-market"
   },
-  "hawaiian-gardens": {
-   "name": "Hawaiian Gardens, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "13K",
-   "schools": [],
-   "neighbors": [
-    "cypress",
-    "la-palma",
-    "los-alamitos",
-    "cerritos"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/hawaiian-gardens",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "hawthorne": {
-   "name": "Hawthorne, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "84K",
-   "schools": [],
-   "neighbors": [
-    "lennox",
-    "lawndale",
-    "gardena",
-    "inglewood"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/hawthorne",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "hermosa-beach": {
-   "name": "Hermosa Beach, CA Housing Market:",
+   "name": "Hermosa Beach",
    "county": "",
    "zips": [
     "90254"
@@ -1217,7 +551,6 @@
    "median_price": "$2.3M",
    "days_on_market": "49",
    "residents": "19K",
-   "schools": [],
    "neighbors": [
     "manhattan-beach",
     "redondo-beach",
@@ -1236,7 +569,7 @@
    "median_source_url": "https://www.redfin.com/city/8536/CA/Hermosa-Beach/housing-market"
   },
   "huntington-beach": {
-   "name": "Huntington Beach, CA Housing Market:",
+   "name": "Huntington Beach",
    "county": "Orange County",
    "zips": [
     "92646",
@@ -1248,7 +581,6 @@
    "median_price": "$1.37M",
    "days_on_market": "49",
    "residents": "193K",
-   "schools": [],
    "neighbors": [
     "costa-mesa",
     "westminster",
@@ -1266,71 +598,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/9164/CA/Huntington-Beach/housing-market"
   },
-  "huntington-park": {
-   "name": "Huntington Park, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "52K",
-   "schools": [],
-   "neighbors": [
-    "walnut-park",
-    "vernon",
-    "florence-graham",
-    "maywood"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/huntington-park",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "industry": {
-   "name": "Industry, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "256",
-   "schools": [],
-   "neighbors": [
-    "la-puente",
-    "valinda",
-    "south-san-jose-hills",
-    "west-puente-valley"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/industry",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "inglewood": {
-   "name": "Inglewood, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "103K",
-   "schools": [],
-   "neighbors": [
-    "lennox",
-    "westmont",
-    "hawthorne",
-    "lawndale"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/inglewood",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "irvine": {
-   "name": "Irvine, CA Housing Market:",
+   "name": "Irvine",
    "county": "Orange County",
    "zips": [
     "92602",
@@ -1347,7 +616,6 @@
    "median_price": "$1.45M",
    "days_on_market": "70",
    "residents": "319K",
-   "schools": [],
    "neighbors": [
     "tustin",
     "newport-beach",
@@ -1365,50 +633,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/9361/CA/Irvine/housing-market"
   },
-  "irwindale": {
-   "name": "Irwindale, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "1,459",
-   "schools": [],
-   "neighbors": [
-    "baldwin-park",
-    "vincent",
-    "bradbury",
-    "azusa"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/irwindale",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "jurupa-valley": {
-   "name": "Jurupa Valley, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "108K",
-   "schools": [],
-   "neighbors": [
-    "eastvale",
-    "norco",
-    "ontario",
-    "rancho-cucamonga"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/jurupa-valley",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "la-canada-flintridge": {
-   "name": "La Ca\u00f1ada Flintridge, CA Housing Market:",
+   "name": "La Ca\u00f1ada Flintridge",
    "county": "",
    "zips": [
     "91011",
@@ -1418,7 +644,6 @@
    "median_price": "$2.16M",
    "days_on_market": "27",
    "residents": "20K",
-   "schools": [],
    "neighbors": [
     "pasadena",
     "glendale",
@@ -1436,50 +661,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/9895/CA/La-Caada-Flintridge/housing-market"
   },
-  "la-crescenta-montrose": {
-   "name": "La Crescenta-Montrose, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "20K",
-   "schools": [],
-   "neighbors": [
-    "la-canada-flintridge",
-    "glendale",
-    "burbank",
-    "altadena"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/la-crescenta-montrose",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "la-habra-heights": {
-   "name": "La Habra Heights, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "5,382",
-   "schools": [],
-   "neighbors": [
-    "la-habra",
-    "hacienda-heights",
-    "rowland-heights",
-    "whittier"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/la-habra-heights",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "la-habra": {
-   "name": "La Habra, CA Housing Market:",
+   "name": "La Habra",
    "county": "Orange County",
    "zips": [
     "90631"
@@ -1488,7 +671,6 @@
    "median_price": "$844K",
    "days_on_market": "48",
    "residents": "61K",
-   "schools": [],
    "neighbors": [
     "whittier",
     "la-mirada",
@@ -1507,7 +689,7 @@
    "median_source_url": "https://www.redfin.com/city/9975/CA/La-Habra/housing-market"
   },
   "la-mirada": {
-   "name": "La Mirada, CA Housing Market:",
+   "name": "La Mirada",
    "county": "LA County",
    "zips": [
     "90638"
@@ -1516,7 +698,6 @@
    "median_price": "$922K",
    "days_on_market": "41",
    "residents": "46K",
-   "schools": [],
    "neighbors": [
     "cerritos",
     "la-habra",
@@ -1534,29 +715,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/10208/CA/La-Mirada/housing-market"
   },
-  "la-palma": {
-   "name": "La Palma, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "15K",
-   "schools": [],
-   "neighbors": [
-    "buena-park",
-    "cerritos",
-    "cypress",
-    "hawaiian-gardens"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/la-palma",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "la-puente": {
-   "name": "La Puente, CA Housing Market:",
+   "name": "La Puente",
    "county": "LA County",
    "zips": [
     "91744",
@@ -1566,7 +726,6 @@
    "median_price": "$779K",
    "days_on_market": "47",
    "residents": "37K",
-   "schools": [],
    "neighbors": [
     "hacienda-heights",
     "west-covina",
@@ -1584,134 +743,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/10290/CA/La-Puente/housing-market"
   },
-  "la-verne": {
-   "name": "La Verne, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "30K",
-   "schools": [],
-   "neighbors": [
-    "san-dimas",
-    "claremont",
-    "pomona",
-    "glendora"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/la-verne",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "ladera-ranch": {
-   "name": "Ladera Ranch, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "26K",
-   "schools": [],
-   "neighbors": [
-    "san-juan-capistrano",
-    "laguna-niguel",
-    "mission-viejo",
-    "laguna-hills"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/ladera-ranch",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "laguna-beach": {
-   "name": "Laguna Beach, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "23K",
-   "schools": [],
-   "neighbors": [
-    "aliso-viejo",
-    "laguna-niguel",
-    "laguna-hills",
-    "laguna-woods"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/laguna-beach",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "laguna-hills": {
-   "name": "Laguna Hills, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "30K",
-   "schools": [],
-   "neighbors": [
-    "aliso-viejo",
-    "laguna-woods",
-    "mission-viejo",
-    "laguna-niguel"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/laguna-hills",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "laguna-niguel": {
-   "name": "Laguna Niguel, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "64K",
-   "schools": [],
-   "neighbors": [
-    "san-juan-capistrano",
-    "laguna-beach",
-    "aliso-viejo",
-    "ladera-ranch"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/laguna-niguel",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "laguna-woods": {
-   "name": "Laguna Woods, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "17K",
-   "schools": [],
-   "neighbors": [
-    "aliso-viejo",
-    "laguna-hills",
-    "mission-viejo",
-    "lake-forest"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/laguna-woods",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "lake-forest": {
-   "name": "Lake Forest, CA Housing Market:",
+   "name": "Lake Forest",
    "county": "Orange County",
    "zips": [
     "92630",
@@ -1721,7 +754,6 @@
    "median_price": "$1.13M",
    "days_on_market": "80",
    "residents": "87K",
-   "schools": [],
    "neighbors": [
     "mission-viejo",
     "irvine",
@@ -1740,7 +772,7 @@
    "median_source_url": "https://www.redfin.com/city/10039/CA/Lake-Forest/housing-market"
   },
   "lakewood": {
-   "name": "Lakewood, CA Housing Market:",
+   "name": "Lakewood",
    "county": "LA County",
    "zips": [
     "90712",
@@ -1751,7 +783,6 @@
    "median_price": "$874K",
    "days_on_market": "40",
    "residents": "78K",
-   "schools": [],
    "neighbors": [
     "long-beach",
     "cerritos",
@@ -1769,81 +800,26 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/10167/CA/Lakewood/housing-market"
   },
-  "lawndale": {
-   "name": "Lawndale, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "30K",
-   "schools": [],
-   "neighbors": [
-    "hawthorne",
-    "gardena",
-    "lennox",
-    "torrance"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/lawndale",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "lennox": {
-   "name": "Lennox, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "20K",
-   "schools": [],
-   "neighbors": [
-    "inglewood",
-    "hawthorne",
-    "westmont",
-    "lawndale"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/lennox",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "lomita": {
-   "name": "Lomita, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "20K",
-   "schools": [],
-   "neighbors": [
-    "rolling-hills-estates",
-    "west-carson",
-    "rolling-hills",
-    "torrance"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/lomita",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "long-beach": {
-   "name": "Long Beach, CA Housing Market:",
+   "name": "Long Beach",
    "county": "LA County",
    "zips": [
     "90802",
+    "90803",
+    "90804",
+    "90805",
+    "90806",
+    "90807",
+    "90808",
+    "90810",
+    "90813",
+    "90814",
     "90815"
    ],
    "farm": true,
    "median_price": "$889K",
    "days_on_market": "52",
    "residents": "451K",
-   "schools": [],
    "neighbors": [
     "lakewood",
     "bellflower",
@@ -1861,71 +837,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/10940/CA/Long-Beach/housing-market"
   },
-  "los-alamitos": {
-   "name": "Los Alamitos, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "12K",
-   "schools": [],
-   "neighbors": [
-    "cypress",
-    "hawaiian-gardens",
-    "seal-beach",
-    "stanton"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/los-alamitos",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "los-angeles": {
-   "name": "Los Angeles, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "3.9M",
-   "schools": [],
-   "neighbors": [
-    "inglewood",
-    "lennox",
-    "hawthorne",
-    "westmont"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/los-angeles",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "lynwood": {
-   "name": "Lynwood, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "64K",
-   "schools": [],
-   "neighbors": [
-    "south-gate",
-    "willowbrook",
-    "east-rancho-dominguez",
-    "compton"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/lynwood",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "manhattan-beach": {
-   "name": "Manhattan Beach, CA Housing Market:",
+   "name": "Manhattan Beach",
    "county": "",
    "zips": [
     "90266"
@@ -1934,7 +847,6 @@
    "median_price": "$3.84M",
    "days_on_market": "31",
    "residents": "33K",
-   "schools": [],
    "neighbors": [
     "hermosa-beach",
     "redondo-beach",
@@ -1952,29 +864,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/11576/CA/Manhattan-Beach/housing-market"
   },
-  "maywood": {
-   "name": "Maywood, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "24K",
-   "schools": [],
-   "neighbors": [
-    "bell",
-    "vernon",
-    "cudahy",
-    "huntington-park"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/maywood",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "mission-viejo": {
-   "name": "Mission Viejo, CA Housing Market:",
+   "name": "Mission Viejo",
    "county": "Orange County",
    "zips": [
     "92691",
@@ -1985,7 +876,6 @@
    "median_price": "$1.2M",
    "days_on_market": "36",
    "residents": "92K",
-   "schools": [],
    "neighbors": [
     "lake-forest",
     "irvine",
@@ -2003,50 +893,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/12331/CA/Mission-Viejo/housing-market"
   },
-  "monrovia": {
-   "name": "Monrovia, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "38K",
-   "schools": [],
-   "neighbors": [
-    "bradbury",
-    "duarte",
-    "arcadia",
-    "irwindale"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/monrovia",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "montclair": {
-   "name": "Montclair, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "38K",
-   "schools": [],
-   "neighbors": [
-    "pomona",
-    "upland",
-    "claremont",
-    "la-verne"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/montclair",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "montebello": {
-   "name": "Montebello, CA Housing Market:",
+   "name": "Montebello",
    "county": "LA County",
    "zips": [
     "90640"
@@ -2055,7 +903,6 @@
    "median_price": "$834K",
    "days_on_market": "48",
    "residents": "61K",
-   "schools": [],
    "neighbors": [
     "pico-rivera",
     "whittier",
@@ -2073,29 +920,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/12502/CA/Montebello/housing-market"
   },
-  "monterey-park": {
-   "name": "Monterey Park, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "58K",
-   "schools": [],
-   "neighbors": [
-    "east-los-angeles",
-    "alhambra",
-    "montebello",
-    "rosemead"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/monterey-park",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "newport-beach": {
-   "name": "Newport Beach, CA Housing Market:",
+   "name": "Newport Beach",
    "county": "Orange County",
    "zips": [
     "92657",
@@ -2108,7 +934,6 @@
    "median_price": "$3.94M",
    "days_on_market": "68",
    "residents": "83K",
-   "schools": [],
    "neighbors": [
     "costa-mesa",
     "irvine",
@@ -2126,50 +951,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/13193/CA/Newport-Beach/housing-market"
   },
-  "norco": {
-   "name": "Norco, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "25K",
-   "schools": [],
-   "neighbors": [
-    "eastvale",
-    "corona",
-    "jurupa-valley",
-    "chino"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/norco",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "north-tustin": {
-   "name": "North Tustin, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "26K",
-   "schools": [],
-   "neighbors": [
-    "tustin",
-    "villa-park",
-    "orange",
-    "santa-ana"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/north-tustin",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "norwalk": {
-   "name": "Norwalk, CA Housing Market:",
+   "name": "Norwalk",
    "county": "LA County",
    "zips": [
     "90650",
@@ -2179,7 +962,6 @@
    "median_price": "$764K",
    "days_on_market": "44",
    "residents": "98K",
-   "schools": [],
    "neighbors": [
     "bellflower",
     "lakewood",
@@ -2197,42 +979,24 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/13533/CA/Norwalk/housing-market"
   },
-  "ontario": {
-   "name": "Ontario, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "185K",
-   "schools": [],
-   "neighbors": [
-    "eastvale",
-    "chino",
-    "montclair",
-    "upland"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/ontario",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "orange": {
-   "name": "Orange, CA Housing Market:",
+   "name": "Orange",
    "county": "Orange County",
    "zips": [
     "92856",
     "92857",
     "92859",
     "92862",
+    "92865",
+    "92866",
+    "92867",
+    "92868",
     "92869"
    ],
    "farm": false,
    "median_price": "$1.07M",
    "days_on_market": "42",
    "residents": "138K",
-   "schools": [],
    "neighbors": [
     "tustin",
     "anaheim",
@@ -2250,32 +1014,15 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/13969/CA/Orange/housing-market"
   },
-  "paramount": {
-   "name": "Paramount, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "51K",
-   "schools": [],
-   "neighbors": [
-    "east-rancho-dominguez",
-    "bellflower",
-    "lynwood",
-    "downey"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/paramount",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "pasadena": {
-   "name": "Pasadena, CA Housing Market:",
+   "name": "Pasadena",
    "county": "LA County",
    "zips": [
     "91101",
+    "91103",
+    "91104",
+    "91105",
+    "91106",
     "91107",
     "91110",
     "91182"
@@ -2284,7 +1031,6 @@
    "median_price": "$1.2M",
    "days_on_market": "48",
    "residents": "137K",
-   "schools": [],
    "neighbors": [
     "glendale",
     "la-canada-flintridge",
@@ -2303,7 +1049,7 @@
    "median_source_url": "https://www.redfin.com/city/14498/CA/Pasadena/housing-market"
   },
   "pico-rivera": {
-   "name": "Pico Rivera, CA Housing Market:",
+   "name": "Pico Rivera",
    "county": "LA County",
    "zips": [
     "90660",
@@ -2313,7 +1059,6 @@
    "median_price": "$739K",
    "days_on_market": "65",
    "residents": "59K",
-   "schools": [],
    "neighbors": [
     "downey",
     "whittier",
@@ -2331,92 +1076,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/14737/CA/Pico-Rivera/housing-market"
   },
-  "placentia": {
-   "name": "Placentia, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "53K",
-   "schools": [],
-   "neighbors": [
-    "brea",
-    "fullerton",
-    "yorba-linda",
-    "villa-park"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/placentia",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "pomona": {
-   "name": "Pomona, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "148K",
-   "schools": [],
-   "neighbors": [
-    "montclair",
-    "la-verne",
-    "san-dimas",
-    "diamond-bar"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/pomona",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "rancho-cucamonga": {
-   "name": "Rancho Cucamonga, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "177K",
-   "schools": [],
-   "neighbors": [
-    "upland",
-    "ontario",
-    "claremont",
-    "montclair"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/rancho-cucamonga",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "rancho-santa-margarita": {
-   "name": "Rancho Santa Margarita, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "46K",
-   "schools": [],
-   "neighbors": [
-    "mission-viejo",
-    "lake-forest",
-    "ladera-ranch",
-    "laguna-hills"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/rancho-santa-margarita",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "redondo-beach": {
-   "name": "Redondo Beach, CA Housing Market:",
+   "name": "Redondo Beach",
    "county": "",
    "zips": [
     "90277",
@@ -2426,7 +1087,6 @@
    "median_price": "$1.5M",
    "days_on_market": "41",
    "residents": "68K",
-   "schools": [],
    "neighbors": [
     "hermosa-beach",
     "manhattan-beach",
@@ -2444,71 +1104,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/15507/CA/Redondo-Beach/housing-market"
   },
-  "rolling-hills-estates": {
-   "name": "Rolling Hills Estates, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "8,007",
-   "schools": [],
-   "neighbors": [
-    "lomita",
-    "rolling-hills",
-    "west-carson",
-    "torrance"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/rolling-hills-estates",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "rolling-hills": {
-   "name": "Rolling Hills, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "1,645",
-   "schools": [],
-   "neighbors": [
-    "rolling-hills-estates",
-    "lomita",
-    "torrance",
-    "west-carson"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/rolling-hills",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "rosemead": {
-   "name": "Rosemead, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "50K",
-   "schools": [],
-   "neighbors": [
-    "san-gabriel",
-    "south-el-monte",
-    "temple-city",
-    "el-monte"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/rosemead",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "rowland-heights": {
-   "name": "Rowland Heights, CA Housing Market:",
+   "name": "Rowland Heights",
    "county": "LA County",
    "zips": [
     "91748"
@@ -2517,7 +1114,6 @@
    "median_price": "$984K",
    "days_on_market": "77",
    "residents": "47K",
-   "schools": [],
    "neighbors": [
     "hacienda-heights",
     "la-puente",
@@ -2535,113 +1131,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/25415/CA/Rowland-Heights/housing-market"
   },
-  "san-clemente": {
-   "name": "San Clemente, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "63K",
-   "schools": [],
-   "neighbors": [
-    "san-juan-capistrano",
-    "dana-point",
-    "ladera-ranch",
-    "laguna-niguel"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/san-clemente",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "san-dimas": {
-   "name": "San Dimas, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "33K",
-   "schools": [],
-   "neighbors": [
-    "la-verne",
-    "glendora",
-    "pomona",
-    "covina"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/san-dimas",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "san-gabriel": {
-   "name": "San Gabriel, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "38K",
-   "schools": [],
-   "neighbors": [
-    "east-san-gabriel",
-    "rosemead",
-    "san-marino",
-    "alhambra"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/san-gabriel",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "san-juan-capistrano": {
-   "name": "San Juan Capistrano, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "35K",
-   "schools": [],
-   "neighbors": [
-    "dana-point",
-    "ladera-ranch",
-    "laguna-niguel",
-    "san-clemente"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/san-juan-capistrano",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "san-marino": {
-   "name": "San Marino, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "12K",
-   "schools": [],
-   "neighbors": [
-    "east-san-gabriel",
-    "san-gabriel",
-    "south-pasadena",
-    "pasadena"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/san-marino",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "santa-ana": {
-   "name": "Santa Ana, CA Housing Market:",
+   "name": "Santa Ana",
    "county": "Orange County",
    "zips": [
     "92701",
@@ -2655,7 +1146,6 @@
    "median_price": "$856K",
    "days_on_market": "56",
    "residents": "316K",
-   "schools": [],
    "neighbors": [
     "tustin",
     "orange",
@@ -2673,29 +1163,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/17650/CA/Santa-Ana/housing-market"
   },
-  "santa-fe-springs": {
-   "name": "Santa Fe Springs, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "19K",
-   "schools": [],
-   "neighbors": [
-    "south-whittier",
-    "norwalk",
-    "west-whittier-los-nietos",
-    "whittier"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/santa-fe-springs",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "santa-monica": {
-   "name": "Santa Monica, CA Housing Market:",
+   "name": "Santa Monica",
    "county": "",
    "zips": [
     "90401",
@@ -2708,7 +1177,6 @@
    "median_price": "$1.91M",
    "days_on_market": "55",
    "residents": "91K",
-   "schools": [],
    "neighbors": [
     "culver-city",
     "beverly-hills",
@@ -2726,29 +1194,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/17882/CA/Santa-Monica/housing-market"
   },
-  "seal-beach": {
-   "name": "Seal Beach, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "24K",
-   "schools": [],
-   "neighbors": [
-    "los-alamitos",
-    "westminster",
-    "cypress",
-    "hawaiian-gardens"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/seal-beach",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "sherman-oaks": {
-   "name": "Sherman Oaks, CA Housing Market:",
+   "name": "Sherman Oaks",
    "county": "",
    "zips": [
     "91401",
@@ -2760,7 +1207,6 @@
    "median_price": "$1.35M",
    "days_on_market": "64",
    "residents": "55K",
-   "schools": [],
    "neighbors": [
     "glendale",
     "burbank",
@@ -2778,218 +1224,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/neighborhood/2440/CA/Los-Angeles/Sherman-Oaks/housing-market"
   },
-  "sierra-madre": {
-   "name": "Sierra Madre, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "11K",
-   "schools": [],
-   "neighbors": [
-    "arcadia",
-    "monrovia",
-    "east-san-gabriel",
-    "temple-city"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/sierra-madre",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "signal-hill": {
-   "name": "Signal Hill, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "11K",
-   "schools": [],
-   "neighbors": [
-    "long-beach",
-    "lakewood",
-    "carson",
-    "hawaiian-gardens"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/signal-hill",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "south-el-monte": {
-   "name": "South El Monte, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "19K",
-   "schools": [],
-   "neighbors": [
-    "el-monte",
-    "rosemead",
-    "temple-city",
-    "san-gabriel"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/south-el-monte",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "south-gate": {
-   "name": "South Gate, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "91K",
-   "schools": [],
-   "neighbors": [
-    "lynwood",
-    "cudahy",
-    "walnut-park",
-    "bell"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/south-gate",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "south-pasadena": {
-   "name": "South Pasadena, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "26K",
-   "schools": [],
-   "neighbors": [
-    "alhambra",
-    "san-marino",
-    "san-gabriel",
-    "pasadena"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/south-pasadena",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "south-san-jose-hills": {
-   "name": "South San Jose Hills, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "20K",
-   "schools": [],
-   "neighbors": [
-    "industry",
-    "valinda",
-    "rowland-heights",
-    "west-covina"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/south-san-jose-hills",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "south-whittier": {
-   "name": "South Whittier, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "56K",
-   "schools": [],
-   "neighbors": [
-    "santa-fe-springs",
-    "whittier",
-    "la-mirada",
-    "norwalk"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/south-whittier",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "stanton": {
-   "name": "Stanton, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "41K",
-   "schools": [],
-   "neighbors": [
-    "garden-grove",
-    "cypress",
-    "westminster",
-    "los-alamitos"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/stanton",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "temescal-valley": {
-   "name": "Temescal Valley, CA",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "26K",
-   "schools": [],
-   "neighbors": [
-    "corona",
-    "rancho-santa-margarita",
-    "norco",
-    "lake-forest"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/temescal-valley",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "temple-city": {
-   "name": "Temple City, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "35K",
-   "schools": [],
-   "neighbors": [
-    "east-san-gabriel",
-    "san-gabriel",
-    "arcadia",
-    "el-monte"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/temple-city",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "torrance": {
-   "name": "Torrance, CA Housing Market:",
+   "name": "Torrance",
    "county": "",
    "zips": [
     "90501",
@@ -3002,7 +1238,6 @@
    "median_price": "$1.26M",
    "days_on_market": "35",
    "residents": "140K",
-   "schools": [],
    "neighbors": [
     "redondo-beach",
     "manhattan-beach",
@@ -3021,7 +1256,7 @@
    "median_source_url": "https://www.redfin.com/city/20094/CA/Torrance/housing-market"
   },
   "tustin": {
-   "name": "Tustin, CA Housing Market:",
+   "name": "Tustin",
    "county": "Orange County",
    "zips": [
     "92780",
@@ -3031,7 +1266,6 @@
    "median_price": "$1.08M",
    "days_on_market": "57",
    "residents": "79K",
-   "schools": [],
    "neighbors": [
     "orange",
     "anaheim",
@@ -3049,176 +1283,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/20258/CA/Tustin/housing-market"
   },
-  "upland": {
-   "name": "Upland, CA Housing Market:",
-   "county": "",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "80K",
-   "schools": [],
-   "neighbors": [
-    "claremont",
-    "montclair",
-    "rancho-cucamonga",
-    "ontario"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/upland",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "valinda": {
-   "name": "Valinda, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "22K",
-   "schools": [],
-   "neighbors": [
-    "industry",
-    "la-puente",
-    "west-covina",
-    "west-puente-valley"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/valinda",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "vernon": {
-   "name": "Vernon, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "211",
-   "schools": [],
-   "neighbors": [
-    "huntington-park",
-    "maywood",
-    "bell",
-    "walnut-park"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/vernon",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "villa-park": {
-   "name": "Villa Park, CA Housing Market:",
-   "county": "Orange County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "5,698",
-   "schools": [],
-   "neighbors": [
-    "orange",
-    "north-tustin",
-    "anaheim",
-    "placentia"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/villa-park",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "vincent": {
-   "name": "Vincent, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "16K",
-   "schools": [],
-   "neighbors": [
-    "covina",
-    "irwindale",
-    "azusa",
-    "baldwin-park"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/vincent",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "walnut-park": {
-   "name": "Walnut Park, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "15K",
-   "schools": [],
-   "neighbors": [
-    "huntington-park",
-    "florence-graham",
-    "cudahy",
-    "south-gate"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/walnut-park",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "walnut": {
-   "name": "Walnut, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "27K",
-   "schools": [],
-   "neighbors": [
-    "south-san-jose-hills",
-    "diamond-bar",
-    "west-covina",
-    "covina"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/walnut",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "west-carson": {
-   "name": "West Carson, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "23K",
-   "schools": [],
-   "neighbors": [
-    "lomita",
-    "carson",
-    "torrance",
-    "rolling-hills-estates"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/west-carson",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "west-covina": {
-   "name": "West Covina, CA Housing Market:",
+   "name": "West Covina",
    "county": "LA County",
    "zips": [
     "91790",
@@ -3230,7 +1296,6 @@
    "median_price": "$881K",
    "days_on_market": "39",
    "residents": "107K",
-   "schools": [],
    "neighbors": [
     "la-puente",
     "hacienda-heights",
@@ -3248,71 +1313,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/20753/CA/West-Covina/housing-market"
   },
-  "west-puente-valley": {
-   "name": "West Puente Valley, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "23K",
-   "schools": [],
-   "neighbors": [
-    "la-puente",
-    "baldwin-park",
-    "valinda",
-    "industry"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/west-puente-valley",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "west-rancho-dominguez": {
-   "name": "West Rancho Dominguez, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "24K",
-   "schools": [],
-   "neighbors": [
-    "willowbrook",
-    "gardena",
-    "compton",
-    "westmont"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/west-rancho-dominguez",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
-  "west-whittier-los-nietos": {
-   "name": "West Whittier-Los Nietos, CA",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "25K",
-   "schools": [],
-   "neighbors": [
-    "pico-rivera",
-    "whittier",
-    "santa-fe-springs",
-    "montebello"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/west-whittier-los-nietos",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "westminster": {
-   "name": "Westminster, CA Housing Market:",
+   "name": "Westminster",
    "county": "Orange County",
    "zips": [
     "92683",
@@ -3322,7 +1324,6 @@
    "median_price": "$1.11M",
    "days_on_market": "38",
    "residents": "90K",
-   "schools": [],
    "neighbors": [
     "garden-grove",
     "huntington-beach",
@@ -3340,39 +1341,21 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/20793/CA/Westminster/housing-market"
   },
-  "westmont": {
-   "name": "Westmont, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "34K",
-   "schools": [],
-   "neighbors": [
-    "inglewood",
-    "west-rancho-dominguez",
-    "hawthorne",
-    "lennox"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/westmont",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "whittier": {
-   "name": "Whittier, CA Housing Market:",
+   "name": "Whittier",
    "county": "LA County",
    "zips": [
     "90601",
+    "90602",
+    "90603",
+    "90604",
+    "90605",
     "90606"
    ],
    "farm": true,
    "median_price": "$892K",
    "days_on_market": "46",
    "residents": "86K",
-   "schools": [],
    "neighbors": [
     "la-mirada",
     "la-habra",
@@ -3390,29 +1373,8 @@
    "median_as_of": "2026-11-30",
    "median_source_url": "https://www.redfin.com/city/20869/CA/Whittier/housing-market"
   },
-  "willowbrook": {
-   "name": "Willowbrook, CA Housing Market:",
-   "county": "LA County",
-   "zips": [],
-   "farm": false,
-   "median_price": null,
-   "days_on_market": null,
-   "residents": "24K",
-   "schools": [],
-   "neighbors": [
-    "compton",
-    "lynwood",
-    "west-rancho-dominguez",
-    "east-rancho-dominguez"
-   ],
-   "pages": {
-    "guide": "/neighborhoods/willowbrook",
-    "first_time_buyer": null,
-    "sell_over_asking": null
-   }
-  },
   "yorba-linda": {
-   "name": "Yorba Linda, CA Housing Market:",
+   "name": "Yorba Linda",
    "county": "Orange County",
    "zips": [
     "92886",
@@ -3422,7 +1384,6 @@
    "median_price": "$1.55M",
    "days_on_market": "44",
    "residents": "66K",
-   "schools": [],
    "neighbors": [
     "brea",
     "fullerton",
