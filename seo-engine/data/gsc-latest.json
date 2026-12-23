@@ -1,62 +1,278 @@
 {
- "generated": "2026-11-12",
- "window": "2026-10-13..2026-11-09",
+ "generated": "2026-12-23",
+ "window": "2026-11-23..2026-12-20",
  "property": "sc-domain:jessetek.net",
  "totals": {
-  "rows": 37,
+  "rows": 140,
   "clicks": 0,
-  "impressions": 103
+  "impressions": 312
  },
  "near_page_one": [
   {
-   "query": "jesse onate",
-   "page": "https://jessetek.net/videos",
+   "query": "rent vs buy calculator bay area",
+   "page": "https://jessetek.net/rent-vs-buy",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 27,
    "ctr": 0,
-   "position": 10.4
+   "position": 10.8
+  },
+  {
+   "query": "sell my house fast downey ca",
+   "page": "https://jessetek.net/insights/selling-a-house-in-downey-timeline",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 9.6
+  },
+  {
+   "query": "sell my house fast downey",
+   "page": "https://jessetek.net/insights/selling-a-house-in-downey-timeline",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 13.5
+  },
+  {
+   "query": "downey vs whittier",
+   "page": "https://jessetek.net/insights/downey-vs-whittier-where-to-buy",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 18.1
   }
  ],
  "rows": [
+  {
+   "query": "30 year fixed mortgage rates los angeles",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9.5
+  },
+  {
+   "query": "40 year mortgage rates california 2025",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "query": "40 year mortgage rates california 2026",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 56.5
+  },
+  {
+   "query": "91107 pasadena",
+   "page": "https://jessetek.net/neighborhoods/pasadena",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
+  },
+  {
+   "query": "91702 zip code",
+   "page": "https://jessetek.net/neighborhoods/azusa",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "91710 chino ca",
+   "page": "https://jessetek.net/neighborhoods/chino",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
   {
    "query": "agent jesse",
    "page": "https://jessetek.net/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 5
+   "position": 2
   },
   {
-   "query": "am i ready for a house",
-   "page": "https://jessetek.net/buyer-quiz",
+   "query": "alhambra average rent",
+   "page": "https://jessetek.net/neighborhoods/alhambra",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 76
+   "position": 11
+  },
+  {
+   "query": "aliso viejo zip code",
+   "page": "https://jessetek.net/neighborhoods/aliso-viejo",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "all cash offer in la",
+   "page": "https://jessetek.net/insights/cash-offer-vs-listing-your-house-los-angeles",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "query": "am i ready for a house",
+   "page": "https://jessetek.net/move",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 74
   },
   {
    "query": "am i ready to buy a house quiz",
-   "page": "https://jessetek.net/buyer-quiz",
+   "page": "https://jessetek.net/move",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 72.3
+   "position": 63
   },
   {
-   "query": "buy a house in montebello ca",
-   "page": "https://jessetek.net/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "capital gains calculator home sale",
+   "query": "assets calculator california",
    "page": "https://jessetek.net/seller-net",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 82
+   "position": 10
+  },
+  {
+   "query": "average cost to sell a house in california",
+   "page": "https://jessetek.net/insights/cost-to-sell-a-house-los-angeles-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 74
+  },
+  {
+   "query": "average home price in laguna beach ca",
+   "page": "https://jessetek.net/neighborhoods/laguna-beach",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "query": "average monthly mortgage payment california 2026",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "query": "average mortgage payment california 2026",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "query": "average rent in alhambra",
+   "page": "https://jessetek.net/neighborhoods/alhambra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "average rent in los angeles vs mortgage",
+   "page": "https://jessetek.net/insights/rent-vs-buy-by-city-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "query": "best neighborhoods in downey",
+   "page": "https://jessetek.net/insights/best-neighborhoods-in-downey",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 39.5
+  },
+  {
+   "query": "california buyer agent commission",
+   "page": "https://jessetek.net/insights/who-pays-buyers-agent-california",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 95.5
+  },
+  {
+   "query": "california home mortgage rates december 2025",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "query": "california interest rates chart",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "california mortgage interest rates january 2026",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "query": "california mortgage rate trends",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 45.8
+  },
+  {
+   "query": "california mortgage rates 2026",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 48.7
+  },
+  {
+   "query": "california mortgage rates chart",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 86
+  },
+  {
+   "query": "california mortgage rates december 2025",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 69.5
+  },
+  {
+   "query": "california mortgage rates history",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 70.7
   },
   {
    "query": "capital gains calculator home sale california",
@@ -64,83 +280,299 @@
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 85
+   "position": 56
   },
   {
-   "query": "capital gains tax on home sale calculator",
-   "page": "https://jessetek.net/seller-net",
+   "query": "chino ca housing market",
+   "page": "https://jessetek.net/neighborhoods/chino",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 76
+   "position": 7
   },
   {
-   "query": "dundee heights pasadena",
-   "page": "https://jessetek.net/neighborhoods/pasadena",
+   "query": "chino hills ca housing market",
+   "page": "https://jessetek.net/neighborhoods/chino-hills",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 78
+   "position": 10
   },
   {
-   "query": "estimated net",
-   "page": "https://jessetek.net/seller-net",
+   "query": "city of walnut park ca",
+   "page": "https://jessetek.net/neighborhoods/walnut-park",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 71
+   "position": 32
   },
   {
-   "query": "estimated net proceeds",
-   "page": "https://jessetek.net/seller-net",
+   "query": "closer to lax",
+   "page": "https://jessetek.net/insights/best-socal-cities-to-buy-2026",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 68
+   "position": 16
   },
   {
-   "query": "first time home buyer",
-   "page": "https://jessetek.net/",
+   "query": "covina ca housing market",
+   "page": "https://jessetek.net/neighborhoods/covina",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 1
+   "position": 11
   },
   {
-   "query": "house for sale in montebello",
-   "page": "https://jessetek.net/",
+   "query": "current 30 year fixed mortgage rate california march 2026",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 64.7
+  },
+  {
+   "query": "current 30 year fixed mortgage rates california march 2026",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "query": "current 30 year mortgage rates california october 2025",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "dana point ca housing market",
+   "page": "https://jessetek.net/neighborhoods/dana-point",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "do 40 year fixed mortgages exist in california 2026",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 44.7
+  },
+  {
+   "query": "downey ca sales tax",
+   "page": "https://jessetek.net/insights/living-in-downey-ca",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 1
+   "position": 34
+  },
+  {
+   "query": "downey california sales tax rate",
+   "page": "https://jessetek.net/insights/living-in-downey-ca",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "query": "downey neighborhoods",
+   "page": "https://jessetek.net/insights/best-neighborhoods-in-downey",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "query": "downey real estate agent",
+   "page": "https://jessetek.net/real-estate-agent-downey",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 35.2
+  },
+  {
+   "query": "downey real estate agent",
+   "page": "https://jessetek.net/sellers",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 81
+  },
+  {
+   "query": "downey sales tax",
+   "page": "https://jessetek.net/insights/living-in-downey-ca",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "query": "downey sales tax 2026",
+   "page": "https://jessetek.net/insights/living-in-downey-ca",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "query": "downey tax rate",
+   "page": "https://jessetek.net/insights/living-in-downey-ca",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "query": "downey vs whittier",
+   "page": "https://jessetek.net/insights/downey-vs-whittier-where-to-buy",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 18.1
+  },
+  {
+   "query": "florence graham california",
+   "page": "https://jessetek.net/neighborhoods/florence-graham",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 31
+  },
+  {
+   "query": "florence-graham ca city guide",
+   "page": "https://jessetek.net/neighborhoods/florence-graham",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13.5
+  },
+  {
+   "query": "home values in laguna beach ca",
+   "page": "https://jessetek.net/neighborhoods/laguna-beach",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "query": "how much do i need to make to buy a house in la",
+   "page": "https://jessetek.net/insights/income-needed-to-buy-a-house-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67
+  },
+  {
+   "query": "how much does it cost to sell a house in california",
+   "page": "https://jessetek.net/insights/cost-to-sell-a-house-los-angeles-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "how much house can i afford in los angeles",
+   "page": "https://jessetek.net/insights/income-needed-to-buy-a-house-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
+  },
+  {
+   "query": "how much is my house worth in santa ana",
+   "page": "https://www.jessetek.net/sell-over-asking-santa-ana",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "query": "is it cheaper to rent or buy in la",
+   "page": "https://jessetek.net/insights/rent-vs-buy-by-city-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 48.3
+  },
+  {
+   "query": "itin home loan california",
+   "page": "https://jessetek.net/insights/itin-home-loan-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 97
+  },
+  {
+   "query": "itin home loan los angeles",
+   "page": "https://jessetek.net/insights/itin-home-loan-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "query": "itin loans california",
+   "page": "https://jessetek.net/insights/itin-home-loan-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 96
+  },
+  {
+   "query": "itin mortgage california",
+   "page": "https://jessetek.net/insights/itin-home-loan-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 97
+  },
+  {
+   "query": "itin mortgage loans california",
+   "page": "https://jessetek.net/insights/itin-home-loan-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 96
+  },
+  {
+   "query": "itin mortgage loans in california",
+   "page": "https://jessetek.net/insights/itin-home-loan-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 98
+  },
+  {
+   "query": "jaeger park claremont",
+   "page": "https://jessetek.net/neighborhoods/claremont",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67
   },
   {
    "query": "jesse onate",
    "page": "https://jessetek.net/",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 5,
    "ctr": 0,
-   "position": 3.3
+   "position": 2.6
   },
   {
    "query": "jesse onate",
    "page": "https://jessetek.net/about",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 5.5
+   "position": 4
   },
   {
    "query": "jesse onate",
-   "page": "https://jessetek.net/buyer",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 12
-  },
-  {
-   "query": "jesse onate",
-   "page": "https://jessetek.net/service-areas",
+   "page": "https://jessetek.net/rent-vs-buy",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
@@ -148,35 +580,107 @@
   },
   {
    "query": "jesse onate",
-   "page": "https://jessetek.net/videos",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 10.4
-  },
-  {
-   "query": "jtek crm",
-   "page": "https://jessetek.net/",
+   "page": "https://jessetek.net/reviews",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 1
   },
   {
-   "query": "montebello realtor",
-   "page": "https://jessetek.net/",
+   "query": "jesse onate",
+   "page": "https://jessetek.net/videos",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 7.7
+   "position": 10
   },
   {
-   "query": "mortgage rate alert service",
-   "page": "https://jessetek.net/rates",
+   "query": "jtek margarita",
+   "page": "https://jessetek.net/neighborhoods/rancho-santa-margarita",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 1,
    "ctr": 0,
-   "position": 27.2
+   "position": 20
+  },
+  {
+   "query": "la county property tax rate",
+   "page": "https://jessetek.net/insights/property-tax-rate-by-city-los-angeles-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "query": "laguna niguel zipcode",
+   "page": "https://jessetek.net/neighborhoods/laguna-niguel",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "query": "landlord selling house tenants rights california",
+   "page": "https://jessetek.net/insights/selling-a-house-with-tenants-california",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "query": "laredo ranch california",
+   "page": "https://jessetek.net/neighborhoods/ladera-ranch",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "query": "lennox california map",
+   "page": "https://jessetek.net/neighborhoods/lennox",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "query": "lennox realtor",
+   "page": "https://jessetek.net/neighborhoods/lennox",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "query": "living in north tustin california",
+   "page": "https://jessetek.net/neighborhoods/north-tustin",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 51.5
+  },
+  {
+   "query": "los angeles city property tax rate",
+   "page": "https://jessetek.net/insights/property-tax-rate-by-city-los-angeles-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "query": "los angeles county tax rate",
+   "page": "https://jessetek.net/insights/property-tax-rate-by-city-los-angeles-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "los angeles transfer tax",
+   "page": "https://jessetek.net/insights/transfer-tax-by-city-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
   },
   {
    "query": "mortgage rate text alerts",
@@ -184,135 +688,479 @@
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 25.5
+   "position": 24
   },
   {
-   "query": "ontario realtor",
+   "query": "mortgage rate trends california",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "query": "mortgage rates california history",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "mortgage rates california trend",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 41
+  },
+  {
+   "query": "moving to north tustin california",
+   "page": "https://jessetek.net/neighborhoods/north-tustin",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "query": "near fullerton",
+   "page": "https://jessetek.net/insights/best-socal-cities-to-buy-2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "orange county transfer tax",
+   "page": "https://jessetek.net/insights/transfer-tax-by-city-los-angeles-orange-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "rate text",
+   "page": "https://jessetek.net/rates",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "query": "realtor+quince",
    "page": "https://jessetek.net/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 18
+   "position": 5
   },
   {
-   "query": "pre-qualified experts",
-   "page": "https://www.jessetek.net/insights/buyer-deep-dive-pre-approval-vs-pre-qual",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 56
-  },
-  {
-   "query": "prequalification insights",
-   "page": "https://www.jessetek.net/insights/buyer-deep-dive-pre-approval-vs-pre-qual",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 50.5
-  },
-  {
-   "query": "prequalification solutions",
-   "page": "https://www.jessetek.net/insights/buyer-deep-dive-pre-approval-vs-pre-qual",
+   "query": "redondo beach transfer tax",
+   "page": "https://jessetek.net/insights/transfer-tax-by-city-los-angeles-orange-county",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 99
-  },
-  {
-   "query": "real estate",
-   "page": "https://jessetek.net/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "real estate agent",
-   "page": "https://jessetek.net/",
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 3.5
-  },
-  {
-   "query": "real estate agent in montebello",
-   "page": "https://jessetek.net/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "real estate agent near me",
-   "page": "https://jessetek.net/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 4.2
-  },
-  {
-   "query": "realtor",
-   "page": "https://jessetek.net/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "realtor near me",
-   "page": "https://jessetek.net/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 6
+   "position": 51
   },
   {
    "query": "rent vs buy calculator bay area",
    "page": "https://jessetek.net/rent-vs-buy",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 27,
    "ctr": 0,
-   "position": 1
+   "position": 10.8
   },
   {
    "query": "rent vs buy calculator california",
    "page": "https://jessetek.net/rent-vs-buy",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 43.7
+   "position": 54
   },
   {
    "query": "rent vs buy calculator los angeles",
    "page": "https://jessetek.net/rent-vs-buy",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 81.2
+   "position": 68
   },
   {
-   "query": "sell my house montebello ca",
-   "page": "https://jessetek.net/",
+   "query": "rent vs buy los angeles",
+   "page": "https://jessetek.net/insights/rent-vs-buy-by-city-los-angeles-orange-county",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 11
+   "position": 74
   },
   {
-   "query": "seller's net proceeds calculator",
+   "query": "san clemente ca housing market",
+   "page": "https://jessetek.net/neighborhoods/san-clemente",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 4.6
+  },
+  {
+   "query": "san marino california",
+   "page": "https://jessetek.net/neighborhoods/san-marino",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "query": "san marino california zip code",
+   "page": "https://jessetek.net/neighborhoods/san-marino",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "san marino pasadena",
+   "page": "https://jessetek.net/neighborhoods/san-marino",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "query": "sell my house as is santa ana ca",
+   "page": "https://www.jessetek.net/sell-over-asking-santa-ana",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 22.4
+  },
+  {
+   "query": "sell my house fast downey",
+   "page": "https://jessetek.net/insights/selling-a-house-in-downey-timeline",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 13.5
+  },
+  {
+   "query": "sell my house fast downey",
+   "page": "https://jessetek.net/sellers",
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "query": "sell my house fast downey ca",
+   "page": "https://jessetek.net/insights/selling-a-house-in-downey-timeline",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 9.6
+  },
+  {
+   "query": "sell my house fast santa ana ca",
+   "page": "https://www.jessetek.net/sell-over-asking-santa-ana",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "query": "sell my house in valinda",
+   "page": "https://jessetek.net/neighborhoods/valinda",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 31
+  },
+  {
+   "query": "sell my house santa ana",
+   "page": "https://www.jessetek.net/sell-over-asking-santa-ana",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 30.5
+  },
+  {
+   "query": "sell your house fast downey",
+   "page": "https://jessetek.net/insights/selling-a-house-in-downey-timeline",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.7
+  },
+  {
+   "query": "should i buy a house quiz",
+   "page": "https://jessetek.net/move",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "south el monte home values",
+   "page": "https://jessetek.net/neighborhoods/south-el-monte",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 41
+  },
+  {
+   "query": "south san jose",
+   "page": "https://jessetek.net/neighborhoods/south-san-jose-hills",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
+  },
+  {
+   "query": "south san jose hills",
+   "page": "https://jessetek.net/neighborhoods/south-san-jose-hills",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "query": "south san jose hills ca",
+   "page": "https://jessetek.net/neighborhoods/south-san-jose-hills",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 53
+  },
+  {
+   "query": "south whittier california",
+   "page": "https://jessetek.net/neighborhoods/south-whittier",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83
+  },
+  {
+   "query": "south whittier zip code",
+   "page": "https://jessetek.net/neighborhoods/south-whittier",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "query": "southern california mortgage rates",
+   "page": "https://jessetek.net/insights/socal-mortgage-rate-history",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "query": "streeteasy for los angeles",
+   "page": "https://jessetek.net/neighborhoods/east-los-angeles",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "query": "tax rate for la county",
+   "page": "https://jessetek.net/insights/property-tax-rate-by-city-los-angeles-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 79
+  },
+  {
+   "query": "temescal ca",
+   "page": "https://jessetek.net/neighborhoods/temescal-valley",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "query": "temescal valley",
+   "page": "https://jessetek.net/neighborhoods/temescal-valley",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "query": "to buy",
+   "page": "https://jessetek.net/insights/best-socal-cities-to-buy-2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "query": "top real estate agents in downey ca",
+   "page": "https://jessetek.net/sellers",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "query": "valinda ca houses for sale",
+   "page": "https://jessetek.net/neighborhoods/valinda",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "walnut park ca",
+   "page": "https://jessetek.net/neighborhoods/walnut-park",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 56.3
+  },
+  {
+   "query": "walnut park california",
+   "page": "https://jessetek.net/neighborhoods/walnut-park",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "query": "west carson",
+   "page": "https://jessetek.net/neighborhoods/west-carson",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "query": "west carson ca",
+   "page": "https://jessetek.net/neighborhoods/west-carson",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "query": "west carson california",
+   "page": "https://jessetek.net/neighborhoods/west-carson",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "query": "west puente valley",
+   "page": "https://jessetek.net/neighborhoods/west-puente-valley",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "query": "west puente valley ca",
+   "page": "https://jessetek.net/neighborhoods/west-puente-valley",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "query": "west whittier los nietos",
+   "page": "https://jessetek.net/neighborhoods/west-whittier-los-nietos",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "westlake village tax rate 2026",
+   "page": "https://jessetek.net/insights/property-tax-rate-by-city-los-angeles-county",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "what will i make",
    "page": "https://jessetek.net/seller-net",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 77
+   "position": 31
+  },
+  {
+   "query": "what would i make",
+   "page": "https://jessetek.net/seller-net",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90
+  },
+  {
+   "query": "who pays realtor commission in california",
+   "page": "https://jessetek.net/insights/who-pays-buyers-agent-california",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83
+  },
+  {
+   "query": "who pays realtor fees in california",
+   "page": "https://jessetek.net/insights/who-pays-buyers-agent-california",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
+  },
+  {
+   "query": "why move to downey",
+   "page": "https://jessetek.net/insights/living-in-downey-ca",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 35
+  },
+  {
+   "query": "zellow",
+   "page": "https://jessetek.net/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   },
   {
    "query": "zillow",
    "page": "https://jessetek.net/",
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 6,
    "ctr": 0,
-   "position": 2.9
+   "position": 4
+  },
+  {
+   "query": "zilow",
+   "page": "https://jessetek.net/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "query": "zip code laguna niguel ca",
+   "page": "https://jessetek.net/neighborhoods/laguna-niguel",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
+  },
+  {
+   "query": "zip code vernon ca",
+   "page": "https://jessetek.net/neighborhoods/vernon",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81
   }
  ]
 }

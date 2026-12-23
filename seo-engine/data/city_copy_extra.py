@@ -3,7 +3,7 @@ Why: Google left most /sell-over-asking-<city> and /first-time-buyer-<city> page
 paragraphs were the same on every city. These sections are built from each city's own county record, so no
 two pages say the same thing.
 Facts: LA County Assessor 2026 roll and LA County Auditor tax rates, as pulled into seo-engine/data/la-county-houses.json
-(2026-12-15). OC cities: Zillow ZHVI and rent index, October 2026 (seo-engine/data/zillow-rent-condo.json).
+(2026-12-15). OC cities: Zillow tokens, see city_copy_market.py.
 Rules: describe the homes and the numbers, never who lives in a city or who it suits (fair housing). No dashes.
 Each heading is different on purpose."""
 
@@ -94,12 +94,12 @@ HOMES = {
   ('Many homes have not sold in decades.', '44% of houses here last had their tax value reset before 2000. A house held that long often needs updating, which can be a way to buy below the top price.'),
   ('More condos than you would guess.', 'The county counts 1,062 condos next to 8,641 houses, about 1 in 9. A condo is a real option here.')]),
  'anaheim': ('What Anaheim homes cost by type', [
-  ('Houses climbed faster than condos.', 'A typical Anaheim house is about $978,000, up from about $775,000 five years ago. Condos went from about $539,000 to about $646,000. The gap between them is now about $330,000.'),
-  ('Rent is the comparison.', 'Typical rent here is about $2,700 a month. Put it next to the monthly cost of a condo in the table above before you decide.')]),
+  ('Houses climbed faster than condos.', 'A typical Anaheim house is about {house}, up from about {house.y5} five years ago. Condos went from about {condo.y5} to about {condo}. The gap between them is now about {house-condo}.'),
+  ('Rent is the comparison.', 'Typical rent here is about {rent} a month. Put it next to the monthly cost of a condo in the table above before you decide.')]),
  'garden-grove': ('Garden Grove by home type', [
-  ('A wide gap between condos and houses.', 'A typical house is about $1,026,000 and a typical condo about $575,000. That $450,000 gap is why the city loan goes furthest on a condo.'),
-  ('Ten years of growth.', 'The typical house went from about $498,000 ten years ago to about $1,026,000 now. Condos went from about $311,000 to about $575,000.')]),
+  ('A wide gap between condos and houses.', 'A typical house is about {house} and a typical condo about {condo}. That gap of about {house-condo} is why the city loan goes furthest on a condo.'),
+  ('Ten years of growth.', 'The typical house went from about {house.y10} ten years ago to about {house} now. Condos went from about {condo.y10} to about {condo}.')]),
  'santa-ana': ("Santa Ana's price ladder", [
-  ('The lowest condo prices in this group.', 'A typical Santa Ana condo is about $475,000, less than Anaheim at about $646,000 or Garden Grove at about $575,000. With the city loan, it is one of the lowest cost ways into Orange County.'),
-  ('Houses sit near $920,000.', 'A typical house is about $921,000, up from about $723,000 five years ago. Typical rent is about $2,790 a month.')]),
+  ('The lowest condo prices in this group.', 'A typical Santa Ana condo is about {condo}, less than Anaheim at about {condo@anaheim} or Garden Grove at about {condo@garden-grove}. With the city loan, it is one of the lowest cost ways into Orange County.'),
+  ('Houses are a long step up.', 'A typical house is about {house}, up from about {house.y5} five years ago. Typical rent is about {rent} a month.')]),
 }

@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="Rate drops hit different when you get them first. Weekly rate updates texted every Thursday at 11:30am.">
 <meta name="twitter:image" content="https://jessetek.net/img/og-rates.jpg">
 <link rel="preconnect" href="https://api.jtek.pro">
-<link rel="stylesheet" href="/css/main.min.css?v=52">
+<link rel="stylesheet" href="/css/main.min.css?v=53">
 <meta name="theme-color" content="#9ED4EF">
 <link rel="icon" href="/favicon.ico?v=2" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png?v=2">
@@ -52,7 +52,7 @@
 .rv2-hl .hl:nth-child(3)>span{animation-delay:.41s}
 @keyframes rv2Rise{to{transform:translateY(0)}}
 .rates-hero h1 .g{background:linear-gradient(120deg,#030302,#030302,#030302,#030302);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.rv2-hl .hl>span.g{animation:rv2Rise .85s cubic-bezier(.2,.65,.2,1) .41s forwards,rv2Shimmer 8s ease-in-out 1.4s infinite}
+.rv2-hl .hl>span.g{animation:rv2Rise .85s cubic-bezier(.2,.65,.2,1) .41s forwards;}
 @keyframes rv2Shimmer{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 
 /* --- Countdown --- */
@@ -65,8 +65,6 @@
 @keyframes rv2Pop{0%{transform:translateY(-6px)}100%{transform:translateY(0)}}
 
 /* --- Cursor-following glow orb (hero) --- */
-.rv2-orb{position:absolute;width:540px;height:540px;border-radius:50%;left:0;top:0;background:radial-gradient(circle,rgba(41,151,255,.16) 0%,rgba(3,3,2,0.048) 40%,transparent 65%);filter:blur(54px);pointer-events:none;z-index:1;opacity:0;transition:opacity .7s ease,transform .5s cubic-bezier(.2,.6,.25,1);will-change:transform}
-.rv2-orb.live{opacity:1}
 
 /* --- Chart hover tooltip --- */
 .rv2-tipline{position:absolute;width:1px;background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(3,3,2,0.24));pointer-events:none;z-index:4}
@@ -81,21 +79,21 @@
 
 /* --- Form card halo --- */
 .rv2-glow{position:relative;border-radius:26px}
-.rv2-glow::before{content:'';position:absolute;inset:-42%;z-index:0;background:conic-gradient(rgba(3,3,2,0.0) 0deg,rgba(3,3,2,0.3) 90deg,rgba(3,3,2,0.33) 170deg,rgba(41,151,255,.25) 230deg,rgba(3,3,2,0.0) 300deg);animation:rv2Spin 8s linear infinite;filter:blur(30px);opacity:.55;pointer-events:none}
+.rv2-glow::before{content:'';position:absolute;inset:-42%;z-index:0;background:conic-gradient(rgba(3,3,2,0.0) 0deg,rgba(3,3,2,0.3) 90deg,rgba(3,3,2,0.33) 170deg,rgba(41,151,255,.25) 230deg,rgba(3,3,2,0.0) 300deg);filter:blur(30px);opacity:.55;pointer-events:none}
 .rv2-glow .rates-form-card{position:relative;z-index:1}
 @keyframes rv2Spin{to{transform:rotate(360deg)}}
 
 /* --- How-it-works flow --- */
 .rates-how-flow{display:grid;grid-template-columns:1fr 44px 1fr 44px 1fr;align-items:stretch}
 .rates-how-card{background:#fff;border-radius:22px;padding:32px 26px 28px;box-shadow:var(--shadow);border:1px solid rgba(0,0,0,.04);text-align:center;position:relative;z-index:1;transition:transform .3s ease,box-shadow .3s ease}
-.rates-how-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.rates-how-card:hover{box-shadow:var(--shadow-hover)}
 .rates-how-chip{display:inline-block;font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue);background:rgba(3,3,2,0.048);border-radius:100px;padding:5px 13px;margin-bottom:14px}
 .rates-how-ic{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#030302,#030302);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;color:#fff;box-shadow:0 10px 24px rgba(3,3,2,0.168)}
 .rates-how-card h3{font-size:19px;font-weight:700;letter-spacing:-.3px;color:var(--text);margin-bottom:6px}
 .rates-how-card p{font-size:14.5px;color:var(--text2);line-height:1.55;max-width:230px;margin:0 auto}
 .rates-how-link{display:flex;align-items:center;justify-content:center;color:rgba(3,3,2,0.27)}
 .rates-how-link svg{width:30px;height:18px;overflow:visible}
-.rates-how-dash{stroke-dasharray:4 7;animation:howDashFlow 1.1s linear infinite}
+.rates-how-dash{stroke-dasharray:4 7;}
 @keyframes howDashFlow{to{stroke-dashoffset:-11}}
 
 /* --- Phone glow --- */
@@ -110,7 +108,6 @@
 .rv2-lab-price b{font-size:34px;font-weight:800;letter-spacing:-1.2px;color:var(--text);font-variant-numeric:tabular-nums}
 #labRange{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:99px;background:linear-gradient(90deg,#030302,#030302) 0/var(--fill,25%) 100% no-repeat,rgba(0,0,0,.08);outline:none;cursor:pointer}
 #labRange::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid #030302;box-shadow:0 4px 14px rgba(3,3,2,0.24);transition:transform .15s ease}
-#labRange::-webkit-slider-thumb:hover{transform:scale(1.15)}
 #labRange::-webkit-slider-thumb:active{transform:scale(1.28)}
 #labRange::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:2px solid #030302;box-shadow:0 4px 14px rgba(3,3,2,0.24)}
 .rv2-lab-scale{display:flex;justify-content:space-between;font-size:11px;color:var(--text3);font-weight:600;letter-spacing:.5px;margin-top:8px}
@@ -130,7 +127,7 @@
 /* --- CTA countdown line --- */
 .rv2-cta-count{display:inline-flex;align-items:center;gap:9px;margin-bottom:26px;padding:9px 18px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-size:13.5px;color:rgba(255,255,255,.7);font-weight:500}
 .rv2-cta-count b{color:#fff;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.3px}
-.rv2-cta-count::before{content:'';width:7px;height:7px;border-radius:50%;background:#34c759;box-shadow:0 0 0 0 rgba(52,199,89,.5);animation:liveDot 1.6s ease-out infinite}
+.rv2-cta-count::before{content:'';width:7px;height:7px;border-radius:50%;background:#34c759;box-shadow:0 0 0 0 rgba(52,199,89,.5);}
 
 /* --- Motion + responsive guards --- */
 @media (prefers-reduced-motion:reduce){
@@ -139,7 +136,6 @@
   .rv2-glow::before{animation:none}
   .rates-how-dash{animation:none}
   .rv2-cell b.tick{animation:none}
-  .rv2-orb{display:none}
 }
 @media (max-width:900px){
   .rates-how-flow{grid-template-columns:1fr}
@@ -173,7 +169,7 @@
   background:#030302;color:#fff;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:-.1px;text-decoration:none;
   transition:transform .25s ease,height .35s cubic-bezier(.25,.46,.45,.94),font-size .35s cubic-bezier(.25,.46,.45,.94),padding .35s cubic-bezier(.25,.46,.45,.94),background .2s;
 }
-.nav-cta2:hover{transform:scale(1.04);background:#26261f}
+.nav-cta2:hover{background:#26261f}
 .nav-hamburger{border-radius:999px}
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
@@ -181,7 +177,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=38">
+<link rel="stylesheet" href="/css/kb.css?v=39">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#9ED4EF;--th2:#B8CAF5">
@@ -765,44 +761,6 @@
     range.addEventListener('input', render);
     window.__labRefresh = render;
     render();
-  })();
-
-  // ---- Hero glow orb follows the cursor ----
-  (function orb(){
-    var orbEl = document.getElementById('rv2Orb');
-    var hero = document.querySelector('.rates-hero');
-    if(!orbEl || !hero) return;
-    if(!window.matchMedia('(pointer: fine)').matches) return;
-    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    hero.addEventListener('mousemove', function(e){
-      var r = hero.getBoundingClientRect();
-      orbEl.style.transform = 'translate(' + (e.clientX - r.left - 270) + 'px,' + (e.clientY - r.top - 270) + 'px)';
-      orbEl.classList.add('live');
-    });
-    hero.addEventListener('mouseleave', function(){ orbEl.classList.remove('live'); });
-  })();
-
-  // ---- Magnetic CTA button ----
-  (function magnetic(){
-    var btn = document.getElementById('ratesScrollTop');
-    if(!btn) return;
-    if(!window.matchMedia('(pointer: fine)').matches) return;
-    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var zone = btn.closest('.rates-cta-inner') || btn.parentElement;
-    btn.style.transition = 'transform .25s cubic-bezier(.2,.6,.25,1)';
-    zone.addEventListener('mousemove', function(e){
-      var r = btn.getBoundingClientRect();
-      var cx = r.left + r.width/2, cy = r.top + r.height/2;
-      var dx = e.clientX - cx, dy = e.clientY - cy;
-      var dist = Math.hypot(dx, dy);
-      if(dist < 130){
-        var pull = (130 - dist) / 130;
-        btn.style.transform = 'translate(' + (dx*.22*pull) + 'px,' + (dy*.22*pull) + 'px)';
-      } else {
-        btn.style.transform = '';
-      }
-    });
-    zone.addEventListener('mouseleave', function(){ btn.style.transform = ''; });
   })();
 
   // Live MORTGAGE30US chart: fetches /api/rates which proxies FRED.

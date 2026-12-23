@@ -219,7 +219,6 @@ html body .hero-reveal .client-thumb{box-shadow:var(--shadow)!important;border:4
 
 /* bento tiles: white windows and pastel tiles, no dark slabs */
 .bc{box-shadow:var(--shadow)!important;border:1px solid var(--kb-line)}
-.bc:hover{transform:translateY(-3px)!important}
 .bc-reviews,.bc-comms,.bc-contacts,.bc-offmarket{background:#fff!important}
 .bc-instagram,.bc-docusign{background:var(--kb-tile)!important}
 .bc-families{background:var(--kb-grain),var(--kb-yellow)!important;background-blend-mode:overlay}
@@ -538,7 +537,7 @@ html body .footer-bot p,html body .f-dre,html body .f-eho,html body .f-jtek{colo
 .sm-card.has-city .sm-labels text.on{opacity:0}
 .sm-pin{transition:opacity .25s}
 .sm-pin.off{opacity:0;pointer-events:none}
-.sm-pin-in{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
+.sm-pin-in{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .45s cubic-bezier(.22,1,.36,1)}
 .sm-card.in .sm-pin-in{transform:scale(1)}
 .sm-pin circle{vector-effect:non-scaling-stroke;stroke-width:var(--sw,2px)}
 .sm-pin-b circle{fill:var(--kb-ink);stroke:#fff}
@@ -660,7 +659,7 @@ html body .footer-bot p,html body .f-dre,html body .f-eho,html body .f-jtek{colo
 .svc-ctrl{position:absolute;right:16px;bottom:34px;z-index:3;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;box-shadow:0 2px 14px rgba(3,3,2,.16),0 0 0 .5px rgba(3,3,2,.1)}
 .svc-ctrl .svc-btn+.svc-btn{border-top:.5px solid rgba(3,3,2,.14)}
 .svc-home{position:absolute;right:16px;top:16px;z-index:3;border-radius:14px;box-shadow:0 2px 14px rgba(3,3,2,.16),0 0 0 .5px rgba(3,3,2,.1)}
-.svc-card{position:absolute;left:16px;bottom:16px;z-index:3;display:flex;align-items:center;gap:14px;max-width:min(460px,calc(100% - 92px));padding:12px 14px 12px 12px;border-radius:20px;text-decoration:none;color:var(--kb-ink)!important;background:rgba(255,255,255,.86);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);box-shadow:0 8px 30px rgba(3,3,2,.18),0 0 0 .5px rgba(3,3,2,.1);animation:svcIn .22s cubic-bezier(.2,.9,.3,1.2)}
+.svc-card{position:absolute;left:16px;bottom:16px;z-index:3;display:flex;align-items:center;gap:14px;max-width:min(460px,calc(100% - 92px));padding:12px 14px 12px 12px;border-radius:20px;text-decoration:none;color:var(--kb-ink)!important;background:rgba(255,255,255,.86);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);box-shadow:0 8px 30px rgba(3,3,2,.18),0 0 0 .5px rgba(3,3,2,.1);animation:svcIn .22s cubic-bezier(.22,1,.36,1)}
 .svc-card[hidden]{display:none}
 @keyframes svcIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
 .svc-card-swatch{flex:none;width:46px;height:46px;border-radius:13px;border:1px solid rgba(3,3,2,.1)}
@@ -807,7 +806,7 @@ a.hv-row:hover{background:var(--kb-tile)}
 /* rank strip */
 .hub-strip{position:relative;height:74px;margin:6px 8px 0;border-bottom:2px solid var(--kb-line)}
 .hub-dot{position:absolute;bottom:-6px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:rgba(3,3,2,.16);transition:transform .12s,background .12s}
-.hub-dot:hover{transform:scale(1.9);background:var(--kb-ink);z-index:3}
+.hub-dot:hover{background:var(--kb-ink);z-index:3}
 .hub-dot.nb{background:rgba(3,3,2,.5)}
 .hub-dot.me{width:20px;height:20px;margin-left:-10px;bottom:-11px;background:var(--kb-ink);border:4px solid #fff;box-shadow:0 2px 8px rgba(3,3,2,.3);z-index:2}
 .hub-strip-me-r{transform:translateX(calc(-100% + 12px))!important}.hub-strip-me-l{transform:translateX(-12px)!important}
@@ -901,19 +900,17 @@ a.hv-row:hover{background:var(--kb-tile)}
 .sa-card-art i{display:block;width:26px;height:26px;margin:10px;border-radius:9px;border:1.1px solid var(--kb-ink)}
 .sa-card-photo{border-radius:14px;background:center/cover no-repeat;border:1.1px solid var(--kb-ink)}
 .sa-card .sa-card-name{padding-right:54px}
-@media(hover:hover){.sa-card:hover .sa-card-art{transform:rotate(-6deg) scale(1.12)}}
 .hub-shots-3{grid-template-columns:2fr 1fr}.hub-shots-3 .hub-shot:first-child{grid-row:span 2;aspect-ratio:auto}
 .hub-shots-6 .hub-shot:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
 .hub-shots-6 .hub-shot:nth-child(n+4){aspect-ratio:3/2}
 /* ---- city guide design pass, 2026-11-13: outline in the hero, jump bar, eyebrows, icons, tap to map ---- */
 html:has(.hub-jump){scroll-behavior:smooth}
 section[id]{scroll-margin-top:144px}
-.page-hero .hero-shape{position:absolute;z-index:2;right:max(5vw,calc(50% - 590px));top:54%;transform:translateY(-50%) rotate(-4deg);width:clamp(190px,24vw,310px);display:flex;flex-direction:column;align-items:center;gap:12px;text-decoration:none;color:var(--kb-ink);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.page-hero .hero-shape{position:absolute;z-index:2;right:max(5vw,calc(50% - 590px));top:54%;transform:translateY(-50%);width:clamp(170px,17vw,230px);display:flex;flex-direction:column;align-items:center;gap:12px;text-decoration:none;color:var(--kb-ink)}
 .hero-shape svg{width:100%;height:auto;overflow:visible;filter:drop-shadow(0 14px 22px rgba(3,3,2,.16))}
 .hero-shape path{fill:#fff;fill-opacity:.94;stroke:var(--kb-ink);stroke-width:1.6;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.hero-shape span{font:600 12px/1 var(--font);background:rgba(255,255,255,.9);padding:7px 11px;border-radius:999px;transform:rotate(4deg)}
-@media(hover:hover){.page-hero .hero-shape:hover{transform:translateY(-52%) rotate(-1deg) scale(1.03)}}
-@media(max-width:1020px){.page-hero .hero-shape{position:relative;right:auto;top:auto;transform:none;width:auto;max-width:760px;margin:28px auto 0;flex-direction:row;justify-content:flex-start;gap:14px}.page-hero .hero-shape svg{width:112px;flex:0 0 auto;transform:rotate(-4deg)}.hero-shape span{transform:none}}
+.hero-shape span{font:600 12px/1 var(--font);background:rgba(255,255,255,.9);padding:7px 11px;border-radius:999px}
+@media(max-width:1020px){.page-hero .hero-shape{position:relative;right:auto;top:auto;transform:none;width:auto;max-width:760px;margin:28px auto 0;flex-direction:row;justify-content:flex-start;gap:14px}.page-hero .hero-shape svg{width:112px;flex:0 0 auto}.hero-shape span{transform:none}}
 .hub-jump{position:sticky;top:74px;z-index:40;padding:14px 14px 0;pointer-events:none;transition:opacity .25s,top .32s cubic-bezier(.2,.8,.2,1)}
 html.nav-hidden .hub-jump{top:0}
 .hub-jump.gone{opacity:0}
@@ -932,9 +929,9 @@ html.nav-hidden .hub-jump{top:0}
 .hub-place-bar i{display:block;height:100%;border-radius:9px;background:#2F9E63;transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1) .15s}
 [data-spot]{cursor:pointer}
 @media(hover:hover){
-  .hub-place[data-spot]:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover,0 14px 34px rgba(3,3,2,.12))}
+  .hub-place[data-spot]:hover{box-shadow:var(--shadow-hover,0 14px 34px rgba(3,3,2,.12))}
   .hub-list li[data-spot]:hover,.hub-spots li[data-spot]:hover b,.hub-morelink:hover{color:#3D2FB8}
-  .hub-shot{transition:transform .3s cubic-bezier(.2,.7,.2,1)}.hub-shot:hover{transform:translateY(-3px)}
+  .hub-shot{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
 }
 .hub-list li[data-spot]{position:relative;padding-right:22px}
 .hub-list li[data-spot]::after,.hub-place[data-spot]::after{content:"";position:absolute;right:2px;top:50%;width:13px;height:13px;margin-top:-7px;opacity:.28;transition:opacity .2s;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23030302' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E")}
@@ -966,8 +963,8 @@ html.nav-hidden .hub-jump{top:0}
 .hub-lvl-elementary{background:#fff}.hub-lvl-middle{background:#9A9A9A}
 .related-city-sw{flex:0 0 auto;width:16px;height:16px;border-radius:6px;border:1px solid rgba(3,3,2,.14)}
 .related-city-val{margin-left:auto;font:600 12.5px/1 var(--font);color:var(--kb-ink2)}
-.svc-tip.pin{animation:hubpin .5s cubic-bezier(.2,.9,.3,1.3)}
-@keyframes hubpin{from{transform:translate(-50%,-110%) scale(.6);opacity:0}}
+.svc-tip.pin{animation:hubpin .5s cubic-bezier(.22,1,.36,1)}
+@keyframes hubpin{from{transform:translate(-50%,-92%);opacity:0}}
 @media(prefers-reduced-motion:reduce){
   html:has(.hub-jump){scroll-behavior:auto}
   .hub-jump{transition:opacity .25s}

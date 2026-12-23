@@ -135,7 +135,9 @@
    "id": "city-pages-wordcount",
    "title": "Bring 10 city pages back to 1,000 words so they pass QC",
    "detail": "sell-over-asking-{cerritos,downey,la-mirada,lakewood,long-beach,montebello,norwalk,pico-rivera} and first-time-buyer-{anaheim,pico-rivera} fail the 1,000 word gate (684 to 957 words) after the 12-20 dedup. Add unique, sourced city sections in seo-engine/data/city_copy_extra.py (never a paragraph repeated across cities), then run build_city_pages.py all. The November numbers are already on these pages (2026-12-23 fix pass), so only the word count is left. QC must show 0 FAIL.",
-   "status": "open"
+   "status": "done",
+   "done": "2026-12-23",
+   "note": "All 23 city pages (10 seller, 13 first-time buyer) are at 1,000+ words with city-only sections, November Zillow values and the 7.15% rate. QC 0 fail."
   },
   {
    "id": "refresh-oldest",

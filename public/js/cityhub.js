@@ -65,27 +65,9 @@
         ', for a ' + money(e.detail.price) + ' home with ' + e.detail.down + '% down at ' + e.detail.rate.toFixed(2) + '%. Owning also builds equity; renting does not.';
     });
   }
-  // ---- fact tiles count up the first time they come into view ----
+  // (2026-12-23: the fact tiles used to count up from zero. They showed the final number, dropped to 0, then climbed
+  // back, which read as a glitch. The tiles now just come in with the page's scroll reveal.)
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!calm && 'IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        var el = en.target; io.unobserve(el);
-        var m = /^(\$?)([\d,]*\.?\d+)([KM%]?)$/.exec(el.textContent.trim()); if (!m) return;
-        var end = parseFloat(m[2].replace(/,/g, '')), dec = (m[2].split('.')[1] || '').length, t0 = null, final = el.textContent;
-        if (!(end > 0)) return;
-        function step(ts) {
-          if (!t0) t0 = ts;
-          var p = Math.min(1, (ts - t0) / 900), v = end * (1 - Math.pow(1 - p, 3));
-          el.textContent = p === 1 ? final : m[1] + v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }) + m[3];
-          if (p < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-      });
-    }, { threshold: 0.6 });
-    document.querySelectorAll('[data-count]').forEach(function (el) { io.observe(el); });
-  }
 
   // ---- jump bar: mark the section you are reading; a thin bar shows how far down the page you are ----
   var jump = document.querySelector('.hub-jump');

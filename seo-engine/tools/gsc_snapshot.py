@@ -8,7 +8,7 @@ queries at average position 5 to 20 with impressions, which the weekly engine pr
     python3 seo-engine/tools/gsc_snapshot.py            # writes the file
     python3 seo-engine/tools/gsc_snapshot.py --push     # also commits and pushes just that file
 """
-import datetime as dt, json, pathlib, subprocess, sys, urllib.parse, urllib.request
+import datetime as dt, json, os, pathlib, ssl, subprocess, sys, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]            # landing-page/
 ENV = ROOT.parent / 'tools' / '.env.local'                    # Jessetek/tools/.env.local
@@ -24,9 +24,14 @@ def env():
     return vals
 
 
+# Python on the Macs ships with no certificate list, so every call failed there (2026-12-23). Use the system list when it exists.
+CERTS = next((c for c in (ssl.get_default_verify_paths().cafile, '/etc/ssl/cert.pem') if c and os.path.exists(c)), None)
+SSL = ssl.create_default_context(cafile=CERTS)
+
+
 def post(url, data, headers=None):
     req = urllib.request.Request(url, data=data, headers=headers or {}, method='POST')
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=60, context=SSL) as r:
         return json.loads(r.read().decode())
 
 

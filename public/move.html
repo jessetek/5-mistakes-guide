@@ -65,13 +65,13 @@ img{display:block}
 .qhead{display:flex;align-items:flex-end;justify-content:space-between;margin-top:22px}
 .qnum{font-family:var(--serif);font-size:64px;line-height:.9;letter-spacing:-.03em;color:var(--ink)}
 .qnum span{font-size:26px;color:rgba(3,3,2,.38);margin-left:4px}
-.qico{width:68px;height:68px;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(3,3,2,.14));animation:bob 3.2s ease-in-out infinite}
+.qico{width:68px;height:68px;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(3,3,2,.14));}
 @keyframes bob{50%{transform:translateY(-6px) rotate(-4deg)}}
 
 /* answers: white window rows with a serif index */
 .answers{display:flex;flex-direction:column;gap:10px}
-.ans{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px 18px;box-shadow:var(--shadow);transition:transform .2s ease,background .2s ease,color .2s ease}
-.ans:hover{transform:translateY(-2px)}
+.ans{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px 18px;box-shadow:var(--shadow);transition:transform .15s ease-out,background .2s ease,color .2s ease,border-color .2s ease}
+.ans:hover{border-color:rgba(3,3,2,.3)}
 .ans:active{transform:scale(.98)}
 .ans .rk{font-family:var(--serif);font-size:22px;color:#b9b4ae;width:30px;flex-shrink:0;line-height:1}
 .ans .lbl{flex:1;font-size:16.5px;font-weight:600;letter-spacing:-.01em}
@@ -123,14 +123,13 @@ img{display:block}
 
 /* pick: window cards with the 3D objects */
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{display:flex;flex-direction:column;text-align:left;padding:8px 8px 14px;border-radius:20px;background:#F9F7F4;border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .25s ease,background .2s ease}
-.card:hover{transform:translateY(-3px)}
+.card{display:flex;flex-direction:column;text-align:left;padding:8px 8px 14px;border-radius:20px;background:#F9F7F4;border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .15s ease-out,background .2s ease,border-color .2s ease}
+.card:hover{border-color:rgba(3,3,2,.3)}
 .card .w{position:relative;display:flex;flex-direction:column;aspect-ratio:1.15;border-radius:14px;background:var(--h);overflow:hidden}
 .card .w::after{content:"";position:absolute;inset:0;background-image:var(--grain);opacity:.45;mix-blend-mode:overlay;pointer-events:none}
 .card .w .wbar{display:flex;gap:4px;padding:9px 10px}
 .card .w .wbar i{width:6px;height:6px;border-radius:50%;background:rgba(3,3,2,.18)}
 .card .w img{width:62%;margin:auto;margin-top:2px;filter:drop-shadow(0 10px 12px rgba(3,3,2,.15));transition:transform .3s ease}
-.card:hover .w img{transform:translateY(-3px) rotate(-4deg)}
 .card .tt{font-family:var(--serif);font-size:21px;line-height:1.1;letter-spacing:-.02em;padding:12px 6px 0}
 .card .lv{font-size:12.5px;color:var(--mute);padding:3px 6px 0}
 .card.sel{background:var(--ink);color:#fff}
@@ -221,7 +220,7 @@ img{display:block}
 #confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
 .closex{position:absolute;right:max(14px,env(safe-area-inset-right));top:max(14px,env(safe-area-inset-top));z-index:3;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.55);display:grid;place-items:center}
 .closex svg{width:16px;height:16px}
-.rchk{width:58px;height:58px;margin-top:22px;animation:ckpop .5s cubic-bezier(.2,.8,.2,1.4)}
+.rchk{width:58px;height:58px;margin-top:22px;animation:ckpop .5s cubic-bezier(.22,1,.36,1)}
 .rchk circle{fill:var(--ink)}
 .rchk path{fill:none;stroke:#9BD8A9;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
 #res h2{font-size:42px;margin-top:16px}
@@ -234,7 +233,7 @@ img{display:block}
 .rstar{width:13px;height:13px;fill:#F4B400}
 .racts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
 .ract{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 6px 12px;border-radius:16px;background:#F6F3EF;font-size:14px;font-weight:600;transition:transform .2s ease,background .2s ease}
-.ract:hover{transform:translateY(-2px);background:#EFEAE4}
+.ract:hover{background:#EFEAE4}
 .ract svg{width:22px;height:22px}
 .ract.main{background:var(--ink);color:#fff}
 .rfoot{text-align:center;font-size:13.5px;color:var(--mute);margin-top:18px}

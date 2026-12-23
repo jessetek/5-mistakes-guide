@@ -55,6 +55,11 @@ automatically, serving `public/`. The engine lives in `seo-engine/`, which is no
   `python3 seo-engine/tools/stale_stats.py <old file>` and read every line. Fix articles that say "my market guide",
   give no month, or rank cities (slowest, fastest, most room to negotiate). The script also lists stale map labels
   (`public/data/service-area.json`), calculators and spreadsheets. Add this to the same commit.
+- **Moving Zillow to a new month** (city guides, map labels, the 23 city pages). Download the city and ZIP files listed at the top of
+  `servicemap/fetch_zillow.py` into one new folder, copy `servicemap/zillow_*.json` somewhere as the old set, then run
+  `fetch_zillow.py <folder>`, `refresh_guides.py <old set> --write` and `build_city_pages.py all`. Never run `build_guides.py` for this.
+  The city page builder stops when a sentence says "up" and the new number is down. Rewrite that sentence in `city_copy_market.py`.
+  Prices in the city page copy are tokens like `{condo}`. Never type a price there.
 - Anything else (programs, tax rules, rates, insurance, laws, landmarks, transit) must come from a page
   you fetch this run. Prefer .gov, county, city, Freddie Mac, CAR and school district sites. Put each one
   in the spec's `sources`. If you cannot verify it, leave it out.
@@ -95,6 +100,7 @@ QC, every file you created or edited, must pass with 0 FAIL:
 python3 seo-engine/tools/engine.py qc public/insights/<slug>.html <every other page you edited>
 ```
 Fix every FAIL and re-run. Warnings: fix them if they are quick.
+Then run `python3 seo-engine/tools/calm_motion.py --check`. It must say 0.
 
 ## Step 5: One site upgrade
 Take the first `open` task in `seo-engine/site-tasks.json` and do it completely. If it is too big for one
@@ -130,6 +136,8 @@ Commit LEARNINGS.md with the same push (or a second push right after).
 - **Fair housing.** Describe the place and the homes. Never say who lives in a city, who it suits ("families",
   "young professionals"), or that it is safe or low crime. Never rank schools without a source. QC enforces this.
 - City guide corrections live in `seo-engine/tools/fair_housing_fix.py` and `fix_city_places.py` (closed or wrong places).
+- **Calm motion (Jesse, 2026-12-23).** Nothing moves, tilts, grows or lifts on hover. No glow that follows the cursor, no counters that count
+  up, no decoration that loops forever, no bounce. On hover, change a color, border or shadow. Scroll reveals stay, he likes them.
 - No em or en dashes. No "bilingual". No address. QC enforces this, so do not bypass it.
 - Do not send messages or email. The report below is the output.
 

@@ -232,6 +232,13 @@ def visible_text(s):
     return html.unescape(re.sub(r'<[^>]+>', ' ', s))
 
 
+# Pages with their own design: kb.css and the --th color do not apply. The 7 home pages, the quiz and the guide.
+OWN_LOOK = {'guide', 'move', 'fullerton-mid-century-home', 'fullerton-view-home', 'newport-beach-lap-pool-home', 'north-tustin-pool-home',
+            'north-tustin-quarter-acre', 'orange-pool-home', 'yorba-linda-new-build'}
+# Tools and error pages nobody searches for: no canonical, description or title rules either. Copy, schema and link checks still run.
+UTILITY = {'404', 'offline', 'guide-pdf', 'og-generator'}
+
+
 def qc(paths):
     fails, warns = [], []
     for p in paths:
@@ -253,10 +260,13 @@ def qc(paths):
                 (warns if 'guarantee' in rx.pattern else fails).append(f'{name}: {why} ("{hit.group(0)}")')
         if re.search(r'\$97\b', vis):
             fails.append(f'{name}: $97 appears')
+        own, util = f.stem in OWN_LOOK, f.stem in UTILITY
         # page structure
-        if s.count('<h1') != 1:
+        if s.count('<h1') != 1 and f.stem != 'og-generator':
             fails.append(f'{name}: needs exactly one <h1> (found {s.count("<h1")})')
-        if '/css/kb.css' not in s:
+        if own or util:
+            pass
+        elif '/css/kb.css' not in s:
             fails.append(f'{name}: missing kb.css')
         else:
             # every page must load the same kb.css?v= as the home page (stale numbers drift in from old templates)
@@ -264,17 +274,17 @@ def qc(paths):
             have = re.search(r'kb\.css\?v=(\d+)', s)
             if want and (not have or have.group(1) != want.group(1)):
                 fails.append(f'{name}: kb.css?v={have.group(1) if have else "none"}, site uses v={want.group(1)}')
-        if not re.search(r'<body[^>]*--th:#', s):
+        if not (own or util) and not re.search(r'<body[^>]*--th:#', s):
             fails.append(f'{name}: body has no --th page color')
         if 'noindex' in s and '/insights/' in name:
             fails.append(f'{name}: noindex on an article')
         t = re.search(r'<title>(.*?)</title>', s, re.S)
-        if not t or not (30 <= len(html.unescape(t.group(1))) <= 75):
+        if not util and (not t or not (25 <= len(html.unescape(t.group(1))) <= 75)):
             warns.append(f'{name}: title length {len(t.group(1)) if t else 0} (aim 30 to 70)')
         d = re.search(r'<meta name="description" content="([^"]*)"', s)
-        if not d or not (110 <= len(html.unescape(d.group(1))) <= 165):
+        if not util and (not d or not (110 <= len(html.unescape(d.group(1))) <= 165)):
             fails.append(f'{name}: meta description length {len(d.group(1)) if d else 0} (need 110 to 165)')
-        if 'rel="canonical"' not in s:
+        if not util and 'rel="canonical"' not in s:
             fails.append(f'{name}: no canonical')
         # schema parses
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):

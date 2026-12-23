@@ -24,7 +24,7 @@ COUNTY_Z = CD.COUNTY_Z
 HUES = [('#FDE99B', '#F7C9B6'), ('#D1EEF9', '#9ED4EF'), ('#9BD8A9', '#FDE99B'), ('#B8CAF5', '#D1EEF9'),
         ('#9ED4EF', '#9BD8A9'), ('#F7C9B6', '#FDE99B')]
 MARK = '<meta name="generator" content="servicemap/build_guides.py">'
-VER = {'map': 12, 'pay': 3, 'hub': 2}     # bump when the script files change
+VER = {'map': 13, 'pay': 3, 'hub': 3}     # bump when the script files change
 e = lambda s: html.escape(str(s), quote=True)
 money, short, pct, signed, month, join = H.money, H.short, H.pct, H.signed, H.month, H.join
 

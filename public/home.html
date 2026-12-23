@@ -24,7 +24,7 @@
 <meta name="twitter:title" content="Jesse Oñate | Realtor: Downey & SoCal">
 <meta name="twitter:description" content="Helping people buy and sell homes. No pressure, no games, just straight talk and real results.">
 <meta name="twitter:image" content="https://jessetek.net/img/og-home.jpg">
-<link rel="stylesheet" href="/css/main.min.css?v=52">
+<link rel="stylesheet" href="/css/main.min.css?v=53">
 <link rel="preload" as="image" fetchpriority="high" type="image/webp" href="/img/hero-sky-tall.webp?v=3" media="(max-width:760px)">
 <link rel="preload" as="image" fetchpriority="high" type="image/webp" href="/img/hero-sky-wide.webp?v=3" media="(min-width:761px)">
 
@@ -53,7 +53,7 @@
   background:#030302;color:#fff;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:-.1px;text-decoration:none;
   transition:transform .25s ease,height .35s cubic-bezier(.25,.46,.45,.94),font-size .35s cubic-bezier(.25,.46,.45,.94),padding .35s cubic-bezier(.25,.46,.45,.94),background .2s;
 }
-.nav-cta2:hover{transform:scale(1.04);background:#26261f}
+.nav-cta2:hover{background:#26261f}
 .nav-hamburger{border-radius:999px}
 @media(max-width:640px){.nav-cta2{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav-logo,.nav-links a,.nav-toggle,.nav-cta2{transition:none}}
@@ -73,7 +73,7 @@
   border-radius:14px;padding:8px 11px;flex-shrink:0;
   box-shadow:0 4px 16px rgba(20,10,50,.18);
 }
-.ios-notif.in{animation:iosIn .55s cubic-bezier(.34,1.45,.5,1) both}
+.ios-notif.in{animation:iosIn .55s cubic-bezier(.22,1,.36,1) both}
 .ios-notif.out{opacity:0;transform:translateY(8px) scale(.96);transition:opacity .3s,transform .35s}
 @keyframes iosIn{from{opacity:0;transform:translateY(-18px) scale(.9)}to{opacity:1;transform:none}}
 .ios-ico{flex-shrink:0;border-radius:7px;overflow:hidden;display:block}
@@ -104,7 +104,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/kb.css?v=38">
+<link rel="stylesheet" href="/css/kb.css?v=39">
 <style id="phoneCalm">
 /* Phones (2026-11-27 QC): the hero and 100+ Families scroll like a normal page.
    No scale/rotate while scrolling, no full-screen sections with empty space,
@@ -747,51 +747,8 @@ var io = new IntersectionObserver(function(entries) {
 document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(el); });
 
 
-// Hero scroll-stage parallax (scale + rotate as user scrolls)
-(function(){
-  var stage = document.getElementById('heroScrollStage');
-  if(!stage) return;
-  var hero = stage.querySelector('.hero');
-  var reveal = document.getElementById('heroReveal');
-  if(!hero || !reveal) return;
-  var ticking = false, on = false, max = 1;
-  // Phones and reduced motion: the hero scrolls like a normal page (no scale or tilt).
-  var calm = window.matchMedia('(max-width:760px), (prefers-reduced-motion: reduce)');
-
-  function measure(){ max = Math.max(1, stage.offsetHeight - window.innerHeight); }
-
-  function update(){
-    ticking = false;
-    if(!on) return;
-    var progress = Math.max(0, Math.min(1, (window.scrollY - stage.offsetTop) / max));
-
-    // Section 1 (hero): scale 1 → 0.8, rotate 0 → -5
-    var s1Scale = 1 - progress * 0.2;
-    var s1Rot = progress * -5;
-    hero.style.transform = 'scale(' + s1Scale.toFixed(4) + ') rotate(' + s1Rot.toFixed(3) + 'deg)';
-
-    // Section 2 (reveal): scale 0.8 → 1, rotate 5 → 0
-    var s2Scale = 0.8 + progress * 0.2;
-    var s2Rot = 5 - progress * 5;
-    reveal.style.transform = 'scale(' + s2Scale.toFixed(4) + ') rotate(' + s2Rot.toFixed(3) + 'deg)';
-  }
-
-  function onScroll(){
-    if(on && !ticking){
-      window.requestAnimationFrame(update);
-      ticking = true;
-    }
-  }
-  function setMode(){
-    on = !calm.matches;
-    if(!on){ hero.style.transform = ''; reveal.style.transform = ''; }
-    measure(); update();
-  }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  window.addEventListener('resize', function(){ measure(); onScroll(); });
-  if(calm.addEventListener) calm.addEventListener('change', setMode);
-  setMode();
-})();
+// The hero stays put (position:sticky) while the next section slides up over it. It used to scale and tilt, which left
+// a blue wedge between the sections (Jesse, 2026-12-23).
 
 // ---- Photo rows pause when off screen (no work while you read the rest of the page) ----
 (function(){
@@ -1154,7 +1111,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
     .catch(function(){});
 })();
 </script>
-<script src="/js/servicemap.js?v=12" defer></script>
+<script src="/js/servicemap.js?v=13" defer></script>
 <script src="/js/analytics.js" defer></script>
 <script src="/js/cro.js" defer></script>
 <script src="/js/reviews.js?v=2" defer></script>
