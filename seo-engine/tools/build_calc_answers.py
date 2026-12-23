@@ -61,7 +61,7 @@ PAGES = {
 }
 CFPB = ('CFPB: what happens when a lender checks your credit', 'https://www.consumerfinance.gov/ask-cfpb/what-exactly-happens-when-a-mortgage-lender-checks-my-credit-en-2005/')
 NARB = ('NAR: guide to written buyer agreements', 'https://www.nar.realtor/the-facts/consumer-guide-to-written-buyer-agreements')
-RED = ('Redfin: housing market pages, three months ending October 2026', 'https://www.redfin.com/city/3268/CA/Cerritos/housing-market')
+RED = ('Redfin: housing market pages, three months ending November 2026', 'https://www.redfin.com/city/3268/CA/Cerritos/housing-market')
 # Pages that had good advice and no direct answers (added December 2026)
 PAGES.update({
  'pre-approval': dict(
@@ -79,8 +79,8 @@ PAGES.update({
  'seller-checklist': dict(
   h='When to do each part',
   lead='Give yourself two to three months from the day you decide to the day you get paid. Start with repairs and disclosures, because those are the two things that slow a sale down later.',
-  table=(['Stage', 'What you do', 'Plan on'], [['Get ready', 'Small repairs, paint, cleaning, disclosures, photos', '1 to 4 weeks'], ['On the market', 'Showings, offers, the counteroffer', 'About 38 days in Downey'], ['In escrow', 'Inspection, appraisal, the buyer’s loan', 'Often 30 days or more'], ['Closing', 'Deed records, you hand over the keys', 'The date in the contract']]),
-  note='38 days is the Downey median for the three months ending October 2026 (Redfin). Other cities near here ran from 31 to 58.',
+  table=(['Stage', 'What you do', 'Plan on'], [['Get ready', 'Small repairs, paint, cleaning, disclosures, photos', '1 to 4 weeks'], ['On the market', 'Showings, offers, the counteroffer', 'About 43 days in Downey'], ['In escrow', 'Inspection, appraisal, the buyer’s loan', 'Often 30 days or more'], ['Closing', 'Deed records, you hand over the keys', 'The date in the contract']]),
+  note='43 days is the Downey median for the three months ending November 2026 (Redfin). Other cities near here ran from 32 to 65.',
   faq=[
    ('What should I fix before selling my house?', 'Fix the things a buyer sees in the first minute and the things an inspector will write up. Paint, lights, leaks, loose handles, peeling trim. Skip the big kitchen remodel unless the numbers clearly pay you back.'),
    ('Do I need a home inspection before I list?', 'No, it is optional. I like it for older homes, because you find out about the roof or the sewer line while you still have time to choose what to do about it.'),
@@ -89,9 +89,9 @@ PAGES.update({
   more=[('/insights/selling-a-house-in-downey-timeline', 'The full selling timeline'), ('/seller-net', 'What you walk away with'), ('/insights/cost-to-sell-a-house-in-downey', 'What it costs to sell'), ('/insights/buy-and-sell-at-the-same-time-socal', 'Sell and buy at the same time')], src=[RED]),
  'sellers': dict(
   h='What sellers ask me first',
-  lead='Homes near Downey sit on the market for a median of 31 to 58 days, depending on the city. Escrow is often another month after that. The cost to sell is usually 5.6% to 5.8% of the price if you pay both agents. Here is how long homes are taking by city.',
-  table=(['City', 'Median sale price', 'Days to sell'], [['Cerritos', '$1.06M', '31'], ['Lakewood', '$883K', '35'], ['Norwalk', '$784K', '37'], ['Downey', '$874K', '38'], ['La Mirada', '$922K', '40'], ['Whittier', '$894K', '44'], ['Pico Rivera', '$739K', '45'], ['Long Beach', '$889K', '51'], ['Montebello', '$852K', '58']]),
-  note='Redfin median sale price and days on market, three months ending October 2026. Escrow comes after that.',
+  lead='Homes near Downey sit on the market for a median of 32 to 65 days, depending on the city. Escrow is often another month after that. The cost to sell is usually 5.6% to 5.8% of the price if you pay both agents. Here is how long homes are taking by city.',
+  table=(['City', 'Median sale price', 'Days to sell'], [['Cerritos', '$1.07M', '32'], ['Lakewood', '$874K', '40'], ['La Mirada', '$922K', '41'], ['Downey', '$874K', '43'], ['Norwalk', '$764K', '44'], ['Whittier', '$892K', '46'], ['Montebello', '$834K', '48'], ['Long Beach', '$889K', '52'], ['Pico Rivera', '$739K', '65']]),
+  note='Redfin median sale price and days on market, three months ending November 2026. Escrow comes after that.',
   faq=[
    ('What is the first thing I should do if I want to sell?', 'Find out what the home is worth today and what you still owe. Those two numbers tell you if selling makes sense. I can do the first one by hand from the closest sales, and your lender can give you the second.'),
    ('Is winter a bad time to sell?', 'It is slower, and it is not bad. Fewer people look in December and January, and there are fewer homes for them to look at. If your price is right and the house shows well, the buyers who are out are serious.'),
@@ -100,9 +100,9 @@ PAGES.update({
   more=[('/valuation', 'Get your home value'), ('/seller-net', 'What you walk away with'), ('/insights/property-tax-when-you-buy-sell-or-inherit-los-angeles-county', 'Property tax when you sell'), ('/insights/buy-and-sell-at-the-same-time-socal', 'Sell and buy at the same time')], src=[RED]),
 })
 # the four hub pages (loop 28, December 2026)
-_RF = json.load(open(PUB.parent / 'seo-engine/data/redfin-city-stats.json')); _C = [(v['median_sale_price'], k.replace('-', ' ').title(), v['median_days_on_market'], k) for k, v in _RF['cities'].items() if v.get('homes_sold_october', 0) >= 50 and (PUB / f'neighborhoods/{k}.html').exists()]
+_RF = json.load(open(PUB.parent / 'seo-engine/data/redfin-city-stats.json')); _C = [(v['median_sale_price'], k.replace('-', ' ').title(), v['median_days_on_market'], k) for k, v in _RF['cities'].items() if v.get('homes_sold_november', 0) >= 50 and (PUB / f'neighborhoods/{k}.html').exists()]
 _LOW = sorted(_C)[:8]; _FAST = sorted(_C, key=lambda x: (x[2], x[0]))[:3]
-REDF = ('Redfin city pages, three months ending October 2026', 'https://www.redfin.com/city/5092/CA/Downey/housing-market')
+REDF = ('Redfin city pages, three months ending November 2026', 'https://www.redfin.com/city/5092/CA/Downey/housing-market')
 FHA = ('Bankrate: FHA loan requirements', 'https://www.bankrate.com/mortgages/fha-loan-requirements/')
 VA = ('VA: purchase loans', 'https://www.va.gov/housing-assistance/home-loans/loan-types/purchase-loan/')
 def _r(d): return f'{RATE + d:.2f}%'
@@ -131,11 +131,11 @@ PAGES.update({
   more=[('/service-areas', 'All cities'), ('/case-studies/', 'Real closings with numbers'), ('/seller-net', 'What you keep from a sale')], src=[CLV]),
  'service-areas': dict(
   h='Where homes cost less right now',
-  lead=f'Of the cities I track that had at least 50 sales in October, {_LOW[0][1]} has the lowest median sale price at {usd(_LOW[0][0])}, then {_LOW[1][1]} at {usd(_LOW[1][0])}. Homes go under contract fastest in {_FAST[0][1]}, {_FAST[1][1]} and {_FAST[2][1]}.',
+  lead=f'Of the cities I track that had at least 50 sales in November, {_LOW[0][1]} has the lowest median sale price at {usd(_LOW[0][0])}, then {_LOW[1][1]} at {usd(_LOW[1][0])}. Homes go under contract fastest in {_FAST[0][1]}, {_FAST[1][1]} and {_FAST[2][1]}.',
   table=(['City', 'Median sale', 'Median days to sell'], [[n, usd(p), str(d)] for p, n, d, _ in _LOW]),
-  note='Redfin, all home types, three months ending October 2026. A median mixes condos and houses, so open the city page for prices by home size.',
+  note='Redfin, all home types, three months ending November 2026. A median mixes condos and houses, so open the city page for prices by home size.',
   faq=[
-   ('What is the cheapest city to buy a house near Downey?', f'{_LOW[0][1]}, at a median of {usd(_LOW[0][0])}, then {_LOW[1][1]} at {usd(_LOW[1][0])}. Downey itself is {usd(next(x[0] for x in _C if x[3] == "downey"))}. These are for all home types in the three months ending October 2026.'),
+   ('What is the cheapest city to buy a house near Downey?', f'{_LOW[0][1]}, at a median of {usd(_LOW[0][0])}, then {_LOW[1][1]} at {usd(_LOW[1][0])}. Downey itself is {usd(next(x[0] for x in _C if x[3] == "downey"))}. These are for all home types in the three months ending November 2026.'),
    ('Do you help buyers and sellers in Orange County too?', 'Yes. My license covers all of California. I spend most of my time in southeast LA County and north Orange County, and I will tell you if a city is too far for me to do a good job.'),
    ('How do I pick between two cities?', 'Compare the price of the same size home, the drive you would do every day, the tax rate for the address and how long homes take to sell. Then visit both on a weeknight and on a Saturday.')],
   more=[('/insights/home-prices-by-city-southeast-la-orange-county', 'Home prices in 34 cities'), ('/insights/best-socal-cities-to-buy-2026', 'Best cities to buy in'), ('/insights/downey-vs-norwalk-where-to-buy', 'Downey vs Norwalk')], src=[REDF]),

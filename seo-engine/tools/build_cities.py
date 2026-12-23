@@ -54,7 +54,7 @@ def main():
             cities[slug].update({
                 'median_sale_price': r['median_sale_price'], 'median_days_on_market': r['median_days_on_market'],
                 'median_source': f"Redfin median sale price and median days on market, {rf['period']} (fetched {rf['fetched']})",
-                'median_as_of': '2026-10-31', 'median_source_url': r['url'],
+                'median_as_of': '2026-11-30', 'median_source_url': r['url'],
             })
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({'_source': 'public/neighborhoods/*.html (site source of truth)', 'farm_order': FARM, 'cities': cities}, indent=1) + '\n')

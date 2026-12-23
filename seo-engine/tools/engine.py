@@ -150,7 +150,7 @@ def wire(slug):
     if not page.exists():
         die(f'{page} not found, run build first')
     s = page.read_text(encoding='utf-8')
-    title = html.unescape(re.search(r'<title>(.*?) \| Jesse', s).group(1))
+    title = html.unescape(re.search(r'<title>(.*?)(?: \| Jesse[^<]*)?</title>', s).group(1))
     desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', s).group(1))
     meta = html.unescape(strip_tags(re.search(r'<div class="post-meta">(.*?)</div>', s, re.S).group(1)))
     category = meta.split('·')[0].strip()

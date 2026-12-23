@@ -62,9 +62,10 @@
    "keyword": "living in whittier ca",
    "intent": "move-research",
    "city": "whittier",
-   "status": "queued",
+   "status": "published",
    "why": "",
-   "priority": 6
+   "priority": 6,
+   "published": "2026-12-16"
   },
   {
    "slug": "best-neighborhoods-in-whittier",
@@ -72,9 +73,10 @@
    "keyword": "best neighborhoods in whittier",
    "intent": "neighborhoods",
    "city": "whittier",
-   "status": "queued",
+   "status": "published",
    "why": "",
-   "priority": 7
+   "priority": 7,
+   "published": "2026-12-23"
   },
   {
    "slug": "la-county-closing-costs-2026",

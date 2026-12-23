@@ -11,6 +11,11 @@ and delete it here, so this file stays short.
 - 10 of 11 farm cities had no "Real Estate Agent in <City>" page. Those are the money queries, so site tasks build them one per week.
 
 ## Log
+### 2026-12-23 (automated)
+- Article: best-neighborhoods-in-whittier (topic 7). 1,425 body words, 8 sources; linked from the Whittier guide and living-in-whittier-ca. The queue still listed living-in-whittier-ca as queued, so I marked it published.
+- Site task city-stats-november: all 47 cities moved to Redfin November 2026 (curl with a browser user agent works for redfin.com, WebFetch gets 405). 10 city pages were left at October because they already fail QC under 1,000 words; new task city-pages-wordcount added.
+- Hard: cityofwhittier.org returns 403, so district facts came from search snippets; I did not map neighborhoods to ZIPs because no fetched source does. engine.py wire crashed on titles with no site suffix, fixed.
+- Next: city-pages-wordcount, then queue (living-in-pico-rivera-ca). January rate watch is due in the first week of January.
 ### 2026-12-16 (automated)
 - Article: living-in-whittier-ca (topic 6, Whittier head target). 1,578 body words, 8 sources; linked from the Whittier guide and downey-vs-whittier-where-to-buy.
 - Site task refresh-oldest: socal-refinance-guide-2026 moved from the Nov 12 rate (7.11%) to Dec 10 (7.23%), break-even table recomputed.

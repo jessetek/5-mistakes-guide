@@ -42,7 +42,7 @@ for slug, v in C.items():
         lead=f'The median home in {n} sold for {usd(p)} and took {d} days to find a buyer, in the {PERIOD}.',
         table=(['City', 'Median sale', 'Days to sell'], [[name(x), usd(C[x]['median_sale_price']), str(C[x]['median_days_on_market'])] for x in [slug] + near]),
         note=f'Redfin, all home types, {PERIOD}. A median mixes condos and houses, so a three bedroom house can cost more.',
-        faq=[(f'How much does a home cost in {n}?', f'The median sale price is {usd(p)} for all home types, in the {PERIOD}. {v["homes_sold_october"]} homes sold there in October.'),
+        faq=[(f'How much does a home cost in {n}?', f'The median sale price is {usd(p)} for all home types, in the {PERIOD}. {v["homes_sold_november"]} homes sold there in November.'),
              (f'How do {n} home prices compare with other cities?', cmpq),
              (f'How long does it take to sell a home in {n}?', f'About {d} days to find a buyer, going by the median. {pace}. Then plan on 30 to 45 days of escrow if the buyer has a loan.'),
              (f'How much money do I need to buy in {n}?', cash),
