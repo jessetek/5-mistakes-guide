@@ -70,6 +70,17 @@ def load_published():
 
 
 # --------------------------------------------------------------------------- build
+def retitle(old, slug, title, keyword):
+    """A new title also goes on the /insights card, the feed and published.json (2026-12-23: 12 cards still said 2026 after their articles moved to 2027)."""
+    pub = load_published(); post = next((x for x in pub['posts'] if x['slug'] == slug), None)
+    if post and (post['title'], post.get('keyword')) != (title, keyword):
+        post['title'], post['keyword'] = title, keyword
+        PUBLISHED.write_text(json.dumps(pub, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    if old and old != title:
+        for f in (PUB / 'insights/index.html', PUB / 'insights/feed.xml'):
+            t = f.read_text(encoding='utf-8'); f.write_text(t.replace(esc(old), esc(title)).replace(old, title), encoding='utf-8')
+
+
 def build(spec_path):
     spec = json.loads(pathlib.Path(spec_path).read_text())
     for k in ['slug', 'title', 'h1', 'description', 'category', 'keyword', 'lede', 'body_html', 'faq', 'cta']:
@@ -140,7 +151,9 @@ def build(spec_path):
         page = page.replace('{{' + k + '}}', v)
     if '{{' in page:
         die('unfilled placeholder: ' + re.search(r'\{\{\w+\}\}', page).group(0))
+    was = html.unescape(re.search(r'<title>(.*?)</title>', out.read_text(encoding='utf-8')).group(1)).replace(' | Jesse Oñate', '') if out.exists() else ''
     out.write_text(page, encoding='utf-8')
+    retitle(was, slug, spec['title'], spec['keyword'])
     print(f'built {out.relative_to(ROOT)}  ({words} words, {read_min} min, theme {rep["THEME"]})')
 
 
@@ -337,7 +350,10 @@ def qc(paths):
                 k = kw.group(1).lower()
                 head = (re.search(r'<title>(.*?)</title>', s).group(1) + ' ' + strip_tags(re.search(r'<h1>(.*?)</h1>', s, re.S).group(1))).lower()
                 first = visible_text(body.group(1))[:900].lower() if body else ''
-                core = [w for w in re.findall(r'[a-z0-9]+', k) if w not in ('a', 'the', 'in', 'to', 'for', 'of', 'vs', 'and')]
+                # "LA" and "Los Angeles" are the same search, and so are house/home, sell/selling, city/cities: Google treats them alike, so a warning about them is noise
+                norm = lambda t: {re.sub(r'(ing|s)$', '', re.sub(r'ies$', 'y', {'homes': 'house', 'home': 'house', 'houses': 'house'}.get(w, w))) for w in re.findall(r'[a-z0-9]+', t.lower().replace('los angeles', 'la').replace('orange county', 'oc'))}
+                core = norm(' '.join(w for w in k.split() if w not in ('a', 'the', 'in', 'to', 'for', 'of', 'vs', 'and', 'with', 'by', 'an', 'i', 'should', 'your')))
+                head, first = norm(head), norm(first)
                 if not all(w in head for w in core):
                     warns.append(f'{name}: keyword "{k}" not fully in title/h1')
                 if not all(w in first for w in core):

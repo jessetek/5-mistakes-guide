@@ -43,6 +43,9 @@ h1 i,h2 i,h1 em,h2 em{font-style:italic}
 .nav-cta{background:var(--kb-ink)!important;color:#fff!important;border:0!important}
 .nav-cta:hover{background:#26261f!important}
 .nav-hamburger{color:var(--kb-ink);background:rgba(3,3,2,.05);border-color:var(--kb-line)}
+/* Header button (Jesse 2026-12-23): two words, small, always at the right end. Below 900px the menu links are hidden, and space-between left it floating in the middle. */
+html body .nav-cta2{height:36px;padding:0 17px;font-weight:500}
+@media(max-width:900px){html body .nav-cta2{margin-left:auto;margin-right:8px}}
 .nav-menu,.nav.scrolled .nav-menu{background:rgba(255,255,255,.97);border:1px solid var(--kb-line);box-shadow:0 18px 50px rgba(3,3,2,.1),0 4px 12px rgba(3,3,2,.05)}
 .nav-menu a,.nav.scrolled .nav-menu a{color:var(--kb-ink2)}
 .nav-menu a:hover,.nav-menu a:focus-visible,.nav.scrolled .nav-menu a:hover{background:var(--kb-soft);color:var(--kb-ink)}
@@ -70,7 +73,7 @@ html body .page-hero-inner,html body .post-hero-inner,html body .cs-hero-inner,h
 }
 html body .page-hero h1,html body .post-hero h1,html body .cs-hero h1,html body .legal-hero h1{
   font-family:var(--kb-serif)!important;font-weight:400!important;color:var(--kb-ink)!important;
-  font-size:clamp(44px,6.2vw,76px)!important;line-height:1.02!important;letter-spacing:-.025em!important;margin:0 0 28px!important;text-align:left!important
+  font-size:clamp(min(44px,10.4vw),6.2vw,76px)!important;line-height:1.02!important;letter-spacing:-.025em!important;margin:0 0 28px!important;text-align:left!important
 }
 /* the guide hero has no pills and no subtext */
 .page-hero .hero-badge,.post-hero .hero-badge,.cs-hero .hero-badge,.legal-hero .hero-badge,
@@ -183,7 +186,7 @@ html body .page-hero .hero-btns{justify-content:flex-start!important;opacity:1;a
 
 @media(max-width:600px){
   html body .page-hero,html body .post-hero,html body .cs-hero,html body .legal-hero{padding:116px 18px 52px!important}
-  html body .page-hero h1,html body .post-hero h1,html body .cs-hero h1,html body .legal-hero h1{font-size:44px!important}
+  html body .page-hero h1,html body .post-hero h1,html body .cs-hero h1,html body .legal-hero h1{font-size:clamp(34px,10.4vw,44px)!important}
   .sec-title{font-size:38px!important}
   html body .page-hero .hero-btns{flex-direction:column;align-items:stretch;width:100%}
   html body .page-hero .hero-btns a{width:100%}
@@ -206,7 +209,7 @@ html body .hero-sub{color:var(--kb-ink)!important;font-weight:500}
 html body .hero .btn-primary{box-shadow:0 10px 30px rgba(20,60,100,.18)}
 @media(max-width:760px){
   html body .hero-inner{padding:150px 20px 0!important}
-  html body .hero h1{font-size:44px!important}
+  html body .hero h1{font-size:clamp(34px,10.4vw,44px)!important}
 }
 
 /* 100+ families: beige paper, serif */
@@ -259,7 +262,7 @@ html body .rb-hero-inner,html body .nx-hero-inner,html body .sa-hero-inner,html 
 html body .cs-list-hero h1,html body .insights-hero h1,html body .compare-hero h1,html body .lh-hero h1,html body .pa-hero h1,
 html body .rb-hero h1,html body .nx-hero h1,html body .sa-hero h1,html body .nf-title{
   font-family:var(--kb-serif)!important;font-weight:400!important;color:var(--kb-ink)!important;-webkit-text-fill-color:currentColor!important;
-  font-size:clamp(44px,6.2vw,76px)!important;line-height:1.02!important;letter-spacing:-.025em!important;margin:0 0 28px!important;text-align:left!important
+  font-size:clamp(min(44px,10.4vw),6.2vw,76px)!important;line-height:1.02!important;letter-spacing:-.025em!important;margin:0 0 28px!important;text-align:left!important
 }
 html body .cs-list-hero-inner > p,html body .insights-hero-inner > p,html body .compare-hero-inner > p,html body .lh-hero-inner > p,html body .pa-hero-inner > p,
 html body .rb-hero-inner > p,html body .nx-hero-inner > p,html body .sa-hero-inner > p,html body .rb-meta,html body .nx-meta,
@@ -301,7 +304,7 @@ html body .rates-cta input{background:#fff!important;color:var(--kb-ink)!importa
   html body .cs-list-hero,html body .insights-hero,html body .compare-hero,html body .lh-hero,html body .pa-hero,
   html body .rb-hero,html body .nx-hero,html body .sa-hero,html body .nf-shell{padding:116px 18px 52px!important}
   html body .cs-list-hero h1,html body .insights-hero h1,html body .compare-hero h1,html body .lh-hero h1,html body .pa-hero h1,
-  html body .rb-hero h1,html body .nx-hero h1,html body .sa-hero h1,html body .nf-title{font-size:44px!important}
+  html body .rb-hero h1,html body .nx-hero h1,html body .sa-hero h1,html body .nf-title{font-size:clamp(34px,10.4vw,44px)!important}
 }
 
 /* ---------- rates (/rates): band hero, light widgets ---------- */
@@ -314,7 +317,7 @@ html body .rv2-glow::before,html body .rv2-glow::after{display:none!important}
 html body .rates-form-card{background:#fff!important;border:1px solid var(--kb-line)!important;box-shadow:var(--shadow)!important;border-radius:22px!important}
 html body .rates-form-card *:not(a):not(button):not(iframe){color:var(--kb-ink)}
 html body .rates-form-sub,html body .rates-form-tcpa,html body .rates-form-trust{color:var(--kb-ink2)!important}
-html body .rates-hero h1{font-family:var(--kb-serif)!important;font-weight:400!important;color:var(--kb-ink)!important;font-size:clamp(44px,6.2vw,76px)!important;line-height:1.02!important;letter-spacing:-.025em!important;text-align:left}
+html body .rates-hero h1{font-family:var(--kb-serif)!important;font-weight:400!important;color:var(--kb-ink)!important;font-size:clamp(min(44px,10.4vw),6.2vw,76px)!important;line-height:1.02!important;letter-spacing:-.025em!important;text-align:left}
 html body .rates-hero h1 .g{background:none!important;-webkit-text-fill-color:currentColor!important;color:inherit!important;animation:none!important;transform:none!important}
 html body .rates-hero .hero-badge,html body .rates-hero-sub,html body .rates-hero-meta{display:none!important}
 html body .rates-hero *:not(a):not(button):not(input):not(.rates-form-card):not(.rates-form-card *){color:var(--kb-ink)}
@@ -1205,3 +1208,187 @@ html body .f-contact-quick{gap:0}
 html body .f-contact-quick a{padding:5px 0}
 /* links inside a guide answer: ink and underline, never the browser default blue (2026-12-23) */
 .faq-item p a:not([class]):not([style]),.services-section p a:not([class]):not([style]),.pa-grid a:not([class]):not([style]),.svc-onhome li a:not([class]):not([style]){color:inherit;font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* ---------- section rhythm (2026-12-23) ----------
+   One system for every page, so spacing is never set by eye again. --sp is half the gap between two sections on the same
+   background; --band is the space inside a colored or white band, the same above and below. A new section type goes in one of these lists. */
+:root{--sp:52px;--band:84px;--w:1080px}
+@media(max-width:760px){:root{--sp:32px;--band:56px}}
+html body .hub-section,html body .cp-section,html body .nbhd-stats,html body .nbhd-why,html body .nbhd-mapsection,html body .nbhd-eats,html body .nbhd-dothings,html body section.ca,html body .city-cta,html body .related-cities,html body .city-next,
+html body .sellers-why,html body .sellers-process,html body .sellers-stats,html body .services-section,html body .services-process,html body .reviews-strip-embed,html body .reviews-wall,html body .steps-section,html body .checklist-section,html body .about-story,html body .about-faq,html body .faq-page,html body .kb-guides,html body .ig-cta-section,html body .lh-vertical,html body .val-benefits,html body .val-comp,html body .sa-grid-wrap,html body .sa-dir,html body .hv-section,html body .rates-benefits,html body .rates-how,html body .rates-sample,html body .rates-why{padding-top:var(--sp)!important;padding-bottom:var(--sp)!important}
+html body .hub-band,html body .val-cma,html body .val-stats,html body .val-stories,html body .val-process,html body .val-faq,html body .rates-cta{padding-top:var(--band)!important;padding-bottom:var(--band)!important}
+/* the side of a plain section that meets a band needs the band's space, not half a gap */
+html body .hub-band + .hub-section:not(.hub-band),html body .page-hero + section:not(.hub-band):not(.live-rate-strip):not(.trust-strip):not(.prestrip),html body .hub-band + .nbhd-mapsection,html body .hub-band + .nbhd-why,html body .val-comp:has(+ .val-cma) {padding-top:var(--band)!important}
+html body .hub-section:not(.hub-band):has(+ .hub-band),html body .cp-section:has(+ .hub-band),html body .val-comp:has(+ .val-cma),html body .nbhd-stats:has(+ .hub-band){padding-bottom:var(--band)!important}
+html body .val-comp{padding-top:var(--sp)!important}
+/* cards that continue the section above, no heading of their own */
+html body .hub-section:has(+ .hub-tight){padding-bottom:18px!important}
+html body .hub-section.hub-tight{padding-top:0!important}
+/* booking card: room above it inside the band, and room before the band starts */
+html body .cta-section.cta-section-cal:not(.cta-sky-on){padding-top:var(--band)!important;padding-bottom:var(--sp)!important}
+html body .cta-section-cal:has(+ .footer){padding-bottom:var(--band)!important}
+html body section:has(+ .cta-section-cal:not(.cta-sky-on)){padding-bottom:var(--band)!important}
+/* last section before the footer card */
+html body section:has(+ .footer):not(.cta-section-cal){padding-bottom:var(--band)!important}
+/* one content width */
+html body .hub-inner,html body .cp-card,html body .nbhd-why-inner,html body .nbhd-mapsection-inner,html body .nbhd-eats-inner,html body .nbhd-dothings-inner,html body .city-photos,html body .svc-map-mini,html body .val-benefits-inner,html body .val-stories-inner,html body .rv-wall,html body .sellers-why-inner,html body .sellers-process-inner,html body .services-inner,html body .reviews-wall-inner,html body .videos-inner,html body .videos-filter-inner,html body .trust-strip-inner,html body .sa-grid,html body .rates-why-inner,html body section:not(.svc-onhome) > .svc-wrap{max-width:var(--w)!important}
+
+/* four cards make one row of four, never three and a lonely one */
+@media(min-width:900px){html body .nbhd-do-grid:has(> :nth-child(4):last-child){grid-template-columns:repeat(4,1fr)!important}}
+html body .nbhd-map-wrap iframe{display:block;width:100%}
+/* the headline stops before the city outline on the right */
+@media(min-width:1021px){html body .page-hero:has(.hero-shape) h1{max-width:min(720px,calc(28vw + 350px));font-size:clamp(46px,4.3vw,56px)!important;text-wrap:balance}}
+/* five cards fill two rows (three, then two wider ones), so no row ends in a hole */
+@media(min-width:981px){html body :is(.services-grid,.sellers-why-grid):has(> :nth-child(5):last-child){grid-template-columns:repeat(6,1fr)}
+  html body :is(.services-grid,.sellers-why-grid):has(> :nth-child(5):last-child) > *{grid-column:span 2}
+  html body :is(.services-grid,.sellers-why-grid):has(> :nth-child(5):last-child) > :nth-child(n+4){grid-column:span 3}}
+@media(min-width:641px) and (max-width:980px){html body :is(.services-grid,.sellers-why-grid) > :nth-child(odd):last-child{grid-column:1/-1}}
+/* headlines wrap into even lines, search boxes start where the headline starts */
+html body :is(.page-hero,.post-hero,.cs-hero,.lh-hero,.sa-hero,.nx-hero,.rb-hero,.pa-hero,.rates-hero,.insights-hero,.cs-list-hero) h1{text-wrap:balance}
+html body .lh-search,html body .sa-search-wrap{margin-left:0;margin-right:auto}
+html body .lh-vertical,html body .lh-pills{max-width:calc(var(--w) + 44px)}
+html body .trust-num[style*="18px"]{font-size:20px!important;line-height:1.7}
+/* home: the map heading needs air after the rate bar */
+html body .svc-section.svc-onhome{padding-top:72px}
+@media(max-width:760px){html body .svc-section.svc-onhome{padding-top:44px}}
+/* card rows always fill: the column count follows how many cards there are, and a short last row stretches (no holes) */
+@media(min-width:761px){
+  html body :is(.hub-places,.hub-lists,.hub-factrow,.lh-grid):where(:not(.hub-factside)){--c:4;--g:12px;display:flex;flex-wrap:wrap;gap:var(--g)}
+  html body :is(.hub-places,.hub-lists,.hub-factrow,.lh-grid):where(:not(.hub-factside)) > *{flex:1 1 calc((100% - (var(--c) - 1)*var(--g))/var(--c) - 1px);min-width:0;box-sizing:border-box}
+  html body .hub-factrow:not(.hub-factside){--c:6;--g:10px}
+  html body .lh-grid{--c:3;--g:16px}
+  html body :is(.hub-places,.hub-lists):is(:has(> :nth-child(3):last-child),:has(> :nth-child(5):last-child),:has(> :nth-child(6):last-child),:has(> :nth-child(9):last-child)){--c:3}
+  html body .hub-places:has(> :nth-child(10):last-child){--c:5}
+}
+@media(min-width:761px) and (max-width:1023px){
+  html body :is(.hub-places,.hub-lists){--c:2}
+  html body .hub-factrow:not(.hub-factside){--c:3}
+  html body .hub-factrow:not(.hub-factside):has(> :nth-child(4):last-child){--c:4}
+  html body .hub-places:has(> :nth-child(10):last-child){--c:2}
+  html body .lh-grid{--c:2}
+}
+@media(max-width:760px){html body :is(.hub-places,.hub-factrow) > :nth-child(odd):last-child{grid-column:1/-1}}
+/* video rows: six sit three and three, an odd one on a tablet or phone spans the row */
+@media(min-width:781px){html body .videos-grid:is(:has(> :nth-child(3):last-child),:has(> :nth-child(6):last-child)){grid-template-columns:repeat(3,1fr)}}
+/* thumbs need room on phones */
+@media(max-width:760px){html body .hub-jump a{padding:12px 13px}html body .rcTfBtn{min-height:38px;padding-left:12px;padding-right:12px}
+  html body .post-body table:has(th:nth-child(5)):not(:has(th:nth-child(6))) :is(th,td){padding:10px 5px}
+  html body .post-body table:has(th:nth-child(5)) :is(th,td):first-child{padding-left:10px}}
+/* ---------- side margins (2026-12-23) ----------
+   --gx is the one side margin: headline, cards, tables and booking box all start on the same line at every size. */
+:root{--gx:40px}
+@media(max-width:760px){:root{--gx:18px}}
+html body :is(.hub-section,.cp-section,.nbhd-stats,.nbhd-why,.nbhd-mapsection,.nbhd-eats,.nbhd-dothings,.city-cta,.city-next,.related-cities,.sellers-why,.sellers-process,.sellers-stats,.services-section,.services-process,.reviews-strip-embed,.reviews-wall,.steps-section,.checklist-section,.about-story,.about-faq,.faq-page,.kb-guides,.ig-cta-section,.lh-vertical,.val-benefits,.val-comp,.val-cma,.val-stats,.val-stories,.val-process,.val-faq,.sa-grid-wrap,.sa-dir,.hv-section,.rates-benefits,.rates-how,.rates-sample,.rates-why,.rates-cta,.live-rate-strip,.trust-strip,.bento-section,.videos-section,.videos-filter,.calc-section,.rates-hero,.rb-shell,.nx-shell,.pa-grid,.cs-grid,.pa-hero,.nx-hero,.cs-list-hero,.insights-list,.page-hero,.post-hero,.compare-hero,.sa-hero,.cs-hero,.rb-hero,.lh-hero,.insights-hero,.cta-section-cal),html body section.ca{padding-left:var(--gx)!important;padding-right:var(--gx)!important}
+html body .svc-wrap{max-width:var(--w)}
+html body .lh-vertical,html body .lh-pills{max-width:calc(var(--w) + 2*var(--gx))}
+html body section:has(> .pa-checklist,> * > .pa-checklist){padding-left:var(--gx)!important;padding-right:var(--gx)!important}
+html body .bento-section > *{max-width:var(--w);margin-left:auto;margin-right:auto}
+/* tablets: "Living in" cards two by two, trust facts two by two when four do not fit */
+@media(min-width:641px) and (max-width:980px){html body .nbhd-do-grid{grid-template-columns:1fr 1fr!important}html body .nbhd-do-grid > :nth-child(odd):last-child{grid-column:1/-1}}
+/* home: the family photos take the room they need, not a full screen */
+html body .hero-reveal{min-height:0!important;height:auto!important;padding:var(--band) 0 var(--sp)!important}
+html body .bento-section{padding-top:var(--sp)!important;padding-bottom:var(--sp)!important}
+/* no grey smudges on the step cards, and the phone's shadow is not cut off */
+html body .sellers-process-step::before,html body .rates-phone::before{display:none!important}
+html body .rates-phone{box-shadow:0 18px 40px rgba(3,3,2,.18)!important}
+/* the plain city list that shows if the map cannot load */
+.svc-side > a{display:block;padding:11px 18px;color:var(--kb-ink);font-size:14.5px;text-decoration:none;border-bottom:1px solid var(--kb-line)}
+html body :is(.pa-grid,.cs-grid){max-width:calc(var(--w) + 2*var(--gx))}
+html body .cta-section.pa-cta{padding-left:var(--gx)!important;padding-right:var(--gx)!important}
+/* the wrapper was always two screens tall, which left a hole under the photos on tablets */
+html body .hero-scroll-stage{height:auto!important}
+/* phones: four short numbers sit two by two, headings break evenly */
+@media(max-width:760px){html body .sellers-stats-inner{grid-template-columns:1fr 1fr!important;gap:10px}html body :is(section h2,.sec-title){text-wrap:balance}}
+/* menu panel is solid, so headlines do not ghost through it */
+html body .nav-menu{background:#fff!important}
+/* grey blurred blobs were made for the old dark look; on white cards they read as smudges */
+html body :is(.sp-step,.cl-progress-card,.calc-result,.gfx--appraisal,.gfx--sign,.gfx--mls)::before,html body .rates-cta::after{display:none!important}
+/* three reviews stay side by side on tablets */
+@media(min-width:761px){html body .rv-wall:has(> :nth-child(3):last-child){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}html body .rv-wall:has(> :nth-child(3):last-child) > *{margin:0}}
+/* nearby cities: two by two on tablets, where a name and its price need the room */
+@media(min-width:641px) and (max-width:980px){html body .related-cities-grid{grid-template-columns:1fr 1fr!important}}
+html body .related-city-card{min-width:0}
+/* an odd last fact or feature spans its row */
+html body :is(.hub-factside,.nbhd-features) > :nth-child(odd):last-child{grid-column:1/-1}
+
+/* ---------- phones and tablets (2026-12-23) ---------- */
+/* folded lists, tap-to-open answers and the calculator bar: made by js/header.js */
+.folded{display:none!important}
+.fold-more{display:block;width:100%;min-height:48px;margin:14px auto 0;border:1.5px solid var(--kb-ink);border-radius:999px;background:transparent;color:var(--kb-ink);font:600 15px/1 var(--font);cursor:pointer}
+.fold-more:active{background:rgba(3,3,2,.05)}
+.ca-fold .ca-q h3{margin:0!important}
+.ca-fold .ca-q p{display:none}
+.ca-fold .ca-q.open p{display:block;margin-top:10px}
+.ca-t{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer}
+.ca-t::after{content:"+";flex:none;font:400 21px/1 var(--font)}
+.ca-q.open .ca-t::after{content:"\2212"}
+.calc-bar{position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:10px;min-height:54px;padding:0 20px;border:0;border-radius:999px;background:var(--kb-ink);color:#fff;font:500 14px/1.2 var(--font);box-shadow:0 10px 30px rgba(3,3,2,.25);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s ease-out,transform .2s ease-out,visibility 0s .2s}
+.calc-bar.on{opacity:1;visibility:visible;transform:none;transition:opacity .2s ease-out,transform .2s ease-out}
+.calc-bar b{margin-left:auto;font-weight:600;font-size:19px;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:#fff}
+.calc-bar b:first-child{margin-left:0;font-size:16px}
+.calc-bar i{font-style:normal;opacity:.7}.calc-bar b:first-child + i{margin-left:auto}
+@media(min-width:900px){.calc-bar{display:none}}
+@media(prefers-reduced-motion:reduce){.calc-bar{transform:none;transition:none}}
+/* iPhones zoom the whole page when a field's text is under 16px */
+@media(max-width:1023px){html body :is(input:not([type=range],[type=checkbox],[type=radio]),select,textarea){font-size:16px!important}}
+@media(max-width:760px){
+  /* booking stays one tap away in the header */
+  html body .nav-cta2{display:inline-flex!important;align-items:center;height:36px;padding:0 15px;font-size:13.5px}
+  html body .nav-logo{padding-top:10px;padding-bottom:10px}
+  /* footer: two columns, every link tall enough for a thumb */
+  html body .footer-grid.footer-grid-4{grid-template-columns:1fr 1fr;gap:26px 18px}
+  html body .footer-grid-4 .f-brand,html body .footer-grid-4 .f-col:last-child{grid-column:1/-1}
+  html body .footer-grid-4 .f-col{justify-self:stretch}
+  html body .footer-grid-4 .f-col h4{margin-bottom:6px}
+  html body .footer-grid-4 .f-col a{margin:0;padding:8px 0;font-size:14px;line-height:20px}
+  html body .footer-grid-4 .f-col:last-child{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}
+  html body .footer-grid-4 .f-col:last-child h4{grid-column:1/-1}
+  html body .f-contact-quick a{padding:9px 0;font-size:15px}
+  html body .f-cities{gap:0 16px;margin-top:24px}html body .f-cities > *{padding:8px 0;line-height:20px}
+  html body .footer-bot{margin-top:22px}html body .f-legal a{display:inline-block;padding:8px 4px}
+  /* three city numbers in one row */
+  html body .nbhd-stats-inner{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+  html body .nbhd-stat{padding:18px 6px 14px!important;border-radius:18px}
+  html body .nbhd-stat-num{font-size:clamp(25px,7.6vw,31px)!important}
+  html body .nbhd-stat-label{letter-spacing:.02em!important;line-height:1.3}
+  /* city list two across */
+  html body .sa-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  html body .sa-card{padding:14px;border-radius:16px}
+  html body .sa-card-art{width:34px;height:34px;right:12px;top:12px}
+  html body .sa-card-county{padding-right:40px;min-height:30px;margin:0;letter-spacing:.02em;line-height:15px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  html body .sa-card .sa-card-name{padding-right:0;font-size:17px;line-height:1.15}
+  html body .sa-card-stats{gap:10px;margin-top:6px;font-size:12px}
+  html body .sa-card-stats span:nth-child(3){display:none}
+  /* article cards: title first, two lines of summary */
+  html body .insights-card{padding:18px 18px 16px;border-radius:18px;margin-bottom:10px}
+  html body .insights-card p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  /* rate bar button: one tidy line over another */
+  html body .lrc-cta{flex-direction:column!important;gap:3px;white-space:nowrap}
+  /* listing videos: a row you can swipe */
+  html body .videos-grid:has(> :nth-child(3):last-child){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1*var(--gx));padding:0 var(--gx) 24px;scrollbar-width:none}
+  html body .videos-grid:has(> :nth-child(3):last-child) > *{flex:0 0 58%;scroll-snap-align:center}
+  html body .reviews-strip-embed-foot a,html body .rv-more{display:inline-flex;align-items:center;min-height:40px}
+}
+@media(max-width:760px){
+  html body .videos-grid:has(> :nth-child(3):last-child) > *{opacity:1!important;transform:none!important}
+  html body .sa-dir-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  html body .sa-dir-city{padding:14px!important}
+  html body .sa-dir-city a{display:block;padding:7px 0;line-height:20px}
+}
+.calc-result,.nx-result-card,.rb-result{scroll-margin-top:104px}
+/* Same width as Newsreader, so headlines do not rewrap when the web font arrives */
+@font-face{font-family:"Georgia";src:local("Georgia"),local("Noto Serif");size-adjust:95%}
+/* the base card-row rule above keeps :not() inside :where so the per-size column counts can win */
+html body .prestrip{padding:24px var(--gx)!important}
+html body .prestrip > div{max-width:var(--w)!important}
+html body :is(.hero,.hero-content,.hero-inner) h1{text-wrap:balance}
+@media(max-width:760px){html body .prestrip a{flex:1 1 100%!important;min-height:46px;box-sizing:border-box;padding:14px 20px!important;text-align:center}}
+@media(min-width:761px) and (max-width:1023px){
+  html body .sa-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  html body .sa-card-county{padding-right:46px;min-height:30px;margin:0;line-height:15px;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+  .fold-more{max-width:320px;margin-top:22px}
+  html body .sa-dir-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:760px){html body .hub-sch-n{flex:1 1 0;min-width:0;padding:12px 12px}}
+/* the form script lifts the signup form off the page while it loads: hold its place */
+html body .rates-form-embed{min-height:265px}

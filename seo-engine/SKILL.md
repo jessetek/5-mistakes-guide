@@ -63,6 +63,7 @@ automatically, serving `public/`. The engine lives in `seo-engine/`, which is no
 - **Articles, same Zillow month** (a Mac session, not the weekly run). Same csv folder, plus the plain rent file `City_zori_uc_sfrcondomfr_sm_month.csv`. In order:
   1. `git show HEAD:seo-engine/data/zillow-cities.json > /tmp/old.json`, then `zillow_month.py <folder>` rebuilds the data files.
   2. `zillow_articles.py /tmp/old.json` merges the new numbers into the live drafts and keeps hand edits. Never run `data_articles.py` straight over the drafts.
+     The 4 money guides with rate math (FHA vs conventional, seller credit, closing costs, refinance) move with `rate_articles.py <old rate> "<old week>"`, then `engine.py build` and `touch` on each.
   3. `data_articles_{9,10,12,15,16,17,18}.py` write their own drafts and spreadsheets. Change the month at the top of each one and read what they print.
   4. `engine.py build` every changed draft, then `related_articles.py`, `build_calc_answers.py`, `build_city_faq.py`, `city_crash.py`, `city_rent_links.py`, `link_cities.py`.
   5. `sync_cards.py` makes the cards on /insights and the RSS feed say what the articles say.

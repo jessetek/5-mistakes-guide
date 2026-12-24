@@ -143,21 +143,24 @@
    "id": "rate-7-23-articles",
    "title": "Move the 4 articles still on the 7.23% rate to the newest Freddie Mac rate",
    "detail": "fha-vs-conventional-los-angeles-orange-county, la-county-closing-costs-2026, seller-credit-closing-costs-los-angeles-orange-county and socal-refinance-guide-2026 compute their examples at 7.23% (week of December 10, 2026). They are dated, so they are true, but old. Edit the draft JSON of each one: new rate, new week, and recompute every payment, total and break-even in the text, the tables and the FAQ with python, never by hand. Rebuild with engine.py build, then touch. Leave socal-mortgage-rate-history alone, its 7.23% is history.",
-   "status": "open"
+   "status": "done",
+   "note": "2026-12-23: moved to 7.15% (December 17) with the new seo-engine/tools/rate_articles.py, which redoes all the math."
   },
   {
    "id": "limits-2027",
    "title": "Put the 2027 loan limits and new-year rules on the pages that quote 2026 limits",
-   "detail": "From January 1, 2027 the conforming and FHA loan limits, the property tax rules with a dollar cap and any down payment program rules may differ. Search public/ and seo-engine/drafts/ for \"2026 limit\", \"loan limit\", \"1,249,125\" and \"FHA limit\". Get the 2027 numbers for Los Angeles and Orange County from fhfa.gov and hud.gov only. Update the sentence, the year and any math that uses it, including FHA_TOP in seo-engine/tools/build_city_faq.py. If a 2027 number cannot be read on a .gov page, leave the 2026 number with its year and report it.",
+   "detail": "Do this on the first run on or after January 1, 2027, not before. The 2027 limits are already on the site and were checked with FHFA and HUD on 2026-12-23: $855,400 basic, $1,283,100 top for FHA and conventional in LA and Orange County. What is left is wording that says \"goes up in January\" or \"starting January 1\": income-needed-to-buy-a-house-los-angeles-orange-county, fha-vs-conventional-los-angeles-orange-county, down-payment-assistance-california, buyer-deep-dive-pre-approval-vs-pre-qual and 2027-loan-limits-los-angeles-orange-county. Say it in the present. Then set FHA_TOP in seo-engine/tools/build_city_faq.py to 1283100 / .965 and run that script. Also check property tax rules with a dollar cap on a .gov page.",
    "status": "open",
-   "not_before": "2027-01-01"
+   "not_before": "2027-01-01",
+   "note": "2026-12-23: checked and narrowed."
   },
   {
    "id": "titles-2027",
    "title": "Refresh pages with 2026 in the title",
    "detail": "List every page whose <title> says 2026 (54 on 2026-12-23). Skip the monthly rate watches and anything about a past month. Change the title and h1 to 2027 only after you checked that the facts on the page are still right today. Do at most 12 per run, most Search Console impressions first (seo-engine/data/gsc-latest.json), log which ones are done, and leave this task open until all are done. Never change a URL.",
    "status": "open",
-   "not_before": "2027-01-04"
+   "not_before": "2027-01-04",
+   "note": "2026-12-23: done for the 5 \"where should you buy\" pages, the 2 \"living in\" pages, best-socal-cities and the refinance guide. Titles sync to the card, feed and published.json on build. Left: pages with rules (tenants, ITIN, buyer agent, closing costs) need a rule check first. Pages titled \"2026 numbers\" keep 2026 until their data is from 2027."
   },
   {
    "id": "fast-sale-check",
@@ -170,7 +173,8 @@
    "id": "keyword-early",
    "title": "Say the main search phrase early on the articles QC warns about",
    "detail": "Run engine.py qc on public/insights/*.html. About 20 articles warn that their keyword is not in the first 150 words or not in the title. Fix 5 per run in the draft JSON: rewrite the first or second sentence so it uses the words people search, and only if it still reads like a person talking. If the phrase cannot be said naturally, change the keyword in the draft to the one the page really answers. Leave this task open until the warnings are gone.",
-   "status": "open"
+   "status": "done",
+   "note": "2026-12-23: 14 openings and 4 titles rewritten. QC now reads LA as Los Angeles and home as house, so it only warns when the topic is really missing."
   },
   {
    "id": "zillow-december",

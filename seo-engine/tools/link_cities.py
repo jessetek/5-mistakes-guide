@@ -20,9 +20,14 @@ for c,z in {**Z,**X}.items():
     h=o=f.read_text(); h=re.sub(r'\n *<!-- data-links -->.*?<!-- /data-links -->','',h,flags=re.S)
     if 'class="city-next-links"' in h: h=re.sub(r'(<p class="city-next-links".*?</p>)',lambda m:m[1]+f'\n    <!-- data-links -->{p}<!-- /data-links -->',h,count=1,flags=re.S)
     else:
-        i=h.rfind('<section class="cta-section')
+        # One quiet block of links, always right above the closing box. Loose blocks found elsewhere on the page are folded into it (2026-12-23).
+        loose=re.findall(r'<section class="city-next".*?</section>\n?',h,re.S); h=re.sub(r'<section class="city-next".*?</section>\n?','',h,flags=re.S)
+        own=''.join(re.sub(r'margin-bottom:0','margin:0 0 14px',x.strip())+'\n    ' for b in loose for x in re.findall(r'<p.*?</p>',b,re.S))
+        i=max(h.find('<!-- citycta:start'),-1)
+        if i<0: i=h.find('<section class="city-cta"')
+        if i<0: i=h.rfind('<section class="cta-section')
         if i<0: i=h.rfind('<footer')   # 13 older guides have no closing call block
         assert i>0,s
-        h=h[:i].rstrip('\n')+f'\n<!-- data-links --><section style="background:var(--bg);padding:40px 22px 0;text-align:center"><div style="max-width:780px;margin:0 auto">{p}</div></section><!-- /data-links -->\n'+h[i:]
+        h=h[:i].rstrip('\n')+f'\n<section class="city-next" style="background:var(--bg);padding:0 22px;text-align:center"><div style="max-width:780px;margin:0 auto">\n    {own}<!-- data-links -->{p}<!-- /data-links -->\n</div></section>\n'+h[i:]
     if h!=o: f.write_text(h); n+=1
 print(n,'city guides linked')
