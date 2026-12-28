@@ -12,7 +12,7 @@ rows=[r for r in csv.reader(io.StringIO(raw)) if r and re.match(r'\d+/\d+/\d{4}$
 if len(rows)<100: sys.exit('Freddie Mac file did not load, nothing changed')
 day=D.datetime.strptime(rows[-1][0],'%m/%d/%Y').date(); rate,prev=float(rows[-1][1]),float(rows[-2][1])
 if not 2<rate<15 or (D.date.today()-day).days>21: sys.exit(f'rate looks wrong or old: {rate} on {day}, nothing changed')
-d=rate-prev; arrow='↑' if d>0 else '↓' if d<0 else '→'; snap=round(rate*8)/8
+d=rate-prev; arrow='↑' if d>0 else '↓' if d<0 else '→'
 pmt=lambda loan,r:loan*(r/1200)/(1-(1+r/1200)**-360)
 def sub(f,pairs):
     p=P/f; s=o=p.read_text()
@@ -24,12 +24,14 @@ for f in ('sellers','buyer','seller','home','valuation','checklist'): sub(f+'.ht
 sub('rates.html',[(r'(id="rcNum">)[\d.]+%',rf'\g<1>{rate:.2f}%'),(r'(id="rcDelta">)[^<]*',rf'\g<1>{arrow} {abs(d):.2f} vs last week'),(r'(id="rcTipV">)[\d.]+%',rf'\g<1>{rate:.2f}%'),
   (r'(id="labR1">)[\d.]+%',rf'\g<1>{rate:.2f}%'),(r'(window\.__liveRate \|\| )[\d.]+',rf'\g<1>{rate:.2f}'),
   (r'(class="rv2-t30v">)[\d.]+%',rf'\g<1>{rate:.2f}%'),(r'class="\w+ rv2-t30d">[^<]*',f'class="{"up" if d>0 else "dn" if d<0 else "fl"} rv2-t30d">{arrow} {abs(d):.2f}')])
-sub('calculator.html',[(r'(id="cRateVal">)[\d.]+%',rf'\g<1>{snap:.2f}%'),(r'(id="cRate"[^>]*value=")[\d.]+',rf'\g<1>{snap:.2f}'),(r'(id="cMonthly">)\$[\d,]+',rf'\g<1>${round(pmt(520000,snap)):,}')])
-sub('rent-vs-buy.html',[(r'(id="rbRateVal">)[\d.]+%',rf'\g<1>{snap:.2f}%'),(r'(id="rbRate"[^>]*value=")[\d.]+',rf'\g<1>{snap:.2f}')])
-say=("Translation: rates dropped a hair this week. If you're 60 to 90 days from buying, this is the kind of dip worth watching. Reply if you want to chat." if d<0 else
-     "Translation: rates went up a little this week. If you're 60 to 90 days from buying, ask your lender what it costs to lock. Reply if you want to chat." if d>0 else
-     "Translation: no change this week. If you're 60 to 90 days from buying, use the time to get pre-approved. Reply if you want to chat.")
-sub('rates.html',[(r"(This week's 30-yr fixed: <strong>)[\d.]+%</strong> \S [\d.]+ from last Thursday",rf'\g<1>{rate:.2f}%</strong> {arrow} {abs(d):.2f} from last Thursday'),(r"Translation: [^<]*?Reply if you want to chat\.",lambda m:say),
+sub('calculator.html',[(r'(id="cRateVal">)[\d.]+%',rf'\g<1>{rate:.2f}%'),(r'(id="cRate"[^>]*value=")[\d.]+',rf'\g<1>{rate:.2f}'),(r'(id="cMonthly">)\$[\d,]+',rf'\g<1>${round(pmt(520000,rate)):,}')])
+sub('rent-vs-buy.html',[(r'(id="rbRateVal">)[\d.]+%',rf'\g<1>{rate:.2f}%'),(r'(id="rbRate"[^>]*value=")[\d.]+',rf'\g<1>{rate:.2f}')])
+# same wording as the live script in rates.html (smsDelta, smsTake)
+little=' a little' if abs(d)<.15 else ''; move='the same as' if round(d,2)==0 else f"{'up' if d>0 else 'down'} {abs(d):.2f} from"
+say=(f"rates came down{little} this week. If you're 60 to 90 days from buying, this is the kind of dip worth watching" if d<0 else
+     f"rates went up{little} this week. If you're 60 to 90 days from buying, ask your lender what it costs to lock" if d>0 else
+     "no change this week. If you're 60 to 90 days from buying, use the time to get pre-approved")
+sub('rates.html',[(r'(id="smsDelta">)[^<]*',rf'\g<1>{move} last Thursday'),(r'(id="smsTake">)[^<]*',lambda m:m[1]+say),
   (r'(id="labP1">)\$[\d,]+',rf'\g<1>${round(pmt(480000,rate)):,}'),(r'(id="labR2">)[\d.]+%',rf'\g<1>{rate+1:.2f}%'),(r'(id="labP2">)\$[\d,]+',rf'\g<1>${round(pmt(480000,rate+1)):,}')])
 # the backup numbers the rate api serves when the live source is down: real weeks, not made up ones
 j=R/'api/rates.js'; t=j.read_text(); w=rows[-13:]; iso=lambda x:D.datetime.strptime(x,'%m/%d/%Y').strftime('%Y-%m-%d')

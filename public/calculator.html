@@ -56,7 +56,7 @@
 <link rel="preload" href="/fonts/newsreader-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-normal-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/fonts.css?v=1">
-<link rel="stylesheet" href="/css/kb.css?v=41">
+<link rel="stylesheet" href="/css/kb.css?v=42">
 <style id="fLegal">.footer-bot{flex-wrap:wrap}.f-legal{flex:0 0 100%;order:2;margin:10px 0 0;font-size:13px}.f-legal a{color:inherit;opacity:.75;margin-right:16px;text-decoration:none;white-space:nowrap}.f-legal a:hover{opacity:1;text-decoration:underline}</style>
 </head>
 <body style="--th:#B8CAF5;--th2:#9BD8A9">
@@ -162,7 +162,7 @@
             <label for="cRate" class="calc-label">Interest Rate <span id="cRateLive" class="calc-live-badge" title="Auto-filled from Freddie Mac PMMS: Federal Reserve">LIVE</span></label>
             <div class="calc-value" id="cRateVal">7.12%</div>
           </div>
-          <input type="range" id="cRate" min="3" max="12" step="0.125" value="7.12" class="calc-slider">
+          <input type="range" id="cRate" min="3" max="12" step="0.01" value="7.12" class="calc-slider">
           <div class="calc-range">
             <span>3%</span><span>12%</span>
           </div>
@@ -321,7 +321,7 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
 
     document.getElementById('cPriceVal').textContent = fmt(P);
     document.getElementById('cDownVal').textContent = dPct + '% · ' + fmt(dAmt);
-    document.getElementById('cRateVal').textContent = parseFloat(rate.value).toFixed(3) + '%';
+    document.getElementById('cRateVal').textContent = parseFloat(rate.value).toFixed(2) + '%';
     document.getElementById('cTermVal').textContent = term + ' years';
     document.getElementById('cMonthly').textContent = fmt(monthly);
     document.getElementById('cLoan').textContent = fmt(loan);
@@ -346,15 +346,12 @@ document.querySelectorAll('.reveal,.reveal-s').forEach(function(el){ io.observe(
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(d){
       if(!d || typeof d.current !== 'number') return;
-      // Snap to nearest 0.125 (slider step) so the slider visually aligns
-      var snapped = Math.round(d.current / 0.125) * 0.125;
-      // Clamp to slider min/max
-      snapped = Math.max(3, Math.min(12, snapped));
-      rate.value = snapped;
+      // Show the published rate exactly, kept inside the slider's range
+      rate.value = Math.max(3, Math.min(12, d.current));
       update();
       var note = document.getElementById('cRateNote');
       if(note){
-        var asOf = d.asOf ? new Date(d.asOf).toLocaleDateString('en-US',{month:'short',day:'numeric'}) : 'this week';
+        var asOf = d.asOf ? new Date(d.asOf + 'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}) : 'this week';
         var src = d.source === 'fred' ? 'Freddie Mac PMMS' : 'estimate';
         note.innerHTML = '✓ Auto-filled with this week\'s 30-yr fixed average, ' +
           '<strong>' + d.current.toFixed(2) + '%</strong> as of ' + asOf + ' (' + src + ').';

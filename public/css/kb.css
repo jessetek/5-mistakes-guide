@@ -1392,3 +1392,22 @@ html body :is(.hero,.hero-content,.hero-inner) h1{text-wrap:balance}
 @media(max-width:760px){html body .hub-sch-n{flex:1 1 0;min-width:0;padding:12px 12px}}
 /* the form script lifts the signup form off the page while it loads: hold its place */
 html body .rates-form-embed{min-height:265px}
+
+/* ---- iPhone and iPad QC, 2026-12-28 ---- */
+/* Video covers are mostly wide with the title drawn on them. Show the whole cover on a
+   dark ground, and put the play button beside the label under the picture so it never sits on the title. */
+html body .video-thumb{aspect-ratio:1/1}
+html body button.video-card{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
+html body .video-thumb::after{background:inherit;background-size:contain;background-repeat:no-repeat;background-position:center}
+html body .video-play{top:auto;left:auto;right:12px;bottom:-36px;transform:none;width:28px;height:28px;font-size:10px;padding-left:2px;background:var(--kb-ink);color:#fff;box-shadow:none}
+/* Tour times are text; only the icon version of this slot hides its text. */
+html body .gfx-t-time:not(:has(.ico)){font-size:11px}
+html body .gfx-t-date{margin-bottom:9px}
+html body .gfx-t-tours{gap:5px}
+html body .gfx-t-slot{padding-top:4px;padding-bottom:4px}
+html body .calc-result .calc-cta{margin-top:22px}
+html body .cs-cta{box-sizing:border-box;width:auto;max-width:min(var(--w),calc(100% - 2*var(--gx)));margin:40px auto 56px}
+/* The menu arrow, drawn, because the ▾ letter shrank to a dot on iPad. */
+html body .nav-chev{font-size:0;width:6px;height:6px;margin:0 2px 0 6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;opacity:.75;transform:translateY(-2px) rotate(45deg)}
+html body .nav-dropdown:hover .nav-chev,html body .nav-dropdown.open .nav-chev{transform:translateY(1px) rotate(225deg)}
+html body :is(.val-stat-trend,.val-process-time,.rates-phone-status,.rates-phone-time,.zoom-fallback-label,.calc-disclaimer,.lh-card-tag){font-size:12px!important}
