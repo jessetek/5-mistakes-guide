@@ -38,7 +38,7 @@
   function miniCard(r) {
     return '<div class="gr-mini">' +
       '<div class="gr-mini-stars">' + stars(r.stars) + '</div>' +
-      '<div class="gr-mini-quote">"' + esc(clip(r.text, 150)) + '"</div>' +
+      '<div class="gr-mini-quote">“' + esc(clip(r.text, 150)) + '”</div>' +
       '<div class="gr-mini-name">' + esc(r.name) + ' <span class="gr-mini-date">· ' + when(r.date) + '</span></div>' +
       '</div>';
   }

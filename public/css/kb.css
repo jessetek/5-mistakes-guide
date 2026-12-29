@@ -1411,3 +1411,31 @@ html body .cs-cta{box-sizing:border-box;width:auto;max-width:min(var(--w),calc(1
 html body .nav-chev{font-size:0;width:6px;height:6px;margin:0 2px 0 6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;opacity:.75;transform:translateY(-2px) rotate(45deg)}
 html body .nav-dropdown:hover .nav-chev,html body .nav-dropdown.open .nav-chev{transform:translateY(1px) rotate(225deg)}
 html body :is(.val-stat-trend,.val-process-time,.rates-phone-status,.rates-phone-time,.zoom-fallback-label,.calc-disclaimer,.lh-card-tag){font-size:12px!important}
+
+/* ---- polish pass, 2026-12-28 (17 design tips, checked at 320, 390 and 1440) ---- */
+/* Keyboard users could not see where they were: these had their ring removed and nothing in its place. */
+html body :is(.vf-field input,.vf-field select,.lh-search input,.sa-search,.svc-side-search):focus-visible{outline:2px solid var(--kb-ink)!important;outline-offset:2px}
+html body input[type=range]:focus-visible{outline:none}
+html body input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--kb-ink)}
+html body input[type=range]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--kb-ink)}
+html body .nav-menu a:focus-visible,html body summary:focus-visible{outline:2px solid var(--kb-ink)!important;outline-offset:-2px}
+/* Black shadows look dirty on color. Cards on a colored hero use a dark shade of that page's own --th.
+   Older browsers keep the black ones. */
+@supports (color:oklch(from red .4 .1 h / .5)){
+  html body :is(.page-hero,.valuation-hero,.rates-hero,.lh-hero,.sa-hero,.cs-hero) > *{
+    --shadow:0 50px 40px oklch(from var(--th,var(--kb-blue)) .38 .09 h / .02),0 20px 40px oklch(from var(--th,var(--kb-blue)) .38 .09 h / .1),0 3px 10px oklch(from var(--th,var(--kb-blue)) .38 .09 h / .14)}
+}
+/* Quotes: the opening mark hangs outside, so every line starts on one edge. */
+html body .form-testimonial-quote,html body .gr-mini-quote{text-indent:-.42em}
+html body .form-testimonial-quote{max-width:none;margin-left:0;margin-right:0;text-align:left}
+/* Fades that ease in and out. A straight fade leaves a visible line where it starts. */
+html body .hero-card-overlay{background:linear-gradient(to top,rgba(0,0,0,.82) 0%,rgba(0,0,0,.7) 9%,rgba(0,0,0,.5) 19%,rgba(0,0,0,.3) 30%,rgba(0,0,0,.14) 43%,rgba(0,0,0,.05) 60%,rgba(0,0,0,0) 80%)}
+html body .step-card--gfx .step-card-overlay,html body .step-card--gfx.gfx-light-bg .step-card-overlay,html body .step-card.has-mockup .step-card-overlay{background:linear-gradient(180deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.08) 43%,rgba(255,255,255,.28) 46%,rgba(255,255,255,.72) 51%,rgba(255,255,255,.92) 54%,#fff 57%)!important}
+/* Button words stay on one line. */
+html body :is(.post-cta a,.cs-cta a,.cl-reset-btn,.ig-cta-btn){white-space:nowrap}
+@media(max-width:374px){html body :is(.post-cta a,.cs-cta a,.ig-cta-btn){padding-left:14px!important;padding-right:14px!important;font-size:15px!important}}
+/* Small phones: a wide table scrolls inside its own card. Before, the last column was cut off. */
+@media(max-width:374px){
+  html body .post-body table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  html body .ca-card{overflow-x:auto}
+}
